@@ -50,7 +50,7 @@ namespace TruyXuatDuLieu
             }
         }
 
-        // Dùng để lấy 1 giá trị đơn lẻ (VD: COUNT(*), SUM(SoTienThu))
+        // Dùng để lấy 1 giá trị đơn lẻ
         public static object ExecuteScalar(string query, params MySqlParameter[] parameters)
         {
             using (MySqlConnection conn = GetConnection())
