@@ -5,80 +5,86 @@ namespace GiaoDien
 {
     public static class Style
     {
-        // Bảng màu
-        public static readonly Color PrimaryNavy = ColorTranslator.FromHtml("#1A365D"); // Màu chủ đạo
-        public static readonly Color BgLight = ColorTranslator.FromHtml("#F8FAFC");     // Màu nền Form & TextBox
-        public static readonly Color DangerRed = Color.FromArgb(185, 28, 28);           // Đỏ trầm cho nút Xóa / Hủy
+        // Bảng màu chủ đạo của nhóm
+        public static readonly Color PrimaryNavy = Color.FromArgb(26, 54, 93);      // #1A365D
+        public static readonly Color BackgroundLight = Color.FromArgb(248, 250, 252); // #F8FAFC
+        public static readonly Color TextDark = Color.FromArgb(30, 41, 59);         // #1E293B
+        public static readonly Color DangerRed = Color.FromArgb(185, 28, 28);       // #B91C1C
 
-        // Font Times New Roman
-        public static readonly Font MainFont = new Font("Times New Roman", 11F, FontStyle.Regular);
-        public static readonly Font BoldFont = new Font("Times New Roman", 11F, FontStyle.Bold);
-        public static readonly Font TitleFont = new Font("Times New Roman", 16F, FontStyle.Bold);
+        // Bộ Font Times New Roman cỡ mặc định (9pt) để không làm vỡ bố cục Designer
+        public static readonly Font MainFont = new Font("Times New Roman", 9F, FontStyle.Regular);
+        public static readonly Font BoldFont = new Font("Times New Roman", 9F, FontStyle.Bold);
+        public static readonly Font TitleFont = new Font("Times New Roman", 14F, FontStyle.Bold);
 
-        // Hàm áp dụng giao diện cho toàn bộ Form
         public static void Apply(Form form)
         {
-            form.BackColor = BgLight;
+            form.BackColor = BackgroundLight;
             form.Font = MainFont;
-
-            foreach (Control ctrl in form.Controls)
-            {
-                StyleControl(ctrl);
-            }
+            form.ForeColor = TextDark;
+            ApplyControls(form.Controls);
         }
 
-        private static void StyleControl(Control ctrl)
+        private static void ApplyControls(Control.ControlCollection controls)
         {
-            // 1. Nút bấm (Button)
-            if (ctrl is Button btn)
+            foreach (Control ctrl in controls)
             {
-                btn.FlatStyle = FlatStyle.Flat;
-                btn.FlatAppearance.BorderSize = 0;
-                btn.Font = BoldFont;
-                btn.ForeColor = Color.White;
-                btn.Cursor = Cursors.Hand;
-
-                string text = btn.Text.ToLower();
-                if (text.Contains("xóa") || text.Contains("hủy") || text.Contains("thoát"))
-                    btn.BackColor = DangerRed;
-                else
+                if (ctrl is Button btn)
+                {
                     btn.BackColor = PrimaryNavy;
-            }
-            // 2. Ô nhập liệu (TextBox)
-            else if (ctrl is TextBox txt)
-            {
-                txt.BackColor = BgLight;
-                txt.ForeColor = Color.Black;
-                txt.Font = MainFont;
-                txt.BorderStyle = BorderStyle.FixedSingle;
-            }
-            // 3. Nhãn chữ (Label)
-            else if (ctrl is Label lbl)
-            {
-                lbl.ForeColor = PrimaryNavy;
-                lbl.Font = lbl.Font.Size >= 14 ? TitleFont : MainFont;
-            }
-            // 4. Bảng dữ liệu (DataGridView)
-            else if (ctrl is DataGridView dgv)
-            {
-                dgv.BackgroundColor = BgLight;
-                dgv.BorderStyle = BorderStyle.FixedSingle;
-                dgv.EnableHeadersVisualStyles = false;
-                dgv.ColumnHeadersDefaultCellStyle.BackColor = PrimaryNavy;
-                dgv.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
-                dgv.ColumnHeadersDefaultCellStyle.Font = BoldFont;
-                dgv.ColumnHeadersHeight = 36;
-                dgv.DefaultCellStyle.Font = MainFont;
-                dgv.DefaultCellStyle.BackColor = Color.White;
-                dgv.RowTemplate.Height = 30;
-                dgv.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-                dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            }
+                    btn.ForeColor = Color.White;
+                    btn.FlatStyle = FlatStyle.Flat;
+                    btn.FlatAppearance.BorderSize = 0;
+                    btn.Font = BoldFont;
+                    btn.Cursor = Cursors.Hand;
+                }
+                else if (ctrl is Label lbl)
+                {
+                    // Giữ lại các Label đã được chỉnh cỡ to (>= 13pt) làm tiêu đề chính
+                    if (lbl.Font.Size >= 13F)
+                    {
+                        lbl.Font = TitleFont;
+                        lbl.ForeColor = PrimaryNavy;
+                    }
+                    else
+                    {
+                        lbl.Font = MainFont;
+                        lbl.ForeColor = TextDark;
+                    }
+                }
+                else if (ctrl is TextBox || ctrl is ComboBox)
+                {
+                    ctrl.Font = MainFont;
+                    ctrl.BackColor = Color.White;
+                    ctrl.ForeColor = TextDark;
+                }
+                else if (ctrl is DataGridView dgv)
+                {
+                    dgv.BackgroundColor = Color.White;
+                    dgv.BorderStyle = BorderStyle.FixedSingle;
+                    dgv.EnableHeadersVisualStyles = false;
+                    dgv.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+                    dgv.ColumnHeadersDefaultCellStyle.BackColor = PrimaryNavy;
+                    dgv.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
+                    dgv.ColumnHeadersDefaultCellStyle.Font = BoldFont;
+                    dgv.ColumnHeadersDefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
+                    dgv.ColumnHeadersHeight = 32;
 
-            // Áp dụng cho các control nằm trong Panel, GroupBox, TabPage...
-            foreach (Control child in ctrl.Controls)
-            {
-                StyleControl(child);
+                    dgv.DefaultCellStyle.Font = MainFont;
+                    dgv.DefaultCellStyle.ForeColor = TextDark;
+                    dgv.DefaultCellStyle.SelectionBackColor = Color.FromArgb(219, 234, 254);
+                    dgv.DefaultCellStyle.SelectionForeColor = PrimaryNavy;
+
+                    dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+                    dgv.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+                    dgv.AllowUserToAddRows = false;
+                    dgv.ReadOnly = true;
+                }
+
+                // Áp dụng đệ quy cho các control nằm trong Panel, GroupBox, TabControl
+                if (ctrl.HasChildren)
+                {
+                    ApplyControls(ctrl.Controls);
+                }
             }
         }
     }
