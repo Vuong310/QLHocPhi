@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DoiTuong/DoiTuong.csproj" />
+  <Project Path="GiaoDien/GiaoDien.csproj" />
+  <Project Path="NghiepVu/NghiepVu.csproj" />
+  <Project Path="TruyXuatDuLieu/TruyXuatDuLieu.csproj" />
+</Solution>
