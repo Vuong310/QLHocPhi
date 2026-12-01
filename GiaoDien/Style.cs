@@ -39,10 +39,15 @@ namespace GiaoDien
                 }
                 else if (ctrl is Label lbl)
                 {
-                    // Giữ lại các Label đã được chỉnh cỡ to (>= 13pt) làm tiêu đề chính
                     if (lbl.Font.Size >= 13F)
                     {
                         lbl.Font = TitleFont;
+                        lbl.ForeColor = PrimaryNavy;
+                    }
+                    else if (lbl.Font.Bold)
+                    {
+                        // Giữ nguyên nét in đậm cho các tiêu đề mục
+                        lbl.Font = BoldFont;
                         lbl.ForeColor = PrimaryNavy;
                     }
                     else
@@ -78,6 +83,7 @@ namespace GiaoDien
                     dgv.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
                     dgv.AllowUserToAddRows = false;
                     dgv.ReadOnly = true;
+                    dgv.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.False;
                 }
 
                 // Áp dụng đệ quy cho các control nằm trong Panel, GroupBox, TabControl
