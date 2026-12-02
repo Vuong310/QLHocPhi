@@ -20,6 +20,11 @@ namespace GiaoDien
         {
             InitializeComponent();
 
+            // Tự động nạp dữ liệu ngay khi khởi tạo Form
+            LoadComboboxLop();
+            LoadComboboxMienGiam();
+            LoadData();
+
             // Áp dụng Style giao diện chung của dự án ngay sau InitializeComponent()
             try
             {
@@ -137,6 +142,7 @@ namespace GiaoDien
                 dgvSinhVien.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
 
                 ClearInput();
+
             }
             catch (Exception ex)
             {
@@ -302,27 +308,6 @@ namespace GiaoDien
             LoadData();
         }
 
-        // 12. Nút PHÂN LỚP / ĐỔI LỚP
-        private void btnPhanLop_Click(object sender, EventArgs e)
-        {
-            string maSV = txtMaSV.Text.Trim();
-            string maLopMoi = cmbLopHoc.SelectedValue?.ToString();
-
-            if (string.IsNullOrWhiteSpace(maSV) || string.IsNullOrWhiteSpace(maLopMoi))
-            {
-                MessageBox.Show("Vui lòng chọn Sinh viên và Lớp mới cần chuyển sang!", "Cảnh báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return;
-            }
-
-            if (sinhVienBLL.PhanLop(maSV, maLopMoi, out string errorMsg))
-            {
-                MessageBox.Show("Phân lớp thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                LoadData();
-            }
-            else
-            {
-                MessageBox.Show(errorMsg, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
-        }
+        
     }
 }

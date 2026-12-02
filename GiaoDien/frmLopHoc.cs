@@ -17,6 +17,7 @@ namespace GiaoDien
         public frmLopHoc()
         {
             InitializeComponent();
+            LoadData();
             try { Style.Apply(this); } catch { } // Áp dụng giao diện chung
         }
 
