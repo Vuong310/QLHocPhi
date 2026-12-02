@@ -28,486 +28,522 @@
         /// </summary>
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle4 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle5 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle6 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
-            tabControl = new TabControl();
-            tbChuaDong = new TabPage();
-            lblTongSVNo = new Label();
-            label3 = new Label();
-            lblTongNo = new Label();
-            label1 = new Label();
-            dgvChuaDong = new DataGridView();
-            col1_MaSV = new DataGridViewTextBoxColumn();
-            col1_HoTen = new DataGridViewTextBoxColumn();
-            col1_MaLop = new DataGridViewTextBoxColumn();
-            col1_HocKy = new DataGridViewTextBoxColumn();
-            col1_NamHoc = new DataGridViewTextBoxColumn();
-            col1_PhaiDong = new DataGridViewTextBoxColumn();
-            col1_DaDong = new DataGridViewTextBoxColumn();
-            col1_ConNo = new DataGridViewTextBoxColumn();
-            col1_TrangThai = new DataGridViewTextBoxColumn();
-            btnThongKeNo = new Button();
-            cboLop1 = new ComboBox();
-            cboHocKy1 = new ComboBox();
-            cboNamHoc1 = new ComboBox();
-            tpDoanhThu = new TabPage();
-            lblTongDoanhThu = new Label();
-            label2 = new Label();
-            dgvDoanhThu = new DataGridView();
-            col2_MaPT = new DataGridViewTextBoxColumn();
-            col2_MaSV = new DataGridViewTextBoxColumn();
-            col2_HoTen = new DataGridViewTextBoxColumn();
-            col2_MaLop = new DataGridViewTextBoxColumn();
-            col2_HocKy = new DataGridViewTextBoxColumn();
-            col2_NamHoc = new DataGridViewTextBoxColumn();
-            col2_SoTien = new DataGridViewTextBoxColumn();
-            col2_NgayThu = new DataGridViewTextBoxColumn();
-            col2_HinhThuc = new DataGridViewTextBoxColumn();
-            col2_NguoiThu = new DataGridViewTextBoxColumn();
-            btnThongKeDoanhThu = new Button();
-            cboHinhThuc2 = new ComboBox();
-            cboHocKy2 = new ComboBox();
-            cboNamHoc2 = new ComboBox();
-            tabControl.SuspendLayout();
-            tbChuaDong.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvChuaDong).BeginInit();
-            tpDoanhThu.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvDoanhThu).BeginInit();
-            SuspendLayout();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle1 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle2 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle3 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle4 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle5 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle6 = new System.Windows.Forms.DataGridViewCellStyle();
+            System.Windows.Forms.DataGridViewCellStyle dataGridViewCellStyle7 = new System.Windows.Forms.DataGridViewCellStyle();
+
+            this.tabControl = new System.Windows.Forms.TabControl();
+            this.tbChuaDong = new System.Windows.Forms.TabPage();
+            this.lblTongSVNo = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.lblTongNo = new System.Windows.Forms.Label();
+            this.label1 = new System.Windows.Forms.Label();
+            this.dgvChuaDong = new System.Windows.Forms.DataGridView();
+            this.col1_MaSV = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col1_HoTen = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col1_MaLop = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col1_HocKy = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col1_NamHoc = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col1_PhaiDong = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col1_DaDong = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col1_ConNo = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col1_TrangThai = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.btnThongKeNo = new System.Windows.Forms.Button();
+            this.cboLop1 = new System.Windows.Forms.ComboBox();
+            this.cboHocKy1 = new System.Windows.Forms.ComboBox();
+            this.cboNamHoc1 = new System.Windows.Forms.ComboBox();
+            this.tpDoanhThu = new System.Windows.Forms.TabPage();
+            this.lblTongDoanhThu = new System.Windows.Forms.Label();
+            this.label2 = new System.Windows.Forms.Label();
+            this.dgvDoanhThu = new System.Windows.Forms.DataGridView();
+            this.col2_MaPT = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col2_MaSV = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col2_HoTen = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col2_MaLop = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col2_HocKy = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col2_NamHoc = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col2_SoTien = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col2_NgayThu = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col2_HinhThuc = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.col2_NguoiThu = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.btnThongKeDoanhThu = new System.Windows.Forms.Button();
+            this.cboHinhThuc2 = new System.Windows.Forms.ComboBox();
+            this.cboHocKy2 = new System.Windows.Forms.ComboBox();
+            this.cboNamHoc2 = new System.Windows.Forms.ComboBox();
+
+            this.tabControl.SuspendLayout();
+            this.tbChuaDong.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvChuaDong)).BeginInit();
+            this.tpDoanhThu.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvDoanhThu)).BeginInit();
+            this.SuspendLayout();
             // 
             // tabControl
             // 
-            tabControl.Controls.Add(tbChuaDong);
-            tabControl.Controls.Add(tpDoanhThu);
-            tabControl.Dock = DockStyle.Fill;
-            tabControl.Location = new Point(0, 0);
-            tabControl.Name = "tabControl";
-            tabControl.SelectedIndex = 0;
-            tabControl.Size = new Size(1311, 540);
-            tabControl.TabIndex = 0;
+            this.tabControl.Controls.Add(this.tbChuaDong);
+            this.tabControl.Controls.Add(this.tpDoanhThu);
+            this.tabControl.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tabControl.Location = new System.Drawing.Point(0, 0);
+            this.tabControl.Name = "tabControl";
+            this.tabControl.SelectedIndex = 0;
+            this.tabControl.Size = new System.Drawing.Size(1008, 505);
+            this.tabControl.TabIndex = 0;
             // 
             // tbChuaDong
             // 
-            tbChuaDong.BackColor = Color.FromArgb(248, 250, 252);
-            tbChuaDong.Controls.Add(lblTongSVNo);
-            tbChuaDong.Controls.Add(label3);
-            tbChuaDong.Controls.Add(lblTongNo);
-            tbChuaDong.Controls.Add(label1);
-            tbChuaDong.Controls.Add(dgvChuaDong);
-            tbChuaDong.Controls.Add(btnThongKeNo);
-            tbChuaDong.Controls.Add(cboLop1);
-            tbChuaDong.Controls.Add(cboHocKy1);
-            tbChuaDong.Controls.Add(cboNamHoc1);
-            tbChuaDong.Location = new Point(4, 29);
-            tbChuaDong.Name = "tbChuaDong";
-            tbChuaDong.Padding = new Padding(3);
-            tbChuaDong.Size = new Size(1303, 507);
-            tbChuaDong.TabIndex = 0;
-            tbChuaDong.Text = "Danh sách SV chưa đóng học phí";
+            this.tbChuaDong.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.tbChuaDong.Controls.Add(this.lblTongSVNo);
+            this.tbChuaDong.Controls.Add(this.label3);
+            this.tbChuaDong.Controls.Add(this.lblTongNo);
+            this.tbChuaDong.Controls.Add(this.label1);
+            this.tbChuaDong.Controls.Add(this.dgvChuaDong);
+            this.tbChuaDong.Controls.Add(this.btnThongKeNo);
+            this.tbChuaDong.Controls.Add(this.cboLop1);
+            this.tbChuaDong.Controls.Add(this.cboHocKy1);
+            this.tbChuaDong.Controls.Add(this.cboNamHoc1);
+            this.tbChuaDong.Location = new System.Drawing.Point(4, 29);
+            this.tbChuaDong.Name = "tbChuaDong";
+            this.tbChuaDong.Padding = new System.Windows.Forms.Padding(3);
+            this.tbChuaDong.Size = new System.Drawing.Size(1000, 472);
+            this.tbChuaDong.TabIndex = 0;
+            this.tbChuaDong.Text = "Danh sách SV chưa đóng học phí";
             // 
             // lblTongSVNo
             // 
-            lblTongSVNo.AutoSize = true;
-            lblTongSVNo.Location = new Point(970, 445);
-            lblTongSVNo.Name = "lblTongSVNo";
-            lblTongSVNo.Size = new Size(87, 20);
-            lblTongSVNo.TabIndex = 8;
-            lblTongSVNo.Text = "0 sinh viên";
+            this.lblTongSVNo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblTongSVNo.AutoSize = true;
+            this.lblTongSVNo.Font = new System.Drawing.Font("Times New Roman", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTongSVNo.Location = new System.Drawing.Point(870, 434);
+            this.lblTongSVNo.Name = "lblTongSVNo";
+            this.lblTongSVNo.Size = new System.Drawing.Size(87, 23);
+            this.lblTongSVNo.TabIndex = 8;
+            this.lblTongSVNo.Text = "0 sinh viên";
             // 
             // label3
             // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Times New Roman", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label3.Location = new Point(737, 445);
-            label3.Name = "label3";
-            label3.Size = new Size(220, 23);
-            label3.TabIndex = 7;
-            label3.Text = "Tổng số sinh viên còn nợ:";
+            this.label3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Times New Roman", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label3.Location = new System.Drawing.Point(640, 434);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(220, 23);
+            this.label3.TabIndex = 7;
+            this.label3.Text = "Tổng số sinh viên còn nợ:";
             // 
             // lblTongNo
             // 
-            lblTongNo.AutoSize = true;
-            lblTongNo.Font = new Font("Times New Roman", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTongNo.Location = new Point(160, 445);
-            lblTongNo.Name = "lblTongNo";
-            lblTongNo.Size = new Size(67, 23);
-            lblTongNo.TabIndex = 6;
-            lblTongNo.Text = "0 VNĐ";
+            this.lblTongNo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.lblTongNo.AutoSize = true;
+            this.lblTongNo.Font = new System.Drawing.Font("Times New Roman", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTongNo.Location = new System.Drawing.Point(120, 434);
+            this.lblTongNo.Name = "lblTongNo";
+            this.lblTongNo.Size = new System.Drawing.Size(67, 23);
+            this.lblTongNo.TabIndex = 6;
+            this.lblTongNo.Text = "0 VNĐ";
             // 
             // label1
             // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Times New Roman", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label1.Location = new Point(65, 445);
-            label1.Name = "label1";
-            label1.Size = new Size(86, 23);
-            label1.TabIndex = 5;
-            label1.Text = "Tổng nợ:";
+            this.label1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Times New Roman", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(25, 434);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(86, 23);
+            this.label1.TabIndex = 5;
+            this.label1.Text = "Tổng nợ:";
             // 
             // dgvChuaDong
             // 
-            dgvChuaDong.AllowUserToAddRows = false;
-            dgvChuaDong.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridViewCellStyle1.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle1.BackColor = SystemColors.Control;
-            dataGridViewCellStyle1.Font = new Font("Times New Roman", 9F);
-            dataGridViewCellStyle1.ForeColor = SystemColors.WindowText;
-            dataGridViewCellStyle1.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle1.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle1.WrapMode = DataGridViewTriState.True;
-            dgvChuaDong.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
-            dgvChuaDong.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvChuaDong.Columns.AddRange(new DataGridViewColumn[] { col1_MaSV, col1_HoTen, col1_MaLop, col1_HocKy, col1_NamHoc, col1_PhaiDong, col1_DaDong, col1_ConNo, col1_TrangThai });
-            dgvChuaDong.Location = new Point(65, 85);
-            dgvChuaDong.Name = "dgvChuaDong";
-            dgvChuaDong.ReadOnly = true;
-            dgvChuaDong.RowHeadersVisible = false;
-            dgvChuaDong.RowHeadersWidth = 62;
-            dgvChuaDong.Size = new Size(1180, 340);
-            dgvChuaDong.TabIndex = 4;
+            this.dgvChuaDong.AllowUserToAddRows = false;
+            this.dgvChuaDong.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
+            | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.dgvChuaDong.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridViewCellStyle1.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle1.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle1.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            dataGridViewCellStyle1.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle1.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle1.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle1.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvChuaDong.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            this.dgvChuaDong.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvChuaDong.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.col1_MaSV,
+            this.col1_HoTen,
+            this.col1_MaLop,
+            this.col1_HocKy,
+            this.col1_NamHoc,
+            this.col1_PhaiDong,
+            this.col1_DaDong,
+            this.col1_ConNo,
+            this.col1_TrangThai});
+            this.dgvChuaDong.Location = new System.Drawing.Point(25, 65);
+            this.dgvChuaDong.Name = "dgvChuaDong";
+            this.dgvChuaDong.ReadOnly = true;
+            this.dgvChuaDong.RowHeadersVisible = false;
+            this.dgvChuaDong.Size = new System.Drawing.Size(950, 355);
+            this.dgvChuaDong.TabIndex = 4;
             // 
             // col1_MaSV
             // 
-            col1_MaSV.DataPropertyName = "MaSinhVien";
-            col1_MaSV.FillWeight = 90F;
-            col1_MaSV.HeaderText = "Mã SV";
-            col1_MaSV.MinimumWidth = 8;
-            col1_MaSV.Name = "col1_MaSV";
-            col1_MaSV.ReadOnly = true;
+            this.col1_MaSV.DataPropertyName = "MaSinhVien";
+            this.col1_MaSV.FillWeight = 90F;
+            this.col1_MaSV.HeaderText = "Mã SV";
+            this.col1_MaSV.MinimumWidth = 8;
+            this.col1_MaSV.Name = "col1_MaSV";
+            this.col1_MaSV.ReadOnly = true;
             // 
             // col1_HoTen
             // 
-            col1_HoTen.DataPropertyName = "HoTen";
-            col1_HoTen.FillWeight = 135F;
-            col1_HoTen.HeaderText = "Họ tên SV";
-            col1_HoTen.MinimumWidth = 8;
-            col1_HoTen.Name = "col1_HoTen";
-            col1_HoTen.ReadOnly = true;
+            this.col1_HoTen.DataPropertyName = "HoTen";
+            this.col1_HoTen.FillWeight = 135F;
+            this.col1_HoTen.HeaderText = "Họ tên SV";
+            this.col1_HoTen.MinimumWidth = 8;
+            this.col1_HoTen.Name = "col1_HoTen";
+            this.col1_HoTen.ReadOnly = true;
             // 
             // col1_MaLop
             // 
-            col1_MaLop.DataPropertyName = "MaLop";
-            col1_MaLop.HeaderText = "Lớp";
-            col1_MaLop.MinimumWidth = 8;
-            col1_MaLop.Name = "col1_MaLop";
-            col1_MaLop.ReadOnly = true;
+            this.col1_MaLop.DataPropertyName = "MaLop";
+            this.col1_MaLop.FillWeight = 110F;
+            this.col1_MaLop.HeaderText = "Lớp";
+            this.col1_MaLop.MinimumWidth = 8;
+            this.col1_MaLop.Name = "col1_MaLop";
+            this.col1_MaLop.ReadOnly = true;
             // 
             // col1_HocKy
             // 
-            col1_HocKy.DataPropertyName = "HocKy";
-            col1_HocKy.FillWeight = 50F;
-            col1_HocKy.HeaderText = "Kỳ";
-            col1_HocKy.MinimumWidth = 8;
-            col1_HocKy.Name = "col1_HocKy";
-            col1_HocKy.ReadOnly = true;
+            this.col1_HocKy.DataPropertyName = "HocKy";
+            this.col1_HocKy.FillWeight = 45F;
+            this.col1_HocKy.HeaderText = "Kỳ";
+            this.col1_HocKy.MinimumWidth = 8;
+            this.col1_HocKy.Name = "col1_HocKy";
+            this.col1_HocKy.ReadOnly = true;
             // 
             // col1_NamHoc
             // 
-            col1_NamHoc.DataPropertyName = "NamHoc";
-            col1_NamHoc.FillWeight = 85F;
-            col1_NamHoc.HeaderText = "Năm học";
-            col1_NamHoc.MinimumWidth = 8;
-            col1_NamHoc.Name = "col1_NamHoc";
-            col1_NamHoc.ReadOnly = true;
+            this.col1_NamHoc.DataPropertyName = "NamHoc";
+            this.col1_NamHoc.FillWeight = 90F;
+            this.col1_NamHoc.HeaderText = "Năm học";
+            this.col1_NamHoc.MinimumWidth = 8;
+            this.col1_NamHoc.Name = "col1_NamHoc";
+            this.col1_NamHoc.ReadOnly = true;
             // 
             // col1_PhaiDong
             // 
-            col1_PhaiDong.DataPropertyName = "ThucPhaiDong";
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleRight;
+            this.col1_PhaiDong.DataPropertyName = "ThucPhaiDong";
+            dataGridViewCellStyle2.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
             dataGridViewCellStyle2.Format = "N0";
-            col1_PhaiDong.DefaultCellStyle = dataGridViewCellStyle2;
-            col1_PhaiDong.FillWeight = 95F;
-            col1_PhaiDong.HeaderText = "Phải đóng";
-            col1_PhaiDong.MinimumWidth = 8;
-            col1_PhaiDong.Name = "col1_PhaiDong";
-            col1_PhaiDong.ReadOnly = true;
+            this.col1_PhaiDong.DefaultCellStyle = dataGridViewCellStyle2;
+            this.col1_PhaiDong.FillWeight = 95F;
+            this.col1_PhaiDong.HeaderText = "Phải đóng";
+            this.col1_PhaiDong.MinimumWidth = 8;
+            this.col1_PhaiDong.Name = "col1_PhaiDong";
+            this.col1_PhaiDong.ReadOnly = true;
             // 
             // col1_DaDong
             // 
-            col1_DaDong.DataPropertyName = "DaDong";
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleRight;
+            this.col1_DaDong.DataPropertyName = "DaDong";
+            dataGridViewCellStyle3.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
             dataGridViewCellStyle3.Format = "N0";
-            col1_DaDong.DefaultCellStyle = dataGridViewCellStyle3;
-            col1_DaDong.FillWeight = 95F;
-            col1_DaDong.HeaderText = "Đã đóng";
-            col1_DaDong.MinimumWidth = 8;
-            col1_DaDong.Name = "col1_DaDong";
-            col1_DaDong.ReadOnly = true;
+            this.col1_DaDong.DefaultCellStyle = dataGridViewCellStyle3;
+            this.col1_DaDong.FillWeight = 95F;
+            this.col1_DaDong.HeaderText = "Đã đóng";
+            this.col1_DaDong.MinimumWidth = 8;
+            this.col1_DaDong.Name = "col1_DaDong";
+            this.col1_DaDong.ReadOnly = true;
             // 
             // col1_ConNo
             // 
-            col1_ConNo.DataPropertyName = "ConNo";
-            dataGridViewCellStyle4.Alignment = DataGridViewContentAlignment.MiddleRight;
+            this.col1_ConNo.DataPropertyName = "ConNo";
+            dataGridViewCellStyle4.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
             dataGridViewCellStyle4.Format = "N0";
-            col1_ConNo.DefaultCellStyle = dataGridViewCellStyle4;
-            col1_ConNo.FillWeight = 95F;
-            col1_ConNo.HeaderText = "Còn nợ";
-            col1_ConNo.MinimumWidth = 8;
-            col1_ConNo.Name = "col1_ConNo";
-            col1_ConNo.ReadOnly = true;
+            this.col1_ConNo.DefaultCellStyle = dataGridViewCellStyle4;
+            this.col1_ConNo.FillWeight = 95F;
+            this.col1_ConNo.HeaderText = "Còn nợ";
+            this.col1_ConNo.MinimumWidth = 8;
+            this.col1_ConNo.Name = "col1_ConNo";
+            this.col1_ConNo.ReadOnly = true;
             // 
             // col1_TrangThai
             // 
-            col1_TrangThai.DataPropertyName = "TrangThaiDong";
-            col1_TrangThai.HeaderText = "Trạng thái";
-            col1_TrangThai.MinimumWidth = 8;
-            col1_TrangThai.Name = "col1_TrangThai";
-            col1_TrangThai.ReadOnly = true;
+            this.col1_TrangThai.DataPropertyName = "TrangThaiDong";
+            this.col1_TrangThai.FillWeight = 105F;
+            this.col1_TrangThai.HeaderText = "Trạng thái";
+            this.col1_TrangThai.MinimumWidth = 8;
+            this.col1_TrangThai.Name = "col1_TrangThai";
+            this.col1_TrangThai.ReadOnly = true;
             // 
             // btnThongKeNo
             // 
-            btnThongKeNo.Location = new Point(1013, 26);
-            btnThongKeNo.Name = "btnThongKeNo";
-            btnThongKeNo.Size = new Size(150, 34);
-            btnThongKeNo.TabIndex = 3;
-            btnThongKeNo.Text = "Thống Kê Nợ";
-            btnThongKeNo.UseVisualStyleBackColor = true;
-            btnThongKeNo.Click += btnThongKeNo_Click;
+            this.btnThongKeNo.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnThongKeNo.Location = new System.Drawing.Point(825, 19);
+            this.btnThongKeNo.Name = "btnThongKeNo";
+            this.btnThongKeNo.Size = new System.Drawing.Size(150, 34);
+            this.btnThongKeNo.TabIndex = 3;
+            this.btnThongKeNo.Text = "Thống Kê Nợ";
+            this.btnThongKeNo.UseVisualStyleBackColor = true;
+            this.btnThongKeNo.Click += new System.EventHandler(this.btnThongKeNo_Click);
             // 
             // cboLop1
             // 
-            cboLop1.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboLop1.FormattingEnabled = true;
-            cboLop1.Location = new Point(653, 29);
-            cboLop1.Name = "cboLop1";
-            cboLop1.Size = new Size(220, 28);
-            cboLop1.TabIndex = 2;
+            this.cboLop1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboLop1.FormattingEnabled = true;
+            this.cboLop1.Location = new System.Drawing.Point(505, 22);
+            this.cboLop1.Name = "cboLop1";
+            this.cboLop1.Size = new System.Drawing.Size(210, 28);
+            this.cboLop1.TabIndex = 2;
             // 
             // cboHocKy1
             // 
-            cboHocKy1.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboHocKy1.FormattingEnabled = true;
-            cboHocKy1.Location = new Point(393, 29);
-            cboHocKy1.Name = "cboHocKy1";
-            cboHocKy1.Size = new Size(220, 28);
-            cboHocKy1.TabIndex = 1;
+            this.cboHocKy1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboHocKy1.FormattingEnabled = true;
+            this.cboHocKy1.Location = new System.Drawing.Point(265, 22);
+            this.cboHocKy1.Name = "cboHocKy1";
+            this.cboHocKy1.Size = new System.Drawing.Size(210, 28);
+            this.cboHocKy1.TabIndex = 1;
             // 
             // cboNamHoc1
             // 
-            cboNamHoc1.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboNamHoc1.FormattingEnabled = true;
-            cboNamHoc1.Location = new Point(133, 29);
-            cboNamHoc1.Name = "cboNamHoc1";
-            cboNamHoc1.Size = new Size(220, 28);
-            cboNamHoc1.TabIndex = 0;
+            this.cboNamHoc1.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboNamHoc1.FormattingEnabled = true;
+            this.cboNamHoc1.Location = new System.Drawing.Point(25, 22);
+            this.cboNamHoc1.Name = "cboNamHoc1";
+            this.cboNamHoc1.Size = new System.Drawing.Size(210, 28);
+            this.cboNamHoc1.TabIndex = 0;
             // 
             // tpDoanhThu
             // 
-            tpDoanhThu.BackColor = Color.FromArgb(248, 250, 252);
-            tpDoanhThu.Controls.Add(lblTongDoanhThu);
-            tpDoanhThu.Controls.Add(label2);
-            tpDoanhThu.Controls.Add(dgvDoanhThu);
-            tpDoanhThu.Controls.Add(btnThongKeDoanhThu);
-            tpDoanhThu.Controls.Add(cboHinhThuc2);
-            tpDoanhThu.Controls.Add(cboHocKy2);
-            tpDoanhThu.Controls.Add(cboNamHoc2);
-            tpDoanhThu.Location = new Point(4, 29);
-            tpDoanhThu.Name = "tpDoanhThu";
-            tpDoanhThu.Padding = new Padding(3);
-            tpDoanhThu.Size = new Size(1303, 507);
-            tpDoanhThu.TabIndex = 1;
-            tpDoanhThu.Text = "Thống kê thu học phí";
+            this.tpDoanhThu.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(248)))), ((int)(((byte)(250)))), ((int)(((byte)(252)))));
+            this.tpDoanhThu.Controls.Add(this.lblTongDoanhThu);
+            this.tpDoanhThu.Controls.Add(this.label2);
+            this.tpDoanhThu.Controls.Add(this.dgvDoanhThu);
+            this.tpDoanhThu.Controls.Add(this.btnThongKeDoanhThu);
+            this.tpDoanhThu.Controls.Add(this.cboHinhThuc2);
+            this.tpDoanhThu.Controls.Add(this.cboHocKy2);
+            this.tpDoanhThu.Controls.Add(this.cboNamHoc2);
+            this.tpDoanhThu.Location = new System.Drawing.Point(4, 29);
+            this.tpDoanhThu.Name = "tpDoanhThu";
+            this.tpDoanhThu.Padding = new System.Windows.Forms.Padding(3);
+            this.tpDoanhThu.Size = new System.Drawing.Size(1000, 472);
+            this.tpDoanhThu.TabIndex = 1;
+            this.tpDoanhThu.Text = "Thống kê thu học phí";
             // 
             // lblTongDoanhThu
             // 
-            lblTongDoanhThu.AutoSize = true;
-            lblTongDoanhThu.Font = new Font("Times New Roman", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblTongDoanhThu.Location = new Point(140, 445);
-            lblTongDoanhThu.Name = "lblTongDoanhThu";
-            lblTongDoanhThu.Size = new Size(67, 23);
-            lblTongDoanhThu.TabIndex = 6;
-            lblTongDoanhThu.Text = "0 VNĐ";
+            this.lblTongDoanhThu.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.lblTongDoanhThu.AutoSize = true;
+            this.lblTongDoanhThu.Font = new System.Drawing.Font("Times New Roman", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTongDoanhThu.Location = new System.Drawing.Point(125, 434);
+            this.lblTongDoanhThu.Name = "lblTongDoanhThu";
+            this.lblTongDoanhThu.Size = new System.Drawing.Size(67, 23);
+            this.lblTongDoanhThu.TabIndex = 6;
+            this.lblTongDoanhThu.Text = "0 VNĐ";
             // 
             // label2
             // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Times New Roman", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label2.Location = new Point(40, 445);
-            label2.Name = "label2";
-            label2.Size = new Size(92, 23);
-            label2.TabIndex = 5;
-            label2.Text = "Tổng thu:";
+            this.label2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Times New Roman", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label2.Location = new System.Drawing.Point(25, 434);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(92, 23);
+            this.label2.TabIndex = 5;
+            this.label2.Text = "Tổng thu:";
             // 
             // dgvDoanhThu
             // 
-            dgvDoanhThu.AllowUserToAddRows = false;
-            dgvDoanhThu.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridViewCellStyle5.Alignment = DataGridViewContentAlignment.MiddleCenter;
-            dataGridViewCellStyle5.BackColor = SystemColors.Control;
-            dataGridViewCellStyle5.Font = new Font("Times New Roman", 9F);
-            dataGridViewCellStyle5.ForeColor = SystemColors.WindowText;
-            dataGridViewCellStyle5.SelectionBackColor = SystemColors.Highlight;
-            dataGridViewCellStyle5.SelectionForeColor = SystemColors.HighlightText;
-            dataGridViewCellStyle5.WrapMode = DataGridViewTriState.True;
-            dgvDoanhThu.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
-            dgvDoanhThu.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvDoanhThu.Columns.AddRange(new DataGridViewColumn[] { col2_MaPT, col2_MaSV, col2_HoTen, col2_MaLop, col2_HocKy, col2_NamHoc, col2_SoTien, col2_NgayThu, col2_HinhThuc, col2_NguoiThu });
-            dgvDoanhThu.Location = new Point(8, 85);
-            dgvDoanhThu.Name = "dgvDoanhThu";
-            dgvDoanhThu.ReadOnly = true;
-            dgvDoanhThu.RowHeadersVisible = false;
-            dgvDoanhThu.RowHeadersWidth = 62;
-            dgvDoanhThu.Size = new Size(1288, 340);
-            dgvDoanhThu.TabIndex = 4;
+            this.dgvDoanhThu.AllowUserToAddRows = false;
+            this.dgvDoanhThu.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
+            | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.dgvDoanhThu.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            dataGridViewCellStyle5.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
+            dataGridViewCellStyle5.BackColor = System.Drawing.SystemColors.Control;
+            dataGridViewCellStyle5.Font = new System.Drawing.Font("Times New Roman", 9F, System.Drawing.FontStyle.Bold);
+            dataGridViewCellStyle5.ForeColor = System.Drawing.SystemColors.WindowText;
+            dataGridViewCellStyle5.SelectionBackColor = System.Drawing.SystemColors.Highlight;
+            dataGridViewCellStyle5.SelectionForeColor = System.Drawing.SystemColors.HighlightText;
+            dataGridViewCellStyle5.WrapMode = System.Windows.Forms.DataGridViewTriState.False;
+            this.dgvDoanhThu.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle5;
+            this.dgvDoanhThu.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvDoanhThu.Columns.AddRange(new System.Windows.Forms.DataGridViewColumn[] {
+            this.col2_MaPT,
+            this.col2_MaSV,
+            this.col2_HoTen,
+            this.col2_MaLop,
+            this.col2_HocKy,
+            this.col2_NamHoc,
+            this.col2_SoTien,
+            this.col2_NgayThu,
+            this.col2_HinhThuc,
+            this.col2_NguoiThu});
+            this.dgvDoanhThu.Location = new System.Drawing.Point(25, 65);
+            this.dgvDoanhThu.Name = "dgvDoanhThu";
+            this.dgvDoanhThu.ReadOnly = true;
+            this.dgvDoanhThu.RowHeadersVisible = false;
+            this.dgvDoanhThu.Size = new System.Drawing.Size(950, 355);
+            this.dgvDoanhThu.TabIndex = 4;
             // 
             // col2_MaPT
             // 
-            col2_MaPT.DataPropertyName = "MaPhieuThu";
-            col2_MaPT.FillWeight = 60F;
-            col2_MaPT.HeaderText = "Mã PT";
-            col2_MaPT.MinimumWidth = 8;
-            col2_MaPT.Name = "col2_MaPT";
-            col2_MaPT.ReadOnly = true;
+            this.col2_MaPT.DataPropertyName = "MaPhieuThu";
+            this.col2_MaPT.FillWeight = 60F;
+            this.col2_MaPT.HeaderText = "Mã PT";
+            this.col2_MaPT.MinimumWidth = 8;
+            this.col2_MaPT.Name = "col2_MaPT";
+            this.col2_MaPT.ReadOnly = true;
             // 
             // col2_MaSV
             // 
-            col2_MaSV.DataPropertyName = "MaSinhVien";
-            col2_MaSV.FillWeight = 90F;
-            col2_MaSV.HeaderText = "Mã SV";
-            col2_MaSV.MinimumWidth = 8;
-            col2_MaSV.Name = "col2_MaSV";
-            col2_MaSV.ReadOnly = true;
+            this.col2_MaSV.DataPropertyName = "MaSinhVien";
+            this.col2_MaSV.FillWeight = 90F;
+            this.col2_MaSV.HeaderText = "Mã SV";
+            this.col2_MaSV.MinimumWidth = 8;
+            this.col2_MaSV.Name = "col2_MaSV";
+            this.col2_MaSV.ReadOnly = true;
             // 
             // col2_HoTen
             // 
-            col2_HoTen.DataPropertyName = "HoTen";
-            col2_HoTen.FillWeight = 130F;
-            col2_HoTen.HeaderText = "Họ tên SV";
-            col2_HoTen.MinimumWidth = 8;
-            col2_HoTen.Name = "col2_HoTen";
-            col2_HoTen.ReadOnly = true;
+            this.col2_HoTen.DataPropertyName = "HoTen";
+            this.col2_HoTen.FillWeight = 130F;
+            this.col2_HoTen.HeaderText = "Họ tên SV";
+            this.col2_HoTen.MinimumWidth = 8;
+            this.col2_HoTen.Name = "col2_HoTen";
+            this.col2_HoTen.ReadOnly = true;
             // 
             // col2_MaLop
             // 
-            col2_MaLop.DataPropertyName = "MaLop";
-            col2_MaLop.FillWeight = 95F;
-            col2_MaLop.HeaderText = "Lớp";
-            col2_MaLop.MinimumWidth = 8;
-            col2_MaLop.Name = "col2_MaLop";
-            col2_MaLop.ReadOnly = true;
+            this.col2_MaLop.DataPropertyName = "MaLop";
+            this.col2_MaLop.FillWeight = 110F;
+            this.col2_MaLop.HeaderText = "Lớp";
+            this.col2_MaLop.MinimumWidth = 8;
+            this.col2_MaLop.Name = "col2_MaLop";
+            this.col2_MaLop.ReadOnly = true;
             // 
             // col2_HocKy
             // 
-            col2_HocKy.DataPropertyName = "HocKy";
-            col2_HocKy.FillWeight = 45F;
-            col2_HocKy.HeaderText = "Kỳ";
-            col2_HocKy.MinimumWidth = 8;
-            col2_HocKy.Name = "col2_HocKy";
-            col2_HocKy.ReadOnly = true;
+            this.col2_HocKy.DataPropertyName = "HocKy";
+            this.col2_HocKy.FillWeight = 45F;
+            this.col2_HocKy.HeaderText = "Kỳ";
+            this.col2_HocKy.MinimumWidth = 8;
+            this.col2_HocKy.Name = "col2_HocKy";
+            this.col2_HocKy.ReadOnly = true;
             // 
             // col2_NamHoc
             // 
-            col2_NamHoc.DataPropertyName = "NamHoc";
-            col2_NamHoc.FillWeight = 80F;
-            col2_NamHoc.HeaderText = "Năm học";
-            col2_NamHoc.MinimumWidth = 8;
-            col2_NamHoc.Name = "col2_NamHoc";
-            col2_NamHoc.ReadOnly = true;
+            this.col2_NamHoc.DataPropertyName = "NamHoc";
+            this.col2_NamHoc.FillWeight = 85F;
+            this.col2_NamHoc.HeaderText = "Năm học";
+            this.col2_NamHoc.MinimumWidth = 8;
+            this.col2_NamHoc.Name = "col2_NamHoc";
+            this.col2_NamHoc.ReadOnly = true;
             // 
             // col2_SoTien
             // 
-            col2_SoTien.DataPropertyName = "SoTienThu";
-            dataGridViewCellStyle6.Alignment = DataGridViewContentAlignment.MiddleRight;
+            this.col2_SoTien.DataPropertyName = "SoTienThu";
+            dataGridViewCellStyle6.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleRight;
             dataGridViewCellStyle6.Format = "N0";
-            col2_SoTien.DefaultCellStyle = dataGridViewCellStyle6;
-            col2_SoTien.FillWeight = 95F;
-            col2_SoTien.HeaderText = "Số tiền thu";
-            col2_SoTien.MinimumWidth = 8;
-            col2_SoTien.Name = "col2_SoTien";
-            col2_SoTien.ReadOnly = true;
+            this.col2_SoTien.DefaultCellStyle = dataGridViewCellStyle6;
+            this.col2_SoTien.FillWeight = 95F;
+            this.col2_SoTien.HeaderText = "Số tiền thu";
+            this.col2_SoTien.MinimumWidth = 8;
+            this.col2_SoTien.Name = "col2_SoTien";
+            this.col2_SoTien.ReadOnly = true;
             // 
             // col2_NgayThu
             // 
-            col2_NgayThu.DataPropertyName = "NgayThu";
-            dataGridViewCellStyle7.Alignment = DataGridViewContentAlignment.MiddleCenter;
+            this.col2_NgayThu.DataPropertyName = "NgayThu";
+            dataGridViewCellStyle7.Alignment = System.Windows.Forms.DataGridViewContentAlignment.MiddleCenter;
             dataGridViewCellStyle7.Format = "dd/MM/yyyy";
-            col2_NgayThu.DefaultCellStyle = dataGridViewCellStyle7;
-            col2_NgayThu.FillWeight = 85F;
-            col2_NgayThu.HeaderText = "Ngày thu";
-            col2_NgayThu.MinimumWidth = 8;
-            col2_NgayThu.Name = "col2_NgayThu";
-            col2_NgayThu.ReadOnly = true;
+            this.col2_NgayThu.DefaultCellStyle = dataGridViewCellStyle7;
+            this.col2_NgayThu.FillWeight = 85F;
+            this.col2_NgayThu.HeaderText = "Ngày thu";
+            this.col2_NgayThu.MinimumWidth = 8;
+            this.col2_NgayThu.Name = "col2_NgayThu";
+            this.col2_NgayThu.ReadOnly = true;
             // 
             // col2_HinhThuc
             // 
-            col2_HinhThuc.DataPropertyName = "HinhThucThanhToan";
-            col2_HinhThuc.FillWeight = 90F;
-            col2_HinhThuc.HeaderText = "Hình thức";
-            col2_HinhThuc.MinimumWidth = 8;
-            col2_HinhThuc.Name = "col2_HinhThuc";
-            col2_HinhThuc.ReadOnly = true;
+            this.col2_HinhThuc.DataPropertyName = "HinhThucThanhToan";
+            this.col2_HinhThuc.FillWeight = 105F;
+            this.col2_HinhThuc.HeaderText = "Hình thức";
+            this.col2_HinhThuc.MinimumWidth = 8;
+            this.col2_HinhThuc.Name = "col2_HinhThuc";
+            this.col2_HinhThuc.ReadOnly = true;
             // 
             // col2_NguoiThu
             // 
-            col2_NguoiThu.DataPropertyName = "NguoiThu";
-            col2_NguoiThu.FillWeight = 95F;
-            col2_NguoiThu.HeaderText = "Người thu";
-            col2_NguoiThu.MinimumWidth = 8;
-            col2_NguoiThu.Name = "col2_NguoiThu";
-            col2_NguoiThu.ReadOnly = true;
+            this.col2_NguoiThu.DataPropertyName = "NguoiThu";
+            this.col2_NguoiThu.FillWeight = 105F;
+            this.col2_NguoiThu.HeaderText = "Người thu";
+            this.col2_NguoiThu.MinimumWidth = 8;
+            this.col2_NguoiThu.Name = "col2_NguoiThu";
+            this.col2_NguoiThu.ReadOnly = true;
             // 
             // btnThongKeDoanhThu
             // 
-            btnThongKeDoanhThu.Location = new Point(999, 26);
-            btnThongKeDoanhThu.Name = "btnThongKeDoanhThu";
-            btnThongKeDoanhThu.Size = new Size(150, 34);
-            btnThongKeDoanhThu.TabIndex = 3;
-            btnThongKeDoanhThu.Text = "Thống Kê";
-            btnThongKeDoanhThu.UseVisualStyleBackColor = true;
-            btnThongKeDoanhThu.Click += btnThongKeDoanhThu_Click;
+            this.btnThongKeDoanhThu.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.btnThongKeDoanhThu.Location = new System.Drawing.Point(825, 19);
+            this.btnThongKeDoanhThu.Name = "btnThongKeDoanhThu";
+            this.btnThongKeDoanhThu.Size = new System.Drawing.Size(150, 34);
+            this.btnThongKeDoanhThu.TabIndex = 3;
+            this.btnThongKeDoanhThu.Text = "Thống Kê";
+            this.btnThongKeDoanhThu.UseVisualStyleBackColor = true;
+            this.btnThongKeDoanhThu.Click += new System.EventHandler(this.btnThongKeDoanhThu_Click);
             // 
             // cboHinhThuc2
             // 
-            cboHinhThuc2.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboHinhThuc2.FormattingEnabled = true;
-            cboHinhThuc2.Location = new Point(639, 29);
-            cboHinhThuc2.Name = "cboHinhThuc2";
-            cboHinhThuc2.Size = new Size(220, 28);
-            cboHinhThuc2.TabIndex = 2;
+            this.cboHinhThuc2.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboHinhThuc2.FormattingEnabled = true;
+            this.cboHinhThuc2.Location = new System.Drawing.Point(505, 22);
+            this.cboHinhThuc2.Name = "cboHinhThuc2";
+            this.cboHinhThuc2.Size = new System.Drawing.Size(210, 28);
+            this.cboHinhThuc2.TabIndex = 2;
             // 
             // cboHocKy2
             // 
-            cboHocKy2.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboHocKy2.FormattingEnabled = true;
-            cboHocKy2.Location = new Point(379, 29);
-            cboHocKy2.Name = "cboHocKy2";
-            cboHocKy2.Size = new Size(220, 28);
-            cboHocKy2.TabIndex = 1;
+            this.cboHocKy2.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboHocKy2.FormattingEnabled = true;
+            this.cboHocKy2.Location = new System.Drawing.Point(265, 22);
+            this.cboHocKy2.Name = "cboHocKy2";
+            this.cboHocKy2.Size = new System.Drawing.Size(210, 28);
+            this.cboHocKy2.TabIndex = 1;
             // 
             // cboNamHoc2
             // 
-            cboNamHoc2.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboNamHoc2.FormattingEnabled = true;
-            cboNamHoc2.Location = new Point(119, 29);
-            cboNamHoc2.Name = "cboNamHoc2";
-            cboNamHoc2.Size = new Size(220, 28);
-            cboNamHoc2.TabIndex = 0;
+            this.cboNamHoc2.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
+            this.cboNamHoc2.FormattingEnabled = true;
+            this.cboNamHoc2.Location = new System.Drawing.Point(25, 22);
+            this.cboNamHoc2.Name = "cboNamHoc2";
+            this.cboNamHoc2.Size = new System.Drawing.Size(210, 28);
+            this.cboNamHoc2.TabIndex = 0;
             // 
             // BaoCao
             // 
-            AutoScaleDimensions = new SizeF(10F, 20F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1311, 540);
-            Controls.Add(tabControl);
-            Font = new Font("Times New Roman", 9F);
-            ForeColor = Color.FromArgb(30, 41, 59);
-            Name = "BaoCao";
-            StartPosition = FormStartPosition.CenterScreen;
-            Text = "Báo cáo thống kê học phí";
-            Load += BaoCao_Load;
-            tabControl.ResumeLayout(false);
-            tbChuaDong.ResumeLayout(false);
-            tbChuaDong.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvChuaDong).EndInit();
-            tpDoanhThu.ResumeLayout(false);
-            tpDoanhThu.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)dgvDoanhThu).EndInit();
-            ResumeLayout(false);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 20F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(1008, 505);
+            this.Controls.Add(this.tabControl);
+            this.Font = new System.Drawing.Font("Times New Roman", 9F);
+            this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.Name = "BaoCao";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Báo cáo thống kê học phí";
+            this.Load += new System.EventHandler(this.BaoCao_Load);
+            this.tabControl.ResumeLayout(false);
+            this.tbChuaDong.ResumeLayout(false);
+            this.tbChuaDong.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvChuaDong)).EndInit();
+            this.tpDoanhThu.ResumeLayout(false);
+            this.tpDoanhThu.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvDoanhThu)).EndInit();
+            this.ResumeLayout(false);
         }
 
         #endregion
@@ -550,7 +586,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn col2_NgayThu;
         private System.Windows.Forms.DataGridViewTextBoxColumn col2_HinhThuc;
         private System.Windows.Forms.DataGridViewTextBoxColumn col2_NguoiThu;
-        private Label lblTongSVNo;
-        private Label label3;
+        private System.Windows.Forms.Label lblTongSVNo;
+        private System.Windows.Forms.Label label3;
     }
 }
