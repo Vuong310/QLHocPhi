@@ -490,5 +490,21 @@ namespace GiaoDien
         {
             HienThiManHinhChao();
         }
+
+        private void OpenChildForm(Form childForm)
+        {
+            // Xóa form cũ ra khỏi panel hiển thị
+            pnlContent.Controls.Clear();
+
+            // Cấu hình nhúng Form con
+            childForm.TopLevel = false;
+            childForm.FormBorderStyle = FormBorderStyle.None;
+            childForm.Dock = DockStyle.Fill; // Bắt buộc phải có để Form nhúng tràn khít pnlContent
+
+            pnlContent.Controls.Add(childForm);
+            pnlContent.Tag = childForm;
+            childForm.BringToFront();
+            childForm.Show();
+        }
     }
 }

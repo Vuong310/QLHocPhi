@@ -2,15 +2,8 @@
 {
     partial class frmLopHoc
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,184 +15,242 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            btnXoa = new Button();
-            btnSua = new Button();
-            btnThem = new Button();
-            dgvLopHoc = new DataGridView();
-            txtMaLop = new TextBox();
-            label1 = new Label();
-            label2 = new Label();
-            label3 = new Label();
-            label4 = new Label();
-            txtTenLop = new TextBox();
-            txtNienKhoa = new TextBox();
-            txtKhoa = new TextBox();
-            btnLamMoi = new Button();
-            ((System.ComponentModel.ISupportInitialize)dgvLopHoc).BeginInit();
-            SuspendLayout();
+            this.pnlInput = new System.Windows.Forms.Panel();
+            this.grpThongTin = new System.Windows.Forms.GroupBox();
+            this.lblMaLop = new System.Windows.Forms.Label();
+            this.txtMaLop = new System.Windows.Forms.TextBox();
+            this.lblTenLop = new System.Windows.Forms.Label();
+            this.txtTenLop = new System.Windows.Forms.TextBox();
+            this.lblKhoa = new System.Windows.Forms.Label();
+            this.txtKhoa = new System.Windows.Forms.TextBox();
+            this.lblNienKhoa = new System.Windows.Forms.Label();
+            this.txtNienKhoa = new System.Windows.Forms.TextBox();
+
+            this.pnlToolBar = new System.Windows.Forms.Panel();
+            this.btnThem = new System.Windows.Forms.Button();
+            this.btnSua = new System.Windows.Forms.Button();
+            this.btnXoa = new System.Windows.Forms.Button();
+            this.btnLamMoi = new System.Windows.Forms.Button();
+            this.txtTimKiem = new System.Windows.Forms.TextBox();
+            this.btnTimKiem = new System.Windows.Forms.Button();
+
+            this.pnlGrid = new System.Windows.Forms.Panel();
+            this.grpDanhSach = new System.Windows.Forms.GroupBox();
+            this.dgvLopHoc = new System.Windows.Forms.DataGridView();
+
+            this.pnlInput.SuspendLayout();
+            this.grpThongTin.SuspendLayout();
+            this.pnlToolBar.SuspendLayout();
+            this.pnlGrid.SuspendLayout();
+            this.grpDanhSach.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvLopHoc)).BeginInit();
+            this.SuspendLayout();
+
             // 
-            // btnXoa
+            // pnlInput
             // 
-            btnXoa.Location = new Point(189, 111);
-            btnXoa.Name = "btnXoa";
-            btnXoa.Size = new Size(63, 29);
-            btnXoa.TabIndex = 30;
-            btnXoa.Text = "Xóa";
-            btnXoa.UseVisualStyleBackColor = true;
-            btnXoa.Click += btnXoa_Click;
+            this.pnlInput.Controls.Add(this.grpThongTin);
+            this.pnlInput.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlInput.Location = new System.Drawing.Point(10, 10);
+            this.pnlInput.Name = "pnlInput";
+            this.pnlInput.Size = new System.Drawing.Size(1100, 100);
+            this.pnlInput.TabIndex = 0;
+
             // 
-            // btnSua
+            // grpThongTin
             // 
-            btnSua.Location = new Point(120, 111);
-            btnSua.Name = "btnSua";
-            btnSua.Size = new Size(63, 29);
-            btnSua.TabIndex = 28;
-            btnSua.Text = "Sửa";
-            btnSua.UseVisualStyleBackColor = true;
-            btnSua.Click += btnSua_Click;
+            this.grpThongTin.Controls.Add(this.lblMaLop);
+            this.grpThongTin.Controls.Add(this.txtMaLop);
+            this.grpThongTin.Controls.Add(this.lblTenLop);
+            this.grpThongTin.Controls.Add(this.txtTenLop);
+            this.grpThongTin.Controls.Add(this.lblKhoa);
+            this.grpThongTin.Controls.Add(this.txtKhoa);
+            this.grpThongTin.Controls.Add(this.lblNienKhoa);
+            this.grpThongTin.Controls.Add(this.txtNienKhoa);
+            this.grpThongTin.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.grpThongTin.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.grpThongTin.Location = new System.Drawing.Point(0, 0);
+            this.grpThongTin.Name = "grpThongTin";
+            this.grpThongTin.Size = new System.Drawing.Size(1100, 100);
+            this.grpThongTin.TabIndex = 0;
+            this.grpThongTin.TabStop = false;
+            this.grpThongTin.Text = "THÔNG TIN LỚP HỌC";
+
+            // Cột 1
+            this.lblMaLop.AutoSize = true;
+            this.lblMaLop.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblMaLop.Location = new System.Drawing.Point(20, 30);
+            this.lblMaLop.Text = "Mã lớp:";
+
+            this.txtMaLop.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtMaLop.Location = new System.Drawing.Point(100, 27);
+            this.txtMaLop.Size = new System.Drawing.Size(400, 25);
+
+            this.lblTenLop.AutoSize = true;
+            this.lblTenLop.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblTenLop.Location = new System.Drawing.Point(20, 65);
+            this.lblTenLop.Text = "Tên lớp:";
+
+            this.txtTenLop.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtTenLop.Location = new System.Drawing.Point(100, 62);
+            this.txtTenLop.Size = new System.Drawing.Size(400, 25);
+
+            // Cột 2
+            this.lblKhoa.AutoSize = true;
+            this.lblKhoa.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            this.lblKhoa.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblKhoa.Location = new System.Drawing.Point(540, 30);
+            this.lblKhoa.Text = "Khoa:";
+
+            this.txtKhoa.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            this.txtKhoa.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtKhoa.Location = new System.Drawing.Point(630, 27);
+            this.txtKhoa.Size = new System.Drawing.Size(450, 25);
+
+            this.lblNienKhoa.AutoSize = true;
+            this.lblNienKhoa.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            this.lblNienKhoa.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.lblNienKhoa.Location = new System.Drawing.Point(540, 65);
+            this.lblNienKhoa.Text = "Niên khóa:";
+
+            this.txtNienKhoa.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            this.txtNienKhoa.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.txtNienKhoa.Location = new System.Drawing.Point(630, 62);
+            this.txtNienKhoa.Size = new System.Drawing.Size(450, 25);
+
             // 
-            // btnThem
+            // pnlToolBar
             // 
-            btnThem.Location = new Point(51, 111);
-            btnThem.Name = "btnThem";
-            btnThem.Size = new Size(63, 29);
-            btnThem.TabIndex = 27;
-            btnThem.Text = "Thêm";
-            btnThem.UseVisualStyleBackColor = true;
-            btnThem.Click += btnThem_Click;
+            this.pnlToolBar.Controls.Add(this.btnThem);
+            this.pnlToolBar.Controls.Add(this.btnSua);
+            this.pnlToolBar.Controls.Add(this.btnXoa);
+            this.pnlToolBar.Controls.Add(this.btnLamMoi);
+            this.pnlToolBar.Controls.Add(this.txtTimKiem);
+            this.pnlToolBar.Controls.Add(this.btnTimKiem);
+            this.pnlToolBar.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlToolBar.Location = new System.Drawing.Point(10, 110);
+            this.pnlToolBar.Name = "pnlToolBar";
+            this.pnlToolBar.Size = new System.Drawing.Size(1100, 45);
+            this.pnlToolBar.TabIndex = 1;
+
+            this.btnThem.Location = new System.Drawing.Point(0, 8);
+            this.btnThem.Size = new System.Drawing.Size(85, 30);
+            this.btnThem.Text = "Thêm";
+
+            this.btnSua.Location = new System.Drawing.Point(95, 8);
+            this.btnSua.Size = new System.Drawing.Size(85, 30);
+            this.btnSua.Text = "Sửa";
+
+            this.btnXoa.Location = new System.Drawing.Point(190, 8);
+            this.btnXoa.Size = new System.Drawing.Size(85, 30);
+            this.btnXoa.Text = "Xóa";
+
+            this.btnLamMoi.Location = new System.Drawing.Point(285, 8);
+            this.btnLamMoi.Size = new System.Drawing.Size(95, 30);
+            this.btnLamMoi.Text = "Làm mới";
+
+            this.txtTimKiem.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            this.txtTimKiem.Font = new System.Drawing.Font("Segoe UI", 9.5F);
+            this.txtTimKiem.Location = new System.Drawing.Point(740, 9);
+            this.txtTimKiem.Size = new System.Drawing.Size(250, 26);
+
+            this.btnTimKiem.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            this.btnTimKiem.Location = new System.Drawing.Point(1000, 8);
+            this.btnTimKiem.Size = new System.Drawing.Size(100, 28);
+            this.btnTimKiem.Text = "Tìm kiếm";
+
+            // 
+            // pnlGrid
+            // 
+            this.pnlGrid.Controls.Add(this.grpDanhSach);
+            this.pnlGrid.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlGrid.Location = new System.Drawing.Point(10, 155);
+            this.pnlGrid.Name = "pnlGrid";
+            this.pnlGrid.Padding = new System.Windows.Forms.Padding(0, 5, 0, 0);
+            this.pnlGrid.Size = new System.Drawing.Size(1100, 485);
+            this.pnlGrid.TabIndex = 2;
+
+            // 
+            // grpDanhSach
+            // 
+            this.grpDanhSach.Controls.Add(this.dgvLopHoc);
+            this.grpDanhSach.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.grpDanhSach.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
+            this.grpDanhSach.Location = new System.Drawing.Point(0, 5);
+            this.grpDanhSach.Name = "grpDanhSach";
+            this.grpDanhSach.Size = new System.Drawing.Size(1100, 480);
+            this.grpDanhSach.TabIndex = 0;
+            this.grpDanhSach.TabStop = false;
+            this.grpDanhSach.Text = "DANH SÁCH LỚP HỌC";
+
             // 
             // dgvLopHoc
             // 
-            dgvLopHoc.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvLopHoc.Location = new Point(51, 160);
-            dgvLopHoc.Name = "dgvLopHoc";
-            dgvLopHoc.RowHeadersWidth = 51;
-            dgvLopHoc.Size = new Size(812, 233);
-            dgvLopHoc.TabIndex = 26;
-            dgvLopHoc.CellClick += dgvLopHoc_CellClick;
-            // 
-            // txtMaLop
-            // 
-            txtMaLop.Location = new Point(164, 32);
-            txtMaLop.Name = "txtMaLop";
-            txtMaLop.Size = new Size(249, 27);
-            txtMaLop.TabIndex = 25;
-            // 
-            // label1
-            // 
-            label1.AutoSize = true;
-            label1.Location = new Point(51, 35);
-            label1.Name = "label1";
-            label1.Size = new Size(59, 20);
-            label1.TabIndex = 24;
-            label1.Text = "Mã lớp:";
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Location = new Point(51, 68);
-            label2.Name = "label2";
-            label2.Size = new Size(61, 20);
-            label2.TabIndex = 31;
-            label2.Text = "Tên lớp:";
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Location = new Point(501, 35);
-            label3.Name = "label3";
-            label3.Size = new Size(79, 20);
-            label3.TabIndex = 32;
-            label3.Text = "Niên khóa:";
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Location = new Point(501, 68);
-            label4.Name = "label4";
-            label4.Size = new Size(50, 20);
-            label4.TabIndex = 33;
-            label4.Text = "Khoa: ";
-            // 
-            // txtTenLop
-            // 
-            txtTenLop.Location = new Point(164, 65);
-            txtTenLop.Name = "txtTenLop";
-            txtTenLop.Size = new Size(249, 27);
-            txtTenLop.TabIndex = 34;
-            // 
-            // txtNienKhoa
-            // 
-            txtNienKhoa.Location = new Point(614, 32);
-            txtNienKhoa.Name = "txtNienKhoa";
-            txtNienKhoa.Size = new Size(249, 27);
-            txtNienKhoa.TabIndex = 35;
-            // 
-            // txtKhoa
-            // 
-            txtKhoa.Location = new Point(614, 65);
-            txtKhoa.Name = "txtKhoa";
-            txtKhoa.Size = new Size(249, 27);
-            txtKhoa.TabIndex = 36;
-            // 
-            // btnLamMoi
-            // 
-            btnLamMoi.Location = new Point(258, 111);
-            btnLamMoi.Name = "btnLamMoi";
-            btnLamMoi.Size = new Size(95, 29);
-            btnLamMoi.TabIndex = 37;
-            btnLamMoi.Text = "Làm mới";
-            btnLamMoi.UseVisualStyleBackColor = true;
-            btnLamMoi.Click += btnLamMoi_Click;
+            this.dgvLopHoc.AllowUserToAddRows = false;
+            this.dgvLopHoc.AllowUserToDeleteRows = false;
+            this.dgvLopHoc.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
+            this.dgvLopHoc.BackgroundColor = System.Drawing.Color.White;
+            this.dgvLopHoc.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.dgvLopHoc.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dgvLopHoc.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.dgvLopHoc.Location = new System.Drawing.Point(3, 22);
+            this.dgvLopHoc.Name = "dgvLopHoc";
+            this.dgvLopHoc.ReadOnly = true;
+            this.dgvLopHoc.RowHeadersWidth = 30;
+            this.dgvLopHoc.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvLopHoc.Size = new System.Drawing.Size(1094, 455);
+            this.dgvLopHoc.TabIndex = 0;
+
             // 
             // frmLopHoc
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1099, 450);
-            Controls.Add(btnLamMoi);
-            Controls.Add(txtKhoa);
-            Controls.Add(txtNienKhoa);
-            Controls.Add(txtTenLop);
-            Controls.Add(label4);
-            Controls.Add(label3);
-            Controls.Add(label2);
-            Controls.Add(btnXoa);
-            Controls.Add(btnSua);
-            Controls.Add(btnThem);
-            Controls.Add(dgvLopHoc);
-            Controls.Add(txtMaLop);
-            Controls.Add(label1);
-            Name = "frmLopHoc";
-            Text = "Lớp học";
-            Load += FrmLopHoc_Load;
-            Click += FrmLopHoc_Load;
-            ((System.ComponentModel.ISupportInitialize)dgvLopHoc).EndInit();
-            ResumeLayout(false);
-            PerformLayout();
+            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(1120, 650);
+            this.Controls.Add(this.pnlGrid);
+            this.Controls.Add(this.pnlToolBar);
+            this.Controls.Add(this.pnlInput);
+            this.Name = "frmLopHoc";
+            this.Padding = new System.Windows.Forms.Padding(10);
+            this.Text = "Quản lý lớp học";
+
+            this.pnlInput.ResumeLayout(false);
+            this.grpThongTin.ResumeLayout(false);
+            this.grpThongTin.PerformLayout();
+            this.pnlToolBar.ResumeLayout(false);
+            this.pnlToolBar.PerformLayout();
+            this.pnlGrid.ResumeLayout(false);
+            this.grpDanhSach.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.dgvLopHoc)).EndInit();
+            this.ResumeLayout(false);
+
         }
 
         #endregion
 
-        private Button btnXoa;
-        private Button button4;
-        private Button btnSua;
-        private Button btnThem;
-        private DataGridView dgvLopHoc;
-        private TextBox txtMaLop;
-        private Label label1;
-        private Label label2;
-        private Label label3;
-        private Label label4;
-        private TextBox txtTenLop;
-        private TextBox txtNienKhoa;
-        private TextBox txtKhoa;
-        private Button btnLamMoi;
+        private System.Windows.Forms.Panel pnlInput;
+        private System.Windows.Forms.GroupBox grpThongTin;
+        private System.Windows.Forms.Label lblMaLop;
+        private System.Windows.Forms.TextBox txtMaLop;
+        private System.Windows.Forms.Label lblTenLop;
+        private System.Windows.Forms.TextBox txtTenLop;
+        private System.Windows.Forms.Label lblKhoa;
+        private System.Windows.Forms.TextBox txtKhoa;
+        private System.Windows.Forms.Label lblNienKhoa;
+        private System.Windows.Forms.TextBox txtNienKhoa;
+
+        private System.Windows.Forms.Panel pnlToolBar;
+        private System.Windows.Forms.Button btnThem;
+        private System.Windows.Forms.Button btnSua;
+        private System.Windows.Forms.Button btnXoa;
+        private System.Windows.Forms.Button btnLamMoi;
+        private System.Windows.Forms.TextBox txtTimKiem;
+        private System.Windows.Forms.Button btnTimKiem;
+
+        private System.Windows.Forms.Panel pnlGrid;
+        private System.Windows.Forms.GroupBox grpDanhSach;
+        private System.Windows.Forms.DataGridView dgvLopHoc;
     }
 }
