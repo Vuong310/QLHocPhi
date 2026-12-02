@@ -37,6 +37,8 @@
             DataGridViewCellStyle dataGridViewCellStyle7 = new DataGridViewCellStyle();
             tabControl = new TabControl();
             tbChuaDong = new TabPage();
+            lblTongSVNo = new Label();
+            label3 = new Label();
             lblTongNo = new Label();
             label1 = new Label();
             dgvChuaDong = new DataGridView();
@@ -91,6 +93,9 @@
             // 
             // tbChuaDong
             // 
+            tbChuaDong.BackColor = Color.FromArgb(248, 250, 252);
+            tbChuaDong.Controls.Add(lblTongSVNo);
+            tbChuaDong.Controls.Add(label3);
             tbChuaDong.Controls.Add(lblTongNo);
             tbChuaDong.Controls.Add(label1);
             tbChuaDong.Controls.Add(dgvChuaDong);
@@ -104,7 +109,25 @@
             tbChuaDong.Size = new Size(1303, 507);
             tbChuaDong.TabIndex = 0;
             tbChuaDong.Text = "Danh sách SV chưa đóng học phí";
-            tbChuaDong.UseVisualStyleBackColor = true;
+            // 
+            // lblTongSVNo
+            // 
+            lblTongSVNo.AutoSize = true;
+            lblTongSVNo.Location = new Point(970, 445);
+            lblTongSVNo.Name = "lblTongSVNo";
+            lblTongSVNo.Size = new Size(87, 20);
+            lblTongSVNo.TabIndex = 8;
+            lblTongSVNo.Text = "0 sinh viên";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Times New Roman", 10F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label3.Location = new Point(737, 445);
+            label3.Name = "label3";
+            label3.Size = new Size(220, 23);
+            label3.TabIndex = 7;
+            label3.Text = "Tổng số sinh viên còn nợ:";
             // 
             // lblTongNo
             // 
@@ -275,6 +298,7 @@
             // 
             // tpDoanhThu
             // 
+            tpDoanhThu.BackColor = Color.FromArgb(248, 250, 252);
             tpDoanhThu.Controls.Add(lblTongDoanhThu);
             tpDoanhThu.Controls.Add(label2);
             tpDoanhThu.Controls.Add(dgvDoanhThu);
@@ -288,7 +312,6 @@
             tpDoanhThu.Size = new Size(1303, 507);
             tpDoanhThu.TabIndex = 1;
             tpDoanhThu.Text = "Thống kê thu học phí";
-            tpDoanhThu.UseVisualStyleBackColor = true;
             // 
             // lblTongDoanhThu
             // 
@@ -527,5 +550,7 @@
         private System.Windows.Forms.DataGridViewTextBoxColumn col2_NgayThu;
         private System.Windows.Forms.DataGridViewTextBoxColumn col2_HinhThuc;
         private System.Windows.Forms.DataGridViewTextBoxColumn col2_NguoiThu;
+        private Label lblTongSVNo;
+        private Label label3;
     }
 }

@@ -12,8 +12,6 @@ namespace GiaoDien
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
             Application.Run(new BaoCao());
-            Application.Run(new frmSinhVien());
-            Application.Run(new frmLopHoc()); 
         }
     }
 }
