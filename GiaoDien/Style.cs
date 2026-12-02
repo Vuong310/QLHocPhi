@@ -1,20 +1,22 @@
-﻿using System.Drawing;
+﻿using System;
+using System.Drawing;
 using System.Windows.Forms;
 
 namespace GiaoDien
 {
     public static class Style
     {
-        // Bảng màu chủ đạo của nhóm
-        public static readonly Color PrimaryNavy = Color.FromArgb(26, 54, 93);      // #1A365D
+        public static readonly Color PrimaryNavy = Color.FromArgb(26, 54, 93);        // #1A365D
         public static readonly Color BackgroundLight = Color.FromArgb(248, 250, 252); // #F8FAFC
-        public static readonly Color TextDark = Color.FromArgb(30, 41, 59);         // #1E293B
-        public static readonly Color DangerRed = Color.FromArgb(185, 28, 28);       // #B91C1C
+        public static readonly Color TextDark = Color.FromArgb(30, 41, 59);           // #1E293B
+        public static readonly Color DangerRed = Color.FromArgb(185, 28, 28);         // #B91C1C
 
-        // Bộ Font Times New Roman cỡ mặc định (9pt) để không làm vỡ bố cục Designer
-        public static readonly Font MainFont = new Font("Times New Roman", 9F, FontStyle.Regular);
-        public static readonly Font BoldFont = new Font("Times New Roman", 9F, FontStyle.Bold);
-        public static readonly Font TitleFont = new Font("Times New Roman", 14F, FontStyle.Bold);
+        // Cỡ chữ đồng đều 10.5pt
+        public static readonly float BaseSize = 10.5F;
+
+        public static readonly Font MainFont = new Font("Times New Roman", BaseSize, FontStyle.Regular);
+        public static readonly Font BoldFont = new Font("Times New Roman", BaseSize, FontStyle.Bold);
+        public static readonly Font TitleFont = new Font("Times New Roman", BaseSize + 4.5F, FontStyle.Bold);
 
         public static void Apply(Form form)
         {
@@ -46,7 +48,6 @@ namespace GiaoDien
                     }
                     else if (lbl.Font.Bold)
                     {
-                        // Giữ nguyên nét in đậm cho các tiêu đề mục
                         lbl.Font = BoldFont;
                         lbl.ForeColor = PrimaryNavy;
                     }
@@ -72,21 +73,26 @@ namespace GiaoDien
                     dgv.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
                     dgv.ColumnHeadersDefaultCellStyle.Font = BoldFont;
                     dgv.ColumnHeadersDefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
-                    dgv.ColumnHeadersHeight = 32;
+                    dgv.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.False;
+                    dgv.ColumnHeadersHeight = 36;
 
                     dgv.DefaultCellStyle.Font = MainFont;
                     dgv.DefaultCellStyle.ForeColor = TextDark;
                     dgv.DefaultCellStyle.SelectionBackColor = Color.FromArgb(219, 234, 254);
                     dgv.DefaultCellStyle.SelectionForeColor = PrimaryNavy;
+                    dgv.RowTemplate.Height = 30;
 
                     dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
                     dgv.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
                     dgv.AllowUserToAddRows = false;
                     dgv.ReadOnly = true;
-                    dgv.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.False;
+                }
+                else if (ctrl is TabPage page)
+                {
+                    page.UseVisualStyleBackColor = false;
+                    page.BackColor = BackgroundLight;
                 }
 
-                // Áp dụng đệ quy cho các control nằm trong Panel, GroupBox, TabControl
                 if (ctrl.HasChildren)
                 {
                     ApplyControls(ctrl.Controls);
