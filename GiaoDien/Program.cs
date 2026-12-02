@@ -13,7 +13,7 @@ namespace GiaoDien
             ApplicationConfiguration.Initialize();
             Application.Run(new BaoCao());
             Application.Run(new frmSinhVien());
-            Application.Run(new frmLopHoc());
+            Application.Run(new frmLopHoc()); 
         }
     }
 }

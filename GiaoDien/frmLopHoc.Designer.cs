@@ -165,7 +165,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1099, 450);
             Controls.Add(btnLamMoi);
-            Controls.Add(txtKhoa);
+            Controls.Add(txtKhoa); 
             Controls.Add(txtNienKhoa);
             Controls.Add(txtTenLop);
             Controls.Add(label4);
