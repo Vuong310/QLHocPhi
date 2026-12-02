@@ -15,17 +15,16 @@ namespace TruyXuatDuLieu
         {
             string query = @"
                 SELECT 
-                    sv.MaSinhVien,
-                    sv.HoTen,
-                    sv.NgaySinh,
+                    sv.MaSinhVien, 
+                    sv.HoTen, 
+                    sv.NgaySinh, 
                     sv.GioiTinh,
-                    sv.Email,
-                    sv.SoDienThoai,
-                    sv.MaLop,
+                    sv.Email, 
+                    sv.SoDienThoai, 
+                    sv.MaLop, 
                     lh.TenLop,
                     sv.MaMienGiam,
-                    mg.TenDoiTuong AS TenMienGiam,
-                    sv.MaTaiKhoan
+                    mg.TyLeGiam AS TyLeMienGiam
                 FROM SINH_VIEN sv
                 LEFT JOIN LOP_HOC lh ON sv.MaLop = lh.MaLop
                 LEFT JOIN MIEN_GIAM mg ON sv.MaMienGiam = mg.MaMienGiam";
@@ -167,6 +166,61 @@ namespace TruyXuatDuLieu
             };
 
             return DatabaseHelper.ExecuteNonQuery(query, parameters) > 0;
+        }
+
+        // Miễn giảm
+        public DataTable GetListMienGiam()
+        {
+            string query = "SELECT * FROM MIEN_GIAM"; // Kiểm tra tên bảng trong CSDL MySQL của bạn
+            return DatabaseHelper.ExecuteQuery(query);
+        }
+
+        //thêm tài khoản mới cho sinh viên thêm mới 
+        public bool InsertSinhVien(SinhVien sv, out string errorMsg)
+        {
+            errorMsg = "";
+            try
+            {
+                // Bước 1: Thêm tài khoản mới vào bảng TAI_KHOAN để sinh viên có thể đăng nhập
+                string sqlAccount = @"
+            INSERT INTO TAI_KHOAN (TenDangNhap, MatKhau, Quyen) 
+            VALUES (@TenDangNhap, @MatKhau, @Quyen)";
+
+                MySqlParameter[] pAccount = new MySqlParameter[]
+                {
+            new MySqlParameter("@TenDangNhap", sv.MaSinhVien),
+            new MySqlParameter("@MatKhau", "123456"), // Mật khẩu mặc định
+            new MySqlParameter("@Quyen", "SinhVien")
+                };
+
+                DatabaseHelper.ExecuteNonQuery(sqlAccount, pAccount);
+
+                // Bước 2: Thêm thông tin Sinh viên vào bảng SINH_VIEN
+                string sqlSV = @"
+            INSERT INTO SINH_VIEN (MaSinhVien, HoTen, NgaySinh, GioiTinh, Email, SoDienThoai, MaLop, MaMienGiam, MaTaiKhoan)
+            VALUES (@MaSinhVien, @HoTen, @NgaySinh, @GioiTinh, @Email, @SoDienThoai, @MaLop, @MaMienGiam, @MaTaiKhoan)";
+
+                MySqlParameter[] pSV = new MySqlParameter[]
+                {
+            new MySqlParameter("@MaSinhVien", sv.MaSinhVien),
+            new MySqlParameter("@HoTen", sv.HoTen),
+            new MySqlParameter("@NgaySinh", sv.NgaySinh),
+            new MySqlParameter("@GioiTinh", sv.GioiTinh),
+            new MySqlParameter("@Email", sv.Email),
+            new MySqlParameter("@SoDienThoai", sv.SoDienThoai),
+            new MySqlParameter("@MaLop", (object)sv.MaLop ?? DBNull.Value),
+            new MySqlParameter("@MaMienGiam", (object)sv.MaMienGiam ?? DBNull.Value),
+            new MySqlParameter("@MaTaiKhoan", sv.MaSinhVien)
+                };
+
+                int rows = DatabaseHelper.ExecuteNonQuery(sqlSV, pSV);
+                return rows > 0;
+            }
+            catch (Exception ex)
+            {
+                errorMsg = "Lỗi thêm sinh viên: " + ex.Message;
+                return false;
+            }
         }
     }
 }

@@ -30,6 +30,21 @@ namespace GiaoDien
             try
             {
                 dgvLopHoc.DataSource = lopHocDAL.GetListLopHoc();
+
+                if (dgvLopHoc.Columns["MaLop"] != null)
+                    dgvLopHoc.Columns["MaLop"].HeaderText = "Mã lớp";
+
+                if (dgvLopHoc.Columns["TenLop"] != null)
+                    dgvLopHoc.Columns["TenLop"].HeaderText = "Tên lớp";
+
+                if (dgvLopHoc.Columns["NienKhoa"] != null)
+                    dgvLopHoc.Columns["NienKhoa"].HeaderText = "Niên khóa";
+
+                if (dgvLopHoc.Columns["Khoa"] != null)
+                    dgvLopHoc.Columns["Khoa"].HeaderText = "Khoa";
+
+                dgvLopHoc.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+
                 ClearInput();
             }
             catch (Exception ex)

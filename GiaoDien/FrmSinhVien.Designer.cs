@@ -50,7 +50,8 @@
             btnTimKiem = new Button();
             btnLamMoi = new Button();
             btnXoa = new Button();
-            btnPhanLop = new Button();
+            label9 = new Label();
+            cmbMienGiam = new ComboBox();
             ((System.ComponentModel.ISupportInitialize)dgvSinhVien).BeginInit();
             SuspendLayout();
             // 
@@ -76,14 +77,14 @@
             // 
             txtMaSV.Location = new Point(157, 17);
             txtMaSV.Name = "txtMaSV";
-            txtMaSV.Size = new Size(189, 27);
+            txtMaSV.Size = new Size(262, 27);
             txtMaSV.TabIndex = 2;
             // 
             // txtHoTen
             // 
             txtHoTen.Location = new Point(157, 50);
             txtHoTen.Name = "txtHoTen";
-            txtHoTen.Size = new Size(189, 27);
+            txtHoTen.Size = new Size(262, 27);
             txtHoTen.TabIndex = 3;
             // 
             // label3
@@ -107,7 +108,7 @@
             // label5
             // 
             label5.AutoSize = true;
-            label5.Location = new Point(407, 23);
+            label5.Location = new Point(496, 20);
             label5.Name = "label5";
             label5.Size = new Size(49, 20);
             label5.TabIndex = 6;
@@ -116,7 +117,7 @@
             // label6
             // 
             label6.AutoSize = true;
-            label6.Location = new Point(407, 56);
+            label6.Location = new Point(496, 53);
             label6.Name = "label6";
             label6.Size = new Size(100, 20);
             label6.TabIndex = 7;
@@ -125,7 +126,7 @@
             // label7
             // 
             label7.AutoSize = true;
-            label7.Location = new Point(407, 90);
+            label7.Location = new Point(496, 87);
             label7.Name = "label7";
             label7.Size = new Size(104, 20);
             label7.TabIndex = 8;
@@ -136,7 +137,7 @@
             dtpNgaySinh.Format = DateTimePickerFormat.Short;
             dtpNgaySinh.Location = new Point(157, 83);
             dtpNgaySinh.Name = "dtpNgaySinh";
-            dtpNgaySinh.Size = new Size(189, 27);
+            dtpNgaySinh.Size = new Size(262, 27);
             dtpNgaySinh.TabIndex = 9;
             // 
             // cmbGioiTinh
@@ -145,36 +146,35 @@
             cmbGioiTinh.Items.AddRange(new object[] { "Nam", "Nữ" });
             cmbGioiTinh.Location = new Point(157, 116);
             cmbGioiTinh.Name = "cmbGioiTinh";
-            cmbGioiTinh.Size = new Size(189, 28);
+            cmbGioiTinh.Size = new Size(262, 28);
             cmbGioiTinh.TabIndex = 10;
             // 
             // txtEmail
             // 
-            txtEmail.Location = new Point(537, 20);
+            txtEmail.Location = new Point(626, 17);
             txtEmail.Name = "txtEmail";
-            txtEmail.Size = new Size(189, 27);
+            txtEmail.Size = new Size(262, 27);
             txtEmail.TabIndex = 11;
             // 
             // txtSoDienThoai
             // 
-            txtSoDienThoai.Location = new Point(537, 53);
+            txtSoDienThoai.Location = new Point(626, 50);
             txtSoDienThoai.Name = "txtSoDienThoai";
-            txtSoDienThoai.Size = new Size(189, 27);
+            txtSoDienThoai.Size = new Size(262, 27);
             txtSoDienThoai.TabIndex = 12;
             // 
             // cmbLopHoc
             // 
             cmbLopHoc.FormattingEnabled = true;
-            cmbLopHoc.Items.AddRange(new object[] { "Nam", "Nữ" });
-            cmbLopHoc.Location = new Point(537, 87);
+            cmbLopHoc.Location = new Point(626, 84);
             cmbLopHoc.Name = "cmbLopHoc";
-            cmbLopHoc.Size = new Size(189, 28);
+            cmbLopHoc.Size = new Size(262, 28);
             cmbLopHoc.TabIndex = 13;
             // 
             // label8
             // 
             label8.AutoSize = true;
-            label8.Location = new Point(27, 169);
+            label8.Location = new Point(27, 163);
             label8.Name = "label8";
             label8.Size = new Size(77, 20);
             label8.TabIndex = 14;
@@ -182,24 +182,24 @@
             // 
             // txtTimKiem
             // 
-            txtTimKiem.Location = new Point(157, 166);
+            txtTimKiem.Location = new Point(157, 160);
             txtTimKiem.Name = "txtTimKiem";
-            txtTimKiem.Size = new Size(189, 27);
+            txtTimKiem.Size = new Size(262, 27);
             txtTimKiem.TabIndex = 15;
             // 
             // dgvSinhVien
             // 
             dgvSinhVien.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvSinhVien.Location = new Point(27, 272);
+            dgvSinhVien.Location = new Point(27, 228);
             dgvSinhVien.Name = "dgvSinhVien";
             dgvSinhVien.RowHeadersWidth = 51;
-            dgvSinhVien.Size = new Size(1030, 192);
+            dgvSinhVien.Size = new Size(1051, 226);
             dgvSinhVien.TabIndex = 16;
             dgvSinhVien.CellClick += dgvSinhVien_CellClick;
             // 
             // btnThem
             // 
-            btnThem.Location = new Point(27, 215);
+            btnThem.Location = new Point(32, 193);
             btnThem.Name = "btnThem";
             btnThem.Size = new Size(63, 29);
             btnThem.TabIndex = 17;
@@ -209,7 +209,7 @@
             // 
             // btnSua
             // 
-            btnSua.Location = new Point(96, 215);
+            btnSua.Location = new Point(101, 193);
             btnSua.Name = "btnSua";
             btnSua.Size = new Size(63, 29);
             btnSua.TabIndex = 18;
@@ -219,7 +219,7 @@
             // 
             // btnTimKiem
             // 
-            btnTimKiem.Location = new Point(371, 166);
+            btnTimKiem.Location = new Point(425, 159);
             btnTimKiem.Name = "btnTimKiem";
             btnTimKiem.Size = new Size(85, 29);
             btnTimKiem.TabIndex = 21;
@@ -229,7 +229,7 @@
             // 
             // btnLamMoi
             // 
-            btnLamMoi.Location = new Point(330, 215);
+            btnLamMoi.Location = new Point(239, 193);
             btnLamMoi.Name = "btnLamMoi";
             btnLamMoi.Size = new Size(90, 29);
             btnLamMoi.TabIndex = 22;
@@ -239,7 +239,7 @@
             // 
             // btnXoa
             // 
-            btnXoa.Location = new Point(165, 215);
+            btnXoa.Location = new Point(170, 193);
             btnXoa.Name = "btnXoa";
             btnXoa.Size = new Size(63, 29);
             btnXoa.TabIndex = 23;
@@ -247,22 +247,30 @@
             btnXoa.UseVisualStyleBackColor = true;
             btnXoa.Click += btnXoa_Click;
             // 
-            // btnPhanLop
+            // label9
             // 
-            btnPhanLop.Location = new Point(234, 215);
-            btnPhanLop.Name = "btnPhanLop";
-            btnPhanLop.Size = new Size(90, 29);
-            btnPhanLop.TabIndex = 24;
-            btnPhanLop.Text = "Phân lớp";
-            btnPhanLop.UseVisualStyleBackColor = true;
-            btnPhanLop.Click += btnPhanLop_Click;
+            label9.AutoSize = true;
+            label9.Location = new Point(496, 121);
+            label9.Name = "label9";
+            label9.Size = new Size(83, 20);
+            label9.TabIndex = 24;
+            label9.Text = "Miễn giảm:";
+            // 
+            // cmbMienGiam
+            // 
+            cmbMienGiam.FormattingEnabled = true;
+            cmbMienGiam.Location = new Point(626, 118);
+            cmbMienGiam.Name = "cmbMienGiam";
+            cmbMienGiam.Size = new Size(262, 28);
+            cmbMienGiam.TabIndex = 25;
             // 
             // frmSinhVien
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1098, 489);
-            Controls.Add(btnPhanLop);
+            ClientSize = new Size(1123, 489);
+            Controls.Add(cmbMienGiam);
+            Controls.Add(label9);
             Controls.Add(btnXoa);
             Controls.Add(btnLamMoi);
             Controls.Add(btnTimKiem);
@@ -319,6 +327,7 @@
         private Button btnTimKiem;
         private Button btnLamMoi;
         private Button btnXoa;
-        private Button btnPhanLop;
+        private Label label9;
+        private ComboBox cmbMienGiam;
     }
 }

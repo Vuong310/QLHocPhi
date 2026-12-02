@@ -46,7 +46,7 @@
             // 
             // btnXoa
             // 
-            btnXoa.Location = new Point(189, 176);
+            btnXoa.Location = new Point(189, 111);
             btnXoa.Name = "btnXoa";
             btnXoa.Size = new Size(63, 29);
             btnXoa.TabIndex = 30;
@@ -56,7 +56,7 @@
             // 
             // btnSua
             // 
-            btnSua.Location = new Point(120, 176);
+            btnSua.Location = new Point(120, 111);
             btnSua.Name = "btnSua";
             btnSua.Size = new Size(63, 29);
             btnSua.TabIndex = 28;
@@ -66,7 +66,7 @@
             // 
             // btnThem
             // 
-            btnThem.Location = new Point(51, 176);
+            btnThem.Location = new Point(51, 111);
             btnThem.Name = "btnThem";
             btnThem.Size = new Size(63, 29);
             btnThem.TabIndex = 27;
@@ -77,19 +77,18 @@
             // dgvLopHoc
             // 
             dgvLopHoc.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvLopHoc.Location = new Point(51, 225);
+            dgvLopHoc.Location = new Point(51, 160);
             dgvLopHoc.Name = "dgvLopHoc";
             dgvLopHoc.RowHeadersWidth = 51;
-            dgvLopHoc.Size = new Size(980, 192);
+            dgvLopHoc.Size = new Size(812, 233);
             dgvLopHoc.TabIndex = 26;
             dgvLopHoc.CellClick += dgvLopHoc_CellClick;
-            dgvLopHoc.Click += FrmLopHoc_Load;
             // 
             // txtMaLop
             // 
             txtMaLop.Location = new Point(164, 32);
             txtMaLop.Name = "txtMaLop";
-            txtMaLop.Size = new Size(189, 27);
+            txtMaLop.Size = new Size(249, 27);
             txtMaLop.TabIndex = 25;
             // 
             // label1
@@ -113,7 +112,7 @@
             // label3
             // 
             label3.AutoSize = true;
-            label3.Location = new Point(51, 101);
+            label3.Location = new Point(501, 35);
             label3.Name = "label3";
             label3.Size = new Size(79, 20);
             label3.TabIndex = 32;
@@ -122,7 +121,7 @@
             // label4
             // 
             label4.AutoSize = true;
-            label4.Location = new Point(51, 134);
+            label4.Location = new Point(501, 68);
             label4.Name = "label4";
             label4.Size = new Size(50, 20);
             label4.TabIndex = 33;
@@ -132,26 +131,26 @@
             // 
             txtTenLop.Location = new Point(164, 65);
             txtTenLop.Name = "txtTenLop";
-            txtTenLop.Size = new Size(189, 27);
+            txtTenLop.Size = new Size(249, 27);
             txtTenLop.TabIndex = 34;
             // 
             // txtNienKhoa
             // 
-            txtNienKhoa.Location = new Point(164, 98);
+            txtNienKhoa.Location = new Point(614, 32);
             txtNienKhoa.Name = "txtNienKhoa";
-            txtNienKhoa.Size = new Size(189, 27);
+            txtNienKhoa.Size = new Size(249, 27);
             txtNienKhoa.TabIndex = 35;
             // 
             // txtKhoa
             // 
-            txtKhoa.Location = new Point(164, 131);
+            txtKhoa.Location = new Point(614, 65);
             txtKhoa.Name = "txtKhoa";
-            txtKhoa.Size = new Size(189, 27);
+            txtKhoa.Size = new Size(249, 27);
             txtKhoa.TabIndex = 36;
             // 
             // btnLamMoi
             // 
-            btnLamMoi.Location = new Point(258, 176);
+            btnLamMoi.Location = new Point(258, 111);
             btnLamMoi.Name = "btnLamMoi";
             btnLamMoi.Size = new Size(95, 29);
             btnLamMoi.TabIndex = 37;
@@ -165,7 +164,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1099, 450);
             Controls.Add(btnLamMoi);
-            Controls.Add(txtKhoa); 
+            Controls.Add(txtKhoa);
             Controls.Add(txtNienKhoa);
             Controls.Add(txtTenLop);
             Controls.Add(label4);
@@ -179,6 +178,7 @@
             Controls.Add(label1);
             Name = "frmLopHoc";
             Text = "Lớp học";
+            Load += FrmLopHoc_Load;
             Click += FrmLopHoc_Load;
             ((System.ComponentModel.ISupportInitialize)dgvLopHoc).EndInit();
             ResumeLayout(false);
