@@ -54,18 +54,20 @@ namespace GiaoDien
             // lblPhuDe
             // 
             lblPhuDe.AutoSize = true;
-            lblPhuDe.Location = new Point(43, 81);
+            lblPhuDe.Font = new Font("Times New Roman", 10F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblPhuDe.Location = new Point(209, 83);
             lblPhuDe.Margin = new Padding(5, 0, 5, 0);
             lblPhuDe.Name = "lblPhuDe";
-            lblPhuDe.Size = new Size(306, 25);
+            lblPhuDe.Size = new Size(304, 22);
             lblPhuDe.TabIndex = 1;
             lblPhuDe.Text = "Phần mềm Quản lý Học phí Sinh viên";
+            lblPhuDe.Click += lblPhuDe_Click;
             // 
             // lblTieuDe
             // 
             lblTieuDe.AutoSize = true;
             lblTieuDe.Font = new Font("Times New Roman", 14F, FontStyle.Bold);
-            lblTieuDe.Location = new Point(40, 27);
+            lblTieuDe.Location = new Point(186, 31);
             lblTieuDe.Margin = new Padding(5, 0, 5, 0);
             lblTieuDe.Name = "lblTieuDe";
             lblTieuDe.Size = new Size(339, 32);
@@ -75,10 +77,11 @@ namespace GiaoDien
             // lblTenDangNhap
             // 
             lblTenDangNhap.AutoSize = true;
-            lblTenDangNhap.Location = new Point(53, 188);
+            lblTenDangNhap.Font = new Font("Times New Roman", 10F);
+            lblTenDangNhap.Location = new Point(58, 188);
             lblTenDangNhap.Margin = new Padding(5, 0, 5, 0);
             lblTenDangNhap.Name = "lblTenDangNhap";
-            lblTenDangNhap.Size = new Size(133, 25);
+            lblTenDangNhap.Size = new Size(130, 22);
             lblTenDangNhap.TabIndex = 1;
             lblTenDangNhap.Text = "Tên đăng nhập:";
             // 
@@ -94,10 +97,11 @@ namespace GiaoDien
             // lblMatKhau
             // 
             lblMatKhau.AutoSize = true;
+            lblMatKhau.Font = new Font("Times New Roman", 10F);
             lblMatKhau.Location = new Point(53, 288);
             lblMatKhau.Margin = new Padding(5, 0, 5, 0);
             lblMatKhau.Name = "lblMatKhau";
-            lblMatKhau.Size = new Size(90, 25);
+            lblMatKhau.Size = new Size(88, 22);
             lblMatKhau.TabIndex = 3;
             lblMatKhau.Text = "Mật khẩu:";
             // 
@@ -113,10 +117,11 @@ namespace GiaoDien
             // chkHienMatKhau
             // 
             chkHienMatKhau.AutoSize = true;
+            chkHienMatKhau.Font = new Font("Times New Roman", 10F);
             chkHienMatKhau.Location = new Point(58, 385);
             chkHienMatKhau.Margin = new Padding(5, 6, 5, 6);
             chkHienMatKhau.Name = "chkHienMatKhau";
-            chkHienMatKhau.Size = new Size(153, 29);
+            chkHienMatKhau.Size = new Size(148, 26);
             chkHienMatKhau.TabIndex = 5;
             chkHienMatKhau.Text = "Hiện mật khẩu";
             chkHienMatKhau.UseVisualStyleBackColor = true;
@@ -124,10 +129,11 @@ namespace GiaoDien
             // 
             // btnDangNhap
             // 
-            btnDangNhap.Location = new Point(258, 454);
+            btnDangNhap.Font = new Font("Times New Roman", 10F);
+            btnDangNhap.Location = new Point(295, 454);
             btnDangNhap.Margin = new Padding(5, 6, 5, 6);
             btnDangNhap.Name = "btnDangNhap";
-            btnDangNhap.Size = new Size(183, 65);
+            btnDangNhap.Size = new Size(150, 34);
             btnDangNhap.TabIndex = 6;
             btnDangNhap.Text = "Đăng nhập";
             btnDangNhap.UseVisualStyleBackColor = false;
@@ -135,10 +141,11 @@ namespace GiaoDien
             // 
             // btnThoat
             // 
-            btnThoat.Location = new Point(452, 454);
+            btnThoat.Font = new Font("Times New Roman", 10F);
+            btnThoat.Location = new Point(482, 454);
             btnThoat.Margin = new Padding(5, 6, 5, 6);
             btnThoat.Name = "btnThoat";
-            btnThoat.Size = new Size(183, 65);
+            btnThoat.Size = new Size(150, 34);
             btnThoat.TabIndex = 7;
             btnThoat.Text = "Thoát";
             btnThoat.UseVisualStyleBackColor = false;
@@ -148,7 +155,7 @@ namespace GiaoDien
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(700, 567);
+            ClientSize = new Size(700, 529);
             Controls.Add(btnThoat);
             Controls.Add(btnDangNhap);
             Controls.Add(chkHienMatKhau);

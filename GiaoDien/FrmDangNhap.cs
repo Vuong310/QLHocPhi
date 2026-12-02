@@ -69,5 +69,10 @@ namespace GiaoDien
         {
 
         }
+
+        private void lblPhuDe_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
