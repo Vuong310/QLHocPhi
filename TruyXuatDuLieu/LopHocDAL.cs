@@ -77,7 +77,7 @@ namespace TruyXuatDuLieu
             };
 
             return DatabaseHelper.ExecuteNonQuery(query, parameters) > 0;
-        }
+        } 
 
         // 5. Xóa lớp học theo Mã Lớp
         public bool DeleteLopHoc(string maLop)

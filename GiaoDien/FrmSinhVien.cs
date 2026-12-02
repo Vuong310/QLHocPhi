@@ -11,12 +11,12 @@ using TruyXuatDuLieu;
 
 namespace GiaoDien
 {
-    public partial class FrmSinhVien : Form
+    public partial class frmSinhVien : Form
     {
         private SinhVienBLL sinhVienBLL = new SinhVienBLL();
         private LopHocDAL lopHocDAL = new LopHocDAL();
 
-        public FrmSinhVien()
+        public frmSinhVien()
         {
             InitializeComponent();
 
@@ -29,7 +29,7 @@ namespace GiaoDien
         }
 
         // 1. Sự kiện khi mở Form
-        private void FrmSinhVien_Load(object sender, EventArgs e)
+        private void frmSinhVien_Load(object sender, EventArgs e)
         {
             LoadComboboxLop();
             LoadData();
@@ -109,7 +109,7 @@ namespace GiaoDien
         // 6. Nút THÊM SINH VIÊN
         private void btnThem_Click(object sender, EventArgs e)
         {
-            SinhVien sv = new SinhVien
+            DoiTuong.SinhVien sv = new DoiTuong.SinhVien
             {
                 MaSinhVien = txtMaSV.Text.Trim(),
                 HoTen = txtHoTen.Text.Trim(),
@@ -140,7 +140,7 @@ namespace GiaoDien
                 return;
             }
 
-            SinhVien sv = new SinhVien
+            DoiTuong.SinhVien sv = new DoiTuong.SinhVien
             {
                 MaSinhVien = txtMaSV.Text.Trim(),
                 HoTen = txtHoTen.Text.Trim(),
@@ -196,7 +196,7 @@ namespace GiaoDien
         // 10. Nút LÀM MỚI
         private void btnLamMoi_Click(object sender, EventArgs e)
         {
-            txtTimKiem.Text = "";
+            txtTimKiem.Text = ""; 
             LoadData();
         }
 
