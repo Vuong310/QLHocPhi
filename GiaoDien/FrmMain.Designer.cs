@@ -29,24 +29,25 @@ namespace GiaoDien
 
         private void InitializeComponent()
         {
-            pnlHeader = new System.Windows.Forms.Panel();
-            lblLogo = new System.Windows.Forms.Label();
-            btnTaiKhoan = new System.Windows.Forms.Button();
-            btnSinhVien = new System.Windows.Forms.Button();
-            btnLopHoc = new System.Windows.Forms.Button();
-            btnMienGiam = new System.Windows.Forms.Button();
-            btnHocPhi = new System.Windows.Forms.Button();
-            btnPhieuThu = new System.Windows.Forms.Button();
-            btnBaoCao = new System.Windows.Forms.Button();
-            btnTraCuuHocPhi = new System.Windows.Forms.Button();
-            lblThongTinUser = new System.Windows.Forms.Label();
-            btnDangXuat = new System.Windows.Forms.Button();
-            pnlContent = new System.Windows.Forms.Panel();
+            pnlHeader = new Panel();
+            lblLogo = new Label();
+            btnTaiKhoan = new Button();
+            btnSinhVien = new Button();
+            btnLopHoc = new Button();
+            btnMienGiam = new Button();
+            btnHocPhi = new Button();
+            btnPhieuThu = new Button();
+            btnBaoCao = new Button();
+            btnTraCuuHocPhi = new Button();
+            lblThongTinUser = new Label();
+            btnDangXuat = new Button();
+            pnlContent = new Panel();
             pnlHeader.SuspendLayout();
             SuspendLayout();
-
-            // pnlHeader (#1A365D)
-            pnlHeader.BackColor = System.Drawing.Color.FromArgb(26, 54, 93);
+            // 
+            // pnlHeader
+            // 
+            pnlHeader.BackColor = Color.FromArgb(26, 54, 93);
             pnlHeader.Controls.Add(lblLogo);
             pnlHeader.Controls.Add(btnTaiKhoan);
             pnlHeader.Controls.Add(btnSinhVien);
@@ -58,180 +59,206 @@ namespace GiaoDien
             pnlHeader.Controls.Add(btnTraCuuHocPhi);
             pnlHeader.Controls.Add(lblThongTinUser);
             pnlHeader.Controls.Add(btnDangXuat);
-            pnlHeader.Dock = System.Windows.Forms.DockStyle.Top;
-            pnlHeader.Location = new System.Drawing.Point(0, 0);
+            pnlHeader.Dock = DockStyle.Top;
+            pnlHeader.Location = new Point(0, 0);
+            pnlHeader.Margin = new Padding(5, 6, 5, 6);
             pnlHeader.Name = "pnlHeader";
-            pnlHeader.Size = new System.Drawing.Size(1280, 56);
+            pnlHeader.Size = new Size(1924, 108);
             pnlHeader.TabIndex = 0;
-
+            // 
             // lblLogo
+            // 
             lblLogo.AutoSize = true;
-            lblLogo.Font = new System.Drawing.Font("Segoe UI", 10.5F, System.Drawing.FontStyle.Bold);
-            lblLogo.ForeColor = System.Drawing.Color.White;
-            lblLogo.Location = new System.Drawing.Point(16, 18);
+            lblLogo.Font = new Font("Times New Roman", 12F, FontStyle.Bold);
+            lblLogo.ForeColor = Color.White;
+            lblLogo.Location = new Point(28, 40);
+            lblLogo.Margin = new Padding(5, 0, 5, 0);
             lblLogo.Name = "lblLogo";
-            lblLogo.Size = new System.Drawing.Size(185, 19);
+            lblLogo.Size = new Size(291, 26);
             lblLogo.TabIndex = 0;
             lblLogo.Text = "HỆ THỐNG QL HỌC PHÍ";
             lblLogo.Click += lblLogo_Click;
-
+            // 
             // btnTaiKhoan
-            btnTaiKhoan.BackColor = System.Drawing.Color.FromArgb(26, 54, 93);
+            // 
+            btnTaiKhoan.BackColor = Color.FromArgb(26, 54, 93);
             btnTaiKhoan.FlatAppearance.BorderSize = 0;
-            btnTaiKhoan.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            btnTaiKhoan.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            btnTaiKhoan.ForeColor = System.Drawing.Color.White;
-            btnTaiKhoan.Location = new System.Drawing.Point(215, 11);
+            btnTaiKhoan.FlatStyle = FlatStyle.Flat;
+            btnTaiKhoan.Font = new Font("Times New Roman", 11F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnTaiKhoan.ForeColor = Color.White;
+            btnTaiKhoan.Location = new Point(358, 21);
+            btnTaiKhoan.Margin = new Padding(5, 6, 5, 6);
             btnTaiKhoan.Name = "btnTaiKhoan";
-            btnTaiKhoan.Size = new System.Drawing.Size(96, 34);
+            btnTaiKhoan.Size = new Size(160, 65);
             btnTaiKhoan.TabIndex = 1;
             btnTaiKhoan.Text = "Tài khoản";
             btnTaiKhoan.UseVisualStyleBackColor = false;
             btnTaiKhoan.Click += btnTaiKhoan_Click;
-
+            // 
             // btnSinhVien
-            btnSinhVien.BackColor = System.Drawing.Color.FromArgb(26, 54, 93);
+            // 
+            btnSinhVien.BackColor = Color.FromArgb(26, 54, 93);
             btnSinhVien.FlatAppearance.BorderSize = 0;
-            btnSinhVien.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            btnSinhVien.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            btnSinhVien.ForeColor = System.Drawing.Color.White;
-            btnSinhVien.Location = new System.Drawing.Point(317, 11);
+            btnSinhVien.FlatStyle = FlatStyle.Flat;
+            btnSinhVien.Font = new Font("Times New Roman", 11F, FontStyle.Bold);
+            btnSinhVien.ForeColor = Color.White;
+            btnSinhVien.Location = new Point(528, 21);
+            btnSinhVien.Margin = new Padding(5, 6, 5, 6);
             btnSinhVien.Name = "btnSinhVien";
-            btnSinhVien.Size = new System.Drawing.Size(96, 34);
+            btnSinhVien.Size = new Size(160, 65);
             btnSinhVien.TabIndex = 2;
             btnSinhVien.Text = "Sinh viên";
             btnSinhVien.UseVisualStyleBackColor = false;
             btnSinhVien.Click += btnSinhVien_Click;
-
+            // 
             // btnLopHoc
-            btnLopHoc.BackColor = System.Drawing.Color.FromArgb(26, 54, 93);
+            // 
+            btnLopHoc.BackColor = Color.FromArgb(26, 54, 93);
             btnLopHoc.FlatAppearance.BorderSize = 0;
-            btnLopHoc.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            btnLopHoc.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            btnLopHoc.ForeColor = System.Drawing.Color.White;
-            btnLopHoc.Location = new System.Drawing.Point(419, 11);
+            btnLopHoc.FlatStyle = FlatStyle.Flat;
+            btnLopHoc.Font = new Font("Times New Roman", 11F, FontStyle.Bold);
+            btnLopHoc.ForeColor = Color.White;
+            btnLopHoc.Location = new Point(698, 21);
+            btnLopHoc.Margin = new Padding(5, 6, 5, 6);
             btnLopHoc.Name = "btnLopHoc";
-            btnLopHoc.Size = new System.Drawing.Size(88, 34);
+            btnLopHoc.Size = new Size(147, 65);
             btnLopHoc.TabIndex = 3;
             btnLopHoc.Text = "Lớp học";
             btnLopHoc.UseVisualStyleBackColor = false;
             btnLopHoc.Click += btnLopHoc_Click;
-
+            // 
             // btnMienGiam
-            btnMienGiam.BackColor = System.Drawing.Color.FromArgb(26, 54, 93);
+            // 
+            btnMienGiam.BackColor = Color.FromArgb(26, 54, 93);
             btnMienGiam.FlatAppearance.BorderSize = 0;
-            btnLopHoc.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            btnMienGiam.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            btnMienGiam.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            btnMienGiam.ForeColor = System.Drawing.Color.White;
-            btnMienGiam.Location = new System.Drawing.Point(513, 11);
+            btnMienGiam.FlatStyle = FlatStyle.Flat;
+            btnMienGiam.Font = new Font("Times New Roman", 11F, FontStyle.Bold);
+            btnMienGiam.ForeColor = Color.White;
+            btnMienGiam.Location = new Point(855, 21);
+            btnMienGiam.Margin = new Padding(5, 6, 5, 6);
             btnMienGiam.Name = "btnMienGiam";
-            btnMienGiam.Size = new System.Drawing.Size(96, 34);
+            btnMienGiam.Size = new Size(160, 65);
             btnMienGiam.TabIndex = 4;
             btnMienGiam.Text = "Miễn giảm";
             btnMienGiam.UseVisualStyleBackColor = false;
             btnMienGiam.Click += btnMienGiam_Click;
-
+            // 
             // btnHocPhi
-            btnHocPhi.BackColor = System.Drawing.Color.FromArgb(26, 54, 93);
+            // 
+            btnHocPhi.BackColor = Color.FromArgb(26, 54, 93);
             btnHocPhi.FlatAppearance.BorderSize = 0;
-            btnHocPhi.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            btnHocPhi.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            btnHocPhi.ForeColor = System.Drawing.Color.White;
-            btnHocPhi.Location = new System.Drawing.Point(615, 11);
+            btnHocPhi.FlatStyle = FlatStyle.Flat;
+            btnHocPhi.Font = new Font("Times New Roman", 11F, FontStyle.Bold);
+            btnHocPhi.ForeColor = Color.White;
+            btnHocPhi.Location = new Point(1025, 21);
+            btnHocPhi.Margin = new Padding(5, 6, 5, 6);
             btnHocPhi.Name = "btnHocPhi";
-            btnHocPhi.Size = new System.Drawing.Size(88, 34);
+            btnHocPhi.Size = new Size(147, 65);
             btnHocPhi.TabIndex = 5;
             btnHocPhi.Text = "Học phí";
             btnHocPhi.UseVisualStyleBackColor = false;
             btnHocPhi.Click += btnHocPhi_Click;
-
+            // 
             // btnPhieuThu
-            btnPhieuThu.BackColor = System.Drawing.Color.FromArgb(43, 108, 176);
+            // 
+            btnPhieuThu.BackColor = Color.FromArgb(26, 54, 93);
             btnPhieuThu.FlatAppearance.BorderSize = 0;
-            btnPhieuThu.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            btnPhieuThu.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            btnPhieuThu.ForeColor = System.Drawing.Color.White;
-            btnPhieuThu.Location = new System.Drawing.Point(709, 11);
+            btnPhieuThu.FlatStyle = FlatStyle.Flat;
+            btnPhieuThu.Font = new Font("Times New Roman", 11F, FontStyle.Bold);
+            btnPhieuThu.ForeColor = Color.White;
+            btnPhieuThu.Location = new Point(1182, 21);
+            btnPhieuThu.Margin = new Padding(5, 6, 5, 6);
             btnPhieuThu.Name = "btnPhieuThu";
-            btnPhieuThu.Size = new System.Drawing.Size(104, 34);
+            btnPhieuThu.Size = new Size(173, 65);
             btnPhieuThu.TabIndex = 6;
             btnPhieuThu.Text = "Thanh toán";
             btnPhieuThu.UseVisualStyleBackColor = false;
             btnPhieuThu.Click += btnPhieuThu_Click;
-
+            // 
             // btnBaoCao
-            btnBaoCao.BackColor = System.Drawing.Color.FromArgb(26, 54, 93);
+            // 
+            btnBaoCao.BackColor = Color.FromArgb(26, 54, 93);
             btnBaoCao.FlatAppearance.BorderSize = 0;
-            btnBaoCao.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            btnBaoCao.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            btnBaoCao.ForeColor = System.Drawing.Color.White;
-            btnBaoCao.Location = new System.Drawing.Point(819, 11);
+            btnBaoCao.FlatStyle = FlatStyle.Flat;
+            btnBaoCao.Font = new Font("Times New Roman", 11F, FontStyle.Bold);
+            btnBaoCao.ForeColor = Color.White;
+            btnBaoCao.Location = new Point(1365, 21);
+            btnBaoCao.Margin = new Padding(5, 6, 5, 6);
             btnBaoCao.Name = "btnBaoCao";
-            btnBaoCao.Size = new System.Drawing.Size(92, 34);
+            btnBaoCao.Size = new Size(153, 65);
             btnBaoCao.TabIndex = 7;
             btnBaoCao.Text = "Báo cáo";
             btnBaoCao.UseVisualStyleBackColor = false;
             btnBaoCao.Click += btnBaoCao_Click;
-
+            // 
             // btnTraCuuHocPhi
-            btnTraCuuHocPhi.BackColor = System.Drawing.Color.FromArgb(26, 54, 93);
+            // 
+            btnTraCuuHocPhi.BackColor = Color.FromArgb(26, 54, 93);
             btnTraCuuHocPhi.FlatAppearance.BorderSize = 0;
-            btnTraCuuHocPhi.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            btnTraCuuHocPhi.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            btnTraCuuHocPhi.ForeColor = System.Drawing.Color.White;
-            btnTraCuuHocPhi.Location = new System.Drawing.Point(215, 11);
+            btnTraCuuHocPhi.FlatStyle = FlatStyle.Flat;
+            btnTraCuuHocPhi.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+            btnTraCuuHocPhi.ForeColor = Color.White;
+            btnTraCuuHocPhi.Location = new Point(358, 21);
+            btnTraCuuHocPhi.Margin = new Padding(5, 6, 5, 6);
             btnTraCuuHocPhi.Name = "btnTraCuuHocPhi";
-            btnTraCuuHocPhi.Size = new System.Drawing.Size(120, 34);
+            btnTraCuuHocPhi.Size = new Size(200, 65);
             btnTraCuuHocPhi.TabIndex = 8;
             btnTraCuuHocPhi.Text = "Tra cứu HP";
             btnTraCuuHocPhi.UseVisualStyleBackColor = false;
             btnTraCuuHocPhi.Click += btnTraCuuHocPhi_Click;
-
+            // 
             // lblThongTinUser
-            lblThongTinUser.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
+            // 
+            lblThongTinUser.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             lblThongTinUser.AutoSize = true;
-            lblThongTinUser.Font = new System.Drawing.Font("Segoe UI", 9.5F);
-            lblThongTinUser.ForeColor = System.Drawing.Color.White;
-            lblThongTinUser.Location = new System.Drawing.Point(1010, 19);
+            lblThongTinUser.Font = new Font("Times New Roman", 11F, FontStyle.Bold);
+            lblThongTinUser.ForeColor = Color.White;
+            lblThongTinUser.Location = new Point(1474, 37);
+            lblThongTinUser.Margin = new Padding(5, 0, 5, 0);
             lblThongTinUser.Name = "lblThongTinUser";
-            lblThongTinUser.Size = new System.Drawing.Size(130, 17);
+            lblThongTinUser.Size = new Size(136, 25);
             lblThongTinUser.TabIndex = 10;
             lblThongTinUser.Text = "User | Vai trò";
-
+            // 
             // btnDangXuat
-            btnDangXuat.Anchor = System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right;
-            btnDangXuat.BackColor = System.Drawing.Color.FromArgb(197, 48, 48);
+            // 
+            btnDangXuat.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnDangXuat.BackColor = Color.FromArgb(197, 48, 48);
             btnDangXuat.FlatAppearance.BorderSize = 0;
-            btnDangXuat.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            btnDangXuat.Font = new System.Drawing.Font("Segoe UI", 9.5F, System.Drawing.FontStyle.Bold);
-            btnDangXuat.ForeColor = System.Drawing.Color.White;
-            btnDangXuat.Location = new System.Drawing.Point(1168, 11);
+            btnDangXuat.FlatStyle = FlatStyle.Flat;
+            btnDangXuat.Font = new Font("Times New Roman", 11F, FontStyle.Bold);
+            btnDangXuat.ForeColor = Color.White;
+            btnDangXuat.Location = new Point(1738, 21);
+            btnDangXuat.Margin = new Padding(5, 6, 5, 6);
             btnDangXuat.Name = "btnDangXuat";
-            btnDangXuat.Size = new System.Drawing.Size(96, 34);
+            btnDangXuat.Size = new Size(160, 65);
             btnDangXuat.TabIndex = 11;
             btnDangXuat.Text = "Đăng xuất";
             btnDangXuat.UseVisualStyleBackColor = false;
             btnDangXuat.Click += btnDangXuat_Click;
-
-            // pnlContent (#F8FAFC)
-            pnlContent.BackColor = System.Drawing.Color.FromArgb(248, 250, 252);
-            pnlContent.Dock = System.Windows.Forms.DockStyle.Fill;
-            pnlContent.Location = new System.Drawing.Point(0, 56);
+            // 
+            // pnlContent
+            // 
+            pnlContent.BackColor = Color.FromArgb(248, 250, 252);
+            pnlContent.Dock = DockStyle.Fill;
+            pnlContent.Location = new Point(0, 108);
+            pnlContent.Margin = new Padding(5, 6, 5, 6);
             pnlContent.Name = "pnlContent";
-            pnlContent.Size = new System.Drawing.Size(1280, 664);
+            pnlContent.Size = new Size(1924, 942);
             pnlContent.TabIndex = 1;
-
+            // 
             // FrmMain
-            AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            BackColor = System.Drawing.Color.FromArgb(248, 250, 252);
-            ClientSize = new System.Drawing.Size(1280, 720);
+            // 
+            AutoScaleDimensions = new SizeF(10F, 25F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.FromArgb(248, 250, 252);
+            ClientSize = new Size(1924, 1050);
             Controls.Add(pnlContent);
             Controls.Add(pnlHeader);
-            MinimumSize = new System.Drawing.Size(1024, 600);
+            Margin = new Padding(5, 6, 5, 6);
+            MinimumSize = new Size(1692, 1032);
             Name = "FrmMain";
-            StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Hệ thống Quản lý Học phí - Trang chính";
             Load += FrmMain_Load;
             pnlHeader.ResumeLayout(false);

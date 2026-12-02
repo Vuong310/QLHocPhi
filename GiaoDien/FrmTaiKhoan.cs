@@ -12,6 +12,7 @@ namespace GiaoDien
     {
         private readonly TaiKhoanBLL _taiKhoanBLL = new TaiKhoanBLL();
         private int _selectedMaTaiKhoan = 0;
+        private bool _dangChonSinhVien = false;
 
         public FrmTaiKhoan()
         {
@@ -36,9 +37,10 @@ namespace GiaoDien
             cboLocVaiTro.Items.AddRange(new object[] { "Tất cả", "Admin", "KeToan", "SinhVien" });
             cboLocVaiTro.SelectedIndex = 0;
 
+            // Chỉ cho phép tạo mới tài khoản Admin hoặc KeToan
             cboVaiTro.Items.Clear();
-            cboVaiTro.Items.AddRange(new object[] { "Admin", "KeToan", "SinhVien" });
-            cboVaiTro.SelectedIndex = 2;
+            cboVaiTro.Items.AddRange(new object[] { "Admin", "KeToan" });
+            cboVaiTro.SelectedIndex = 0;
 
             cboTrangThai.Items.Clear();
             cboTrangThai.Items.Add(new TrangThaiItem { Text = "Hoạt động", Value = 1 });
@@ -75,10 +77,21 @@ namespace GiaoDien
         private void LamMoiNhapLieu()
         {
             _selectedMaTaiKhoan = 0;
+            _dangChonSinhVien = false;
+
             txtTenDangNhap.Clear();
+            txtTenDangNhap.Enabled = true;
+
             txtMatKhau.Clear();
-            cboVaiTro.SelectedItem = "SinhVien";
+            txtMatKhau.Enabled = true;
+
+            cboVaiTro.Items.Clear();
+            cboVaiTro.Items.AddRange(new object[] { "Admin", "KeToan" });
+            cboVaiTro.Enabled = true;
+            cboVaiTro.SelectedIndex = 0;
+
             cboTrangThai.SelectedIndex = 0;
+            btnThem.Enabled = true;
             txtTenDangNhap.Focus();
         }
 
@@ -96,27 +109,62 @@ namespace GiaoDien
             _selectedMaTaiKhoan = Convert.ToInt32(row.Cells["MaTaiKhoan"].Value);
             txtTenDangNhap.Text = row.Cells["TenDangNhap"].Value?.ToString() ?? "";
 
-            string vaiTro = row.Cells["VaiTro"].Value?.ToString();
-            if (!string.IsNullOrEmpty(vaiTro) && cboVaiTro.Items.Contains(vaiTro))
+            string vaiTro = row.Cells["VaiTro"].Value?.ToString() ?? "";
+            _dangChonSinhVien = string.Equals(vaiTro, "SinhVien", StringComparison.OrdinalIgnoreCase);
+
+            if (_dangChonSinhVien)
             {
-                cboVaiTro.SelectedItem = vaiTro;
+                if (!cboVaiTro.Items.Contains("SinhVien"))
+                {
+                    cboVaiTro.Items.Add("SinhVien");
+                }
+                cboVaiTro.SelectedItem = "SinhVien";
+                cboVaiTro.Enabled = false;
+
+                // Không cho sửa mật khẩu của tài khoản SinhVien
+                txtMatKhau.Clear();
+                txtMatKhau.Enabled = false;
+                btnThem.Enabled = false;
+            }
+            else
+            {
+                cboVaiTro.Items.Clear();
+                cboVaiTro.Items.AddRange(new object[] { "Admin", "KeToan" });
+                cboVaiTro.Enabled = true;
+                if (!string.IsNullOrEmpty(vaiTro) && cboVaiTro.Items.Contains(vaiTro))
+                {
+                    cboVaiTro.SelectedItem = vaiTro;
+                }
+                else
+                {
+                    cboVaiTro.SelectedIndex = 0;
+                }
+
+                txtMatKhau.Clear();
+                txtMatKhau.Enabled = true;
+                btnThem.Enabled = true;
             }
 
             object rawTrangThai = row.Cells["TrangThai"].Value;
             bool hoatDong = rawTrangThai is bool b ? b : Convert.ToInt32(rawTrangThai) == 1;
             cboTrangThai.SelectedIndex = hoatDong ? 0 : 1;
-
-            // Để trống mật khẩu khi chọn sửa; nếu có nhập thì mới cập nhật mật khẩu mới
-            txtMatKhau.Clear();
         }
 
         private void btnThem_Click(object sender, EventArgs e)
         {
+            string vaiTroChon = cboVaiTro.SelectedItem?.ToString() ?? "Admin";
+            if (string.Equals(vaiTroChon, "SinhVien", StringComparison.OrdinalIgnoreCase))
+            {
+                MessageBox.Show("Chỉ được tạo mới tài khoản Admin hoặc Kế toán tại đây!",
+                    "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
             var tk = new DoiTuong.TaiKhoan
             {
                 TenDangNhap = txtTenDangNhap.Text.Trim(),
                 MatKhau = txtMatKhau.Text,
-                VaiTro = cboVaiTro.SelectedItem?.ToString() ?? "SinhVien",
+                VaiTro = vaiTroChon,
                 TrangThai = LayTrangThaiDangChon()
             };
 
@@ -141,13 +189,15 @@ namespace GiaoDien
                 return;
             }
 
-            bool doiMatKhau = !string.IsNullOrWhiteSpace(txtMatKhau.Text);
+            // Nếu là SinhVien thì tuyệt đối không đổi mật khẩu tại màn hình này
+            bool doiMatKhau = !_dangChonSinhVien && !string.IsNullOrWhiteSpace(txtMatKhau.Text);
+
             var tk = new DoiTuong.TaiKhoan
             {
                 MaTaiKhoan = _selectedMaTaiKhoan,
                 TenDangNhap = txtTenDangNhap.Text.Trim(),
-                MatKhau = txtMatKhau.Text,
-                VaiTro = cboVaiTro.SelectedItem?.ToString() ?? "SinhVien",
+                MatKhau = _dangChonSinhVien ? "" : txtMatKhau.Text,
+                VaiTro = cboVaiTro.SelectedItem?.ToString() ?? (_dangChonSinhVien ? "SinhVien" : "Admin"),
                 TrangThai = LayTrangThaiDangChon()
             };
 
@@ -212,6 +262,11 @@ namespace GiaoDien
             public string Text { get; set; }
             public int Value { get; set; }
             public override string ToString() => Text;
+        }
+
+        private void lblTieuDe_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
