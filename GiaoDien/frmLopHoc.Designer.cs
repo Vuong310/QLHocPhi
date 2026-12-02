@@ -80,8 +80,10 @@
             dgvLopHoc.Location = new Point(51, 225);
             dgvLopHoc.Name = "dgvLopHoc";
             dgvLopHoc.RowHeadersWidth = 51;
-            dgvLopHoc.Size = new Size(699, 192);
+            dgvLopHoc.Size = new Size(980, 192);
             dgvLopHoc.TabIndex = 26;
+            dgvLopHoc.CellClick += dgvLopHoc_CellClick;
+            dgvLopHoc.Click += FrmLopHoc_Load;
             // 
             // txtMaLop
             // 
@@ -161,9 +163,9 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(1099, 450);
             Controls.Add(btnLamMoi);
-            Controls.Add(txtKhoa);
+            Controls.Add(txtKhoa); 
             Controls.Add(txtNienKhoa);
             Controls.Add(txtTenLop);
             Controls.Add(label4);

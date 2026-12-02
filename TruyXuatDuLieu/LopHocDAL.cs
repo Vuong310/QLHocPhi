@@ -15,8 +15,8 @@ namespace TruyXuatDuLieu
             string query = "SELECT MaLop, TenLop, NienKhoa, Khoa FROM LOP_HOC";
             return DatabaseHelper.ExecuteQuery(query);
         }
-
-        // 2. Lấy thông tin 1 lớp học theo Mã Lớp
+         
+        // 2. Lấy thông tin 1 lớp học theo Mã Lớp 
         public LopHoc GetLopHocByMa(string maLop)
         {
             string query = "SELECT * FROM LOP_HOC WHERE MaLop = @MaLop";
