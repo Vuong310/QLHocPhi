@@ -193,7 +193,7 @@
             dgvSinhVien.Location = new Point(27, 272);
             dgvSinhVien.Name = "dgvSinhVien";
             dgvSinhVien.RowHeadersWidth = 51;
-            dgvSinhVien.Size = new Size(699, 192);
+            dgvSinhVien.Size = new Size(1030, 192);
             dgvSinhVien.TabIndex = 16;
             dgvSinhVien.CellClick += dgvSinhVien_CellClick;
             // 
@@ -261,7 +261,7 @@
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(756, 489);
+            ClientSize = new Size(1098, 489);
             Controls.Add(btnPhanLop);
             Controls.Add(btnXoa);
             Controls.Add(btnLamMoi);
