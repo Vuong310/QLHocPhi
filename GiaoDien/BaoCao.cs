@@ -71,6 +71,10 @@ namespace GiaoDien
                         tongNo += Convert.ToDecimal(row["ConNo"]);
                 }
                 lblTongNo.Text = $"{tongNo:N0} VNĐ";
+
+                // Đếm số sinh viên còn nợ duy nhất (không trùng nếu 1 SV nợ nhiều kỳ)
+                int soSinhVienNo = dt.DefaultView.ToTable(true, "MaSinhVien").Rows.Count;
+                lblTongSVNo.Text = $"{soSinhVienNo} sinh viên";
             }
             catch (Exception ex)
             {
