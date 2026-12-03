@@ -2,16 +2,9 @@
 {
     partial class frmSinhVien
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
-        protected override void Dispose(bool disposing) 
+        protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
             {
@@ -22,312 +15,423 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            label1 = new Label();
-            label2 = new Label();
+            pnlInput = new Panel();
+            grpThongTin = new GroupBox();
+            lblMaSV = new Label();
             txtMaSV = new TextBox();
+            lblHoTen = new Label();
             txtHoTen = new TextBox();
-            label3 = new Label();
-            label4 = new Label();
-            label5 = new Label();
-            label6 = new Label();
-            label7 = new Label();
+            lblNgaySinh = new Label();
             dtpNgaySinh = new DateTimePicker();
+            lblGioiTinh = new Label();
             cmbGioiTinh = new ComboBox();
+            lblEmail = new Label();
             txtEmail = new TextBox();
+            lblSoDienThoai = new Label();
             txtSoDienThoai = new TextBox();
+            lblLopHoc = new Label();
             cmbLopHoc = new ComboBox();
-            label8 = new Label();
-            txtTimKiem = new TextBox();
-            dgvSinhVien = new DataGridView();
+            lblMienGiam = new Label();
+            cmbMienGiam = new ComboBox();
+            pnlToolBar = new Panel();
             btnThem = new Button();
             btnSua = new Button();
-            btnTimKiem = new Button();
-            btnLamMoi = new Button();
             btnXoa = new Button();
-            label9 = new Label();
-            cmbMienGiam = new ComboBox();
+            btnLamMoi = new Button();
+            txtTimKiem = new TextBox();
+            btnTimKiem = new Button();
+            pnlGrid = new Panel();
+            grpDanhSach = new GroupBox();
+            dgvSinhVien = new DataGridView();
+            pnlInput.SuspendLayout();
+            grpThongTin.SuspendLayout();
+            pnlToolBar.SuspendLayout();
+            pnlGrid.SuspendLayout();
+            grpDanhSach.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dgvSinhVien).BeginInit();
             SuspendLayout();
             // 
-            // label1
+            // pnlInput
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(27, 20);
-            label1.Name = "label1";
-            label1.Size = new Size(98, 20);
-            label1.TabIndex = 0;
-            label1.Text = "Mã sinh viên: ";
+            pnlInput.Controls.Add(grpThongTin);
+            pnlInput.Dock = DockStyle.Top;
+            pnlInput.Location = new Point(11, 13);
+            pnlInput.Margin = new Padding(3, 4, 3, 4);
+            pnlInput.Name = "pnlInput";
+            pnlInput.Size = new Size(1258, 200);
+            pnlInput.TabIndex = 0;
             // 
-            // label2
+            // grpThongTin
             // 
-            label2.AutoSize = true;
-            label2.Location = new Point(27, 53);
-            label2.Name = "label2";
-            label2.Size = new Size(76, 20);
-            label2.TabIndex = 1;
-            label2.Text = "Họ và tên:";
+            grpThongTin.Controls.Add(lblMaSV);
+            grpThongTin.Controls.Add(txtMaSV);
+            grpThongTin.Controls.Add(lblHoTen);
+            grpThongTin.Controls.Add(txtHoTen);
+            grpThongTin.Controls.Add(lblNgaySinh);
+            grpThongTin.Controls.Add(dtpNgaySinh);
+            grpThongTin.Controls.Add(lblGioiTinh);
+            grpThongTin.Controls.Add(cmbGioiTinh);
+            grpThongTin.Controls.Add(lblEmail);
+            grpThongTin.Controls.Add(txtEmail);
+            grpThongTin.Controls.Add(lblSoDienThoai);
+            grpThongTin.Controls.Add(txtSoDienThoai);
+            grpThongTin.Controls.Add(lblLopHoc);
+            grpThongTin.Controls.Add(cmbLopHoc);
+            grpThongTin.Controls.Add(lblMienGiam);
+            grpThongTin.Controls.Add(cmbMienGiam);
+            grpThongTin.Dock = DockStyle.Fill;
+            grpThongTin.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+            grpThongTin.Location = new Point(0, 0);
+            grpThongTin.Margin = new Padding(3, 4, 3, 4);
+            grpThongTin.Name = "grpThongTin";
+            grpThongTin.Padding = new Padding(3, 4, 3, 4);
+            grpThongTin.Size = new Size(1258, 200);
+            grpThongTin.TabIndex = 0;
+            grpThongTin.TabStop = false;
+            grpThongTin.Text = "THÔNG TIN SINH VIÊN";
+            // 
+            // lblMaSV
+            // 
+            lblMaSV.AutoSize = true;
+            lblMaSV.Font = new Font("Segoe UI", 9F);
+            lblMaSV.Location = new Point(23, 40);
+            lblMaSV.Name = "lblMaSV";
+            lblMaSV.Size = new Size(94, 20);
+            lblMaSV.TabIndex = 0;
+            lblMaSV.Text = "Mã sinh viên:";
             // 
             // txtMaSV
             // 
-            txtMaSV.Location = new Point(157, 17);
+            txtMaSV.Font = new Font("Segoe UI", 9F);
+            txtMaSV.Location = new Point(137, 36);
+            txtMaSV.Margin = new Padding(3, 4, 3, 4);
             txtMaSV.Name = "txtMaSV";
-            txtMaSV.Size = new Size(262, 27);
-            txtMaSV.TabIndex = 2;
+            txtMaSV.Size = new Size(434, 27);
+            txtMaSV.TabIndex = 1;
+            // 
+            // lblHoTen
+            // 
+            lblHoTen.AutoSize = true;
+            lblHoTen.Font = new Font("Segoe UI", 9F);
+            lblHoTen.Location = new Point(23, 80);
+            lblHoTen.Name = "lblHoTen";
+            lblHoTen.Size = new Size(76, 20);
+            lblHoTen.TabIndex = 2;
+            lblHoTen.Text = "Họ và tên:";
             // 
             // txtHoTen
             // 
-            txtHoTen.Location = new Point(157, 50);
+            txtHoTen.Font = new Font("Segoe UI", 9F);
+            txtHoTen.Location = new Point(137, 76);
+            txtHoTen.Margin = new Padding(3, 4, 3, 4);
             txtHoTen.Name = "txtHoTen";
-            txtHoTen.Size = new Size(262, 27);
+            txtHoTen.Size = new Size(434, 27);
             txtHoTen.TabIndex = 3;
             // 
-            // label3
+            // lblNgaySinh
             // 
-            label3.AutoSize = true;
-            label3.Location = new Point(27, 88);
-            label3.Name = "label3";
-            label3.Size = new Size(77, 20);
-            label3.TabIndex = 4;
-            label3.Text = "Ngày sinh:";
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Location = new Point(27, 119);
-            label4.Name = "label4";
-            label4.Size = new Size(68, 20);
-            label4.TabIndex = 5;
-            label4.Text = "Giới tính:";
-            // 
-            // label5
-            // 
-            label5.AutoSize = true;
-            label5.Location = new Point(496, 20);
-            label5.Name = "label5";
-            label5.Size = new Size(49, 20);
-            label5.TabIndex = 6;
-            label5.Text = "Email:";
-            // 
-            // label6
-            // 
-            label6.AutoSize = true;
-            label6.Location = new Point(496, 53);
-            label6.Name = "label6";
-            label6.Size = new Size(100, 20);
-            label6.TabIndex = 7;
-            label6.Text = "Số điện thoại:";
-            // 
-            // label7
-            // 
-            label7.AutoSize = true;
-            label7.Location = new Point(496, 87);
-            label7.Name = "label7";
-            label7.Size = new Size(104, 20);
-            label7.TabIndex = 8;
-            label7.Text = "Chọn lớp học: ";
+            lblNgaySinh.AutoSize = true;
+            lblNgaySinh.Font = new Font("Segoe UI", 9F);
+            lblNgaySinh.Location = new Point(23, 120);
+            lblNgaySinh.Name = "lblNgaySinh";
+            lblNgaySinh.Size = new Size(77, 20);
+            lblNgaySinh.TabIndex = 4;
+            lblNgaySinh.Text = "Ngày sinh:";
             // 
             // dtpNgaySinh
             // 
+            dtpNgaySinh.Font = new Font("Segoe UI", 9F);
             dtpNgaySinh.Format = DateTimePickerFormat.Short;
-            dtpNgaySinh.Location = new Point(157, 83);
+            dtpNgaySinh.Location = new Point(137, 116);
+            dtpNgaySinh.Margin = new Padding(3, 4, 3, 4);
             dtpNgaySinh.Name = "dtpNgaySinh";
-            dtpNgaySinh.Size = new Size(262, 27);
-            dtpNgaySinh.TabIndex = 9;
+            dtpNgaySinh.Size = new Size(434, 27);
+            dtpNgaySinh.TabIndex = 5;
+            // 
+            // lblGioiTinh
+            // 
+            lblGioiTinh.AutoSize = true;
+            lblGioiTinh.Font = new Font("Segoe UI", 9F);
+            lblGioiTinh.Location = new Point(23, 160);
+            lblGioiTinh.Name = "lblGioiTinh";
+            lblGioiTinh.Size = new Size(68, 20);
+            lblGioiTinh.TabIndex = 6;
+            lblGioiTinh.Text = "Giới tính:";
             // 
             // cmbGioiTinh
             // 
-            cmbGioiTinh.FormattingEnabled = true;
+            cmbGioiTinh.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbGioiTinh.Font = new Font("Segoe UI", 9F);
             cmbGioiTinh.Items.AddRange(new object[] { "Nam", "Nữ" });
-            cmbGioiTinh.Location = new Point(157, 116);
+            cmbGioiTinh.Location = new Point(137, 156);
+            cmbGioiTinh.Margin = new Padding(3, 4, 3, 4);
             cmbGioiTinh.Name = "cmbGioiTinh";
-            cmbGioiTinh.Size = new Size(262, 28);
-            cmbGioiTinh.TabIndex = 10;
+            cmbGioiTinh.Size = new Size(434, 28);
+            cmbGioiTinh.TabIndex = 7;
+            // 
+            // lblEmail
+            // 
+            lblEmail.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblEmail.AutoSize = true;
+            lblEmail.Font = new Font("Segoe UI", 9F);
+            lblEmail.Location = new Point(618, 40);
+            lblEmail.Name = "lblEmail";
+            lblEmail.Size = new Size(49, 20);
+            lblEmail.TabIndex = 8;
+            lblEmail.Text = "Email:";
             // 
             // txtEmail
             // 
-            txtEmail.Location = new Point(626, 17);
+            txtEmail.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            txtEmail.Font = new Font("Segoe UI", 9F);
+            txtEmail.Location = new Point(744, 36);
+            txtEmail.Margin = new Padding(3, 4, 3, 4);
             txtEmail.Name = "txtEmail";
-            txtEmail.Size = new Size(262, 27);
-            txtEmail.TabIndex = 11;
+            txtEmail.Size = new Size(491, 27);
+            txtEmail.TabIndex = 9;
+            // 
+            // lblSoDienThoai
+            // 
+            lblSoDienThoai.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblSoDienThoai.AutoSize = true;
+            lblSoDienThoai.Font = new Font("Segoe UI", 9F);
+            lblSoDienThoai.Location = new Point(618, 80);
+            lblSoDienThoai.Name = "lblSoDienThoai";
+            lblSoDienThoai.Size = new Size(100, 20);
+            lblSoDienThoai.TabIndex = 10;
+            lblSoDienThoai.Text = "Số điện thoại:";
             // 
             // txtSoDienThoai
             // 
-            txtSoDienThoai.Location = new Point(626, 50);
+            txtSoDienThoai.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            txtSoDienThoai.Font = new Font("Segoe UI", 9F);
+            txtSoDienThoai.Location = new Point(744, 76);
+            txtSoDienThoai.Margin = new Padding(3, 4, 3, 4);
             txtSoDienThoai.Name = "txtSoDienThoai";
-            txtSoDienThoai.Size = new Size(262, 27);
-            txtSoDienThoai.TabIndex = 12;
+            txtSoDienThoai.Size = new Size(491, 27);
+            txtSoDienThoai.TabIndex = 11;
+            // 
+            // lblLopHoc
+            // 
+            lblLopHoc.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblLopHoc.AutoSize = true;
+            lblLopHoc.Font = new Font("Segoe UI", 9F);
+            lblLopHoc.Location = new Point(618, 120);
+            lblLopHoc.Name = "lblLopHoc";
+            lblLopHoc.Size = new Size(100, 20);
+            lblLopHoc.TabIndex = 12;
+            lblLopHoc.Text = "Chọn lớp học:";
             // 
             // cmbLopHoc
             // 
-            cmbLopHoc.FormattingEnabled = true;
-            cmbLopHoc.Location = new Point(626, 84);
+            cmbLopHoc.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            cmbLopHoc.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbLopHoc.Font = new Font("Segoe UI", 9F);
+            cmbLopHoc.Location = new Point(744, 116);
+            cmbLopHoc.Margin = new Padding(3, 4, 3, 4);
             cmbLopHoc.Name = "cmbLopHoc";
-            cmbLopHoc.Size = new Size(262, 28);
+            cmbLopHoc.Size = new Size(491, 28);
             cmbLopHoc.TabIndex = 13;
             // 
-            // label8
+            // lblMienGiam
             // 
-            label8.AutoSize = true;
-            label8.Location = new Point(27, 163);
-            label8.Name = "label8";
-            label8.Size = new Size(77, 20);
-            label8.TabIndex = 14;
-            label8.Text = "Tìm kiếm: ";
+            lblMienGiam.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            lblMienGiam.AutoSize = true;
+            lblMienGiam.Font = new Font("Segoe UI", 9F);
+            lblMienGiam.Location = new Point(618, 160);
+            lblMienGiam.Name = "lblMienGiam";
+            lblMienGiam.Size = new Size(83, 20);
+            lblMienGiam.TabIndex = 14;
+            lblMienGiam.Text = "Miễn giảm:";
             // 
-            // txtTimKiem
+            // cmbMienGiam
             // 
-            txtTimKiem.Location = new Point(157, 160);
-            txtTimKiem.Name = "txtTimKiem";
-            txtTimKiem.Size = new Size(262, 27);
-            txtTimKiem.TabIndex = 15;
+            cmbMienGiam.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            cmbMienGiam.DropDownStyle = ComboBoxStyle.DropDownList;
+            cmbMienGiam.Font = new Font("Segoe UI", 9F);
+            cmbMienGiam.Location = new Point(744, 156);
+            cmbMienGiam.Margin = new Padding(3, 4, 3, 4);
+            cmbMienGiam.Name = "cmbMienGiam";
+            cmbMienGiam.Size = new Size(491, 28);
+            cmbMienGiam.TabIndex = 15;
             // 
-            // dgvSinhVien
+            // pnlToolBar
             // 
-            dgvSinhVien.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dgvSinhVien.Location = new Point(27, 228);
-            dgvSinhVien.Name = "dgvSinhVien";
-            dgvSinhVien.RowHeadersWidth = 51;
-            dgvSinhVien.Size = new Size(1051, 226);
-            dgvSinhVien.TabIndex = 16;
-            dgvSinhVien.CellClick += dgvSinhVien_CellClick;
+            pnlToolBar.Controls.Add(btnThem);
+            pnlToolBar.Controls.Add(btnSua);
+            pnlToolBar.Controls.Add(btnXoa);
+            pnlToolBar.Controls.Add(btnLamMoi);
+            pnlToolBar.Controls.Add(txtTimKiem);
+            pnlToolBar.Controls.Add(btnTimKiem);
+            pnlToolBar.Dock = DockStyle.Top;
+            pnlToolBar.Location = new Point(11, 213);
+            pnlToolBar.Margin = new Padding(3, 4, 3, 4);
+            pnlToolBar.Name = "pnlToolBar";
+            pnlToolBar.Size = new Size(1258, 60);
+            pnlToolBar.TabIndex = 1;
             // 
             // btnThem
             // 
-            btnThem.Location = new Point(32, 193);
+            btnThem.Location = new Point(0, 11);
+            btnThem.Margin = new Padding(3, 4, 3, 4);
             btnThem.Name = "btnThem";
-            btnThem.Size = new Size(63, 29);
-            btnThem.TabIndex = 17;
+            btnThem.Size = new Size(97, 40);
+            btnThem.TabIndex = 0;
             btnThem.Text = "Thêm";
-            btnThem.UseVisualStyleBackColor = true;
             btnThem.Click += btnThem_Click;
             // 
             // btnSua
             // 
-            btnSua.Location = new Point(101, 193);
+            btnSua.Location = new Point(109, 11);
+            btnSua.Margin = new Padding(3, 4, 3, 4);
             btnSua.Name = "btnSua";
-            btnSua.Size = new Size(63, 29);
-            btnSua.TabIndex = 18;
+            btnSua.Size = new Size(97, 40);
+            btnSua.TabIndex = 1;
             btnSua.Text = "Sửa";
-            btnSua.UseVisualStyleBackColor = true;
             btnSua.Click += btnSua_Click;
-            // 
-            // btnTimKiem
-            // 
-            btnTimKiem.Location = new Point(425, 159);
-            btnTimKiem.Name = "btnTimKiem";
-            btnTimKiem.Size = new Size(85, 29);
-            btnTimKiem.TabIndex = 21;
-            btnTimKiem.Text = "Tìm kiếm";
-            btnTimKiem.UseVisualStyleBackColor = true;
-            btnTimKiem.Click += btnTimKiem_Click;
-            // 
-            // btnLamMoi
-            // 
-            btnLamMoi.Location = new Point(239, 193);
-            btnLamMoi.Name = "btnLamMoi";
-            btnLamMoi.Size = new Size(90, 29);
-            btnLamMoi.TabIndex = 22;
-            btnLamMoi.Text = "Làm mới";
-            btnLamMoi.UseVisualStyleBackColor = true;
-            btnLamMoi.Click += btnLamMoi_Click;
             // 
             // btnXoa
             // 
-            btnXoa.Location = new Point(170, 193);
+            btnXoa.Location = new Point(217, 11);
+            btnXoa.Margin = new Padding(3, 4, 3, 4);
             btnXoa.Name = "btnXoa";
-            btnXoa.Size = new Size(63, 29);
-            btnXoa.TabIndex = 23;
+            btnXoa.Size = new Size(97, 40);
+            btnXoa.TabIndex = 2;
             btnXoa.Text = "Xóa";
-            btnXoa.UseVisualStyleBackColor = true;
             btnXoa.Click += btnXoa_Click;
             // 
-            // label9
+            // btnLamMoi
             // 
-            label9.AutoSize = true;
-            label9.Location = new Point(496, 121);
-            label9.Name = "label9";
-            label9.Size = new Size(83, 20);
-            label9.TabIndex = 24;
-            label9.Text = "Miễn giảm:";
+            btnLamMoi.Location = new Point(326, 11);
+            btnLamMoi.Margin = new Padding(3, 4, 3, 4);
+            btnLamMoi.Name = "btnLamMoi";
+            btnLamMoi.Size = new Size(109, 40);
+            btnLamMoi.TabIndex = 3;
+            btnLamMoi.Text = "Làm mới";
+            btnLamMoi.Click += btnLamMoi_Click;
             // 
-            // cmbMienGiam
+            // txtTimKiem
             // 
-            cmbMienGiam.FormattingEnabled = true;
-            cmbMienGiam.Location = new Point(626, 118);
-            cmbMienGiam.Name = "cmbMienGiam";
-            cmbMienGiam.Size = new Size(262, 28);
-            cmbMienGiam.TabIndex = 25;
+            txtTimKiem.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            txtTimKiem.Font = new Font("Segoe UI", 9.5F);
+            txtTimKiem.Location = new Point(847, 12);
+            txtTimKiem.Margin = new Padding(3, 4, 3, 4);
+            txtTimKiem.Name = "txtTimKiem";
+            txtTimKiem.Size = new Size(285, 29);
+            txtTimKiem.TabIndex = 5;
+            // 
+            // btnTimKiem
+            // 
+            btnTimKiem.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnTimKiem.Location = new Point(1144, 11);
+            btnTimKiem.Margin = new Padding(3, 4, 3, 4);
+            btnTimKiem.Name = "btnTimKiem";
+            btnTimKiem.Size = new Size(114, 37);
+            btnTimKiem.TabIndex = 6;
+            btnTimKiem.Text = "Tìm kiếm";
+            btnTimKiem.Click += btnTimKiem_Click;
+            // 
+            // pnlGrid
+            // 
+            pnlGrid.Controls.Add(grpDanhSach);
+            pnlGrid.Dock = DockStyle.Fill;
+            pnlGrid.Location = new Point(11, 273);
+            pnlGrid.Margin = new Padding(3, 4, 3, 4);
+            pnlGrid.Name = "pnlGrid";
+            pnlGrid.Padding = new Padding(0, 7, 0, 0);
+            pnlGrid.Size = new Size(1258, 581);
+            pnlGrid.TabIndex = 2;
+            // 
+            // grpDanhSach
+            // 
+            grpDanhSach.Controls.Add(dgvSinhVien);
+            grpDanhSach.Dock = DockStyle.Fill;
+            grpDanhSach.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+            grpDanhSach.Location = new Point(0, 7);
+            grpDanhSach.Margin = new Padding(3, 4, 3, 4);
+            grpDanhSach.Name = "grpDanhSach";
+            grpDanhSach.Padding = new Padding(3, 4, 3, 4);
+            grpDanhSach.Size = new Size(1258, 574);
+            grpDanhSach.TabIndex = 0;
+            grpDanhSach.TabStop = false;
+            grpDanhSach.Text = "DANH SÁCH SINH VIÊN";
+            // 
+            // dgvSinhVien
+            // 
+            dgvSinhVien.AllowUserToAddRows = false;
+            dgvSinhVien.AllowUserToDeleteRows = false;
+            dgvSinhVien.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgvSinhVien.BackgroundColor = Color.White;
+            dgvSinhVien.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dgvSinhVien.Dock = DockStyle.Fill;
+            dgvSinhVien.Font = new Font("Segoe UI", 9F);
+            dgvSinhVien.Location = new Point(3, 26);
+            dgvSinhVien.Margin = new Padding(3, 4, 3, 4);
+            dgvSinhVien.Name = "dgvSinhVien";
+            dgvSinhVien.ReadOnly = true;
+            dgvSinhVien.RowHeadersWidth = 30;
+            dgvSinhVien.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgvSinhVien.Size = new Size(1252, 544);
+            dgvSinhVien.TabIndex = 0;
+            dgvSinhVien.CellClick += dgvSinhVien_CellClick;
             // 
             // frmSinhVien
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1123, 489);
-            Controls.Add(cmbMienGiam);
-            Controls.Add(label9);
-            Controls.Add(btnXoa);
-            Controls.Add(btnLamMoi);
-            Controls.Add(btnTimKiem);
-            Controls.Add(btnSua);
-            Controls.Add(btnThem);
-            Controls.Add(dgvSinhVien);
-            Controls.Add(txtTimKiem);
-            Controls.Add(label8);
-            Controls.Add(cmbLopHoc);
-            Controls.Add(txtSoDienThoai);
-            Controls.Add(txtEmail);
-            Controls.Add(cmbGioiTinh);
-            Controls.Add(dtpNgaySinh);
-            Controls.Add(label7);
-            Controls.Add(label6);
-            Controls.Add(label5);
-            Controls.Add(label4);
-            Controls.Add(label3);
-            Controls.Add(txtHoTen);
-            Controls.Add(txtMaSV);
-            Controls.Add(label2);
-            Controls.Add(label1);
+            ClientSize = new Size(1280, 867);
+            Controls.Add(pnlGrid);
+            Controls.Add(pnlToolBar);
+            Controls.Add(pnlInput);
+            Margin = new Padding(3, 4, 3, 4);
             Name = "frmSinhVien";
-            Text = "Sinh viên";
-            Load += frmSinhVien_Load;
+            Padding = new Padding(11, 13, 11, 13);
+            Text = "Quản lý sinh viên";
+            pnlInput.ResumeLayout(false);
+            grpThongTin.ResumeLayout(false);
+            grpThongTin.PerformLayout();
+            pnlToolBar.ResumeLayout(false);
+            pnlToolBar.PerformLayout();
+            pnlGrid.ResumeLayout(false);
+            grpDanhSach.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)dgvSinhVien).EndInit();
             ResumeLayout(false);
-            PerformLayout();
+
         }
 
         #endregion
 
-        private Label label1;
-        private Label label2;
-        private TextBox txtMaSV;
-        private TextBox txtHoTen;
-        private Label label3;
-        private Label label4;
-        private Label label5;
-        private Label label6;
-        private Label label7;
-        private DateTimePicker dtpNgaySinh;
-        private ComboBox cmbGioiTinh;
-        private TextBox txtEmail;
-        private TextBox txtSoDienThoai;
-        private ComboBox cmbLopHoc;
-        private Label label8;
-        private TextBox txtTimKiem;
-        private DataGridView dgvSinhVien;
-        private Button btnThem;
-        private Button btnSua;
-        private Button button2;
-        private Button button3;
-        private Button btnTimKiem;
-        private Button btnLamMoi;
-        private Button btnXoa;
-        private Label label9;
-        private ComboBox cmbMienGiam;
+        private System.Windows.Forms.Panel pnlInput;
+        private System.Windows.Forms.GroupBox grpThongTin;
+        private System.Windows.Forms.Label lblMaSV;
+        private System.Windows.Forms.TextBox txtMaSV;
+        private System.Windows.Forms.Label lblHoTen;
+        private System.Windows.Forms.TextBox txtHoTen;
+        private System.Windows.Forms.Label lblNgaySinh;
+        private System.Windows.Forms.DateTimePicker dtpNgaySinh;
+        private System.Windows.Forms.Label lblGioiTinh;
+        private System.Windows.Forms.ComboBox cmbGioiTinh;
+        private System.Windows.Forms.Label lblEmail;
+        private System.Windows.Forms.TextBox txtEmail;
+        private System.Windows.Forms.Label lblSoDienThoai;
+        private System.Windows.Forms.TextBox txtSoDienThoai;
+        private System.Windows.Forms.Label lblLopHoc;
+        private System.Windows.Forms.ComboBox cmbLopHoc;
+        private System.Windows.Forms.Label lblMienGiam;
+        private System.Windows.Forms.ComboBox cmbMienGiam;
+
+        private System.Windows.Forms.Panel pnlToolBar;
+        private System.Windows.Forms.Button btnThem;
+        private System.Windows.Forms.Button btnSua;
+        private System.Windows.Forms.Button btnXoa;
+        private System.Windows.Forms.Button btnLamMoi;
+        private System.Windows.Forms.TextBox txtTimKiem;
+        private System.Windows.Forms.Button btnTimKiem;
+
+        private System.Windows.Forms.Panel pnlGrid;
+        private System.Windows.Forms.GroupBox grpDanhSach;
+        private System.Windows.Forms.DataGridView dgvSinhVien;
     }
 }
