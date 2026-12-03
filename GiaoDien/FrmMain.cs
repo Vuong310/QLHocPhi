@@ -287,11 +287,10 @@ namespace GiaoDien
 
             if (PhienDangNhap.LaAdmin || chuaDangNhap)
             {
-                // Admin: Tài khoản, Sinh viên, Lớp học + Tra cứu học phí
+                // Admin: Chỉ hiện Tài khoản, Sinh viên, Lớp học (ẩn Tra cứu học phí)
                 btnTaiKhoan.Visible = true;
                 btnSinhVien.Visible = true;
                 btnLopHoc.Visible = true;
-                btnTraCuuHocPhi.Visible = true;
             }
             else if (PhienDangNhap.LaKeToan)
             {
@@ -302,7 +301,7 @@ namespace GiaoDien
             }
             else if (PhienDangNhap.LaSinhVien)
             {
-                // Sinh viên: Hồ sơ cá nhân, Tra cứu học phí (Times New Roman, 11pt, Bold)
+                // Sinh viên: Hồ sơ cá nhân, Tra cứu học phí
                 btnSinhVien.Text = "Hồ sơ cá nhân";
                 btnSinhVien.Visible = true;
                 btnTraCuuHocPhi.Text = "Tra cứu học phí";
@@ -458,17 +457,17 @@ namespace GiaoDien
             MoFormCon(new BaoCao());
         }
 
-        // 7. Nút Tra cứu học phí (SinhVien & Admin)
+        // 7. Nút Tra cứu học phí -> TraCuuHocPhi (Chỉ dành cho SinhVien)
         private void btnTraCuuHocPhi_Click(object sender, EventArgs e)
         {
-            if (PhienDangNhap.LaKeToan)
+            if (!PhienDangNhap.LaSinhVien)
             {
-                MessageBox.Show("Tài khoản Kế toán sử dụng chức năng Học phí để quản lý!",
-                    "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                MessageBox.Show("Chức năng Tra cứu học phí chỉ dành cho tài khoản Sinh viên!",
+                    "Cảnh báo phân quyền", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            MoFormCon(new HocPhi());
+            MoFormCon(new TraCuuHocPhi(PhienDangNhap.TenDangNhap));
         }
 
         // 8. Nút Đăng xuất
@@ -487,22 +486,6 @@ namespace GiaoDien
         private void lblLogo_Click(object sender, EventArgs e)
         {
             HienThiManHinhChao();
-        }
-
-        private void OpenChildForm(Form childForm)
-        {
-            // Xóa form cũ ra khỏi panel hiển thị
-            pnlContent.Controls.Clear();
-
-            // Cấu hình nhúng Form con
-            childForm.TopLevel = false;
-            childForm.FormBorderStyle = FormBorderStyle.None;
-            childForm.Dock = DockStyle.Fill; // Bắt buộc phải có để Form nhúng tràn khít pnlContent
-
-            pnlContent.Controls.Add(childForm);
-            pnlContent.Tag = childForm;
-            childForm.BringToFront();
-            childForm.Show();
         }
     }
 }

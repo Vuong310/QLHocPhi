@@ -2,15 +2,8 @@
 {
     partial class frmHoSoCaNhan
     {
-        /// <summary>
-        /// Required designer variable.
-        /// </summary>
         private System.ComponentModel.IContainer components = null;
 
-        /// <summary>
-        /// Clean up any resources being used.
-        /// </summary>
-        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,331 +15,502 @@
 
         #region Windows Form Designer generated code
 
-        /// <summary>
-        /// Required method for Designer support - do not modify
-        /// the contents of this method with the code editor.
-        /// </summary>
         private void InitializeComponent()
         {
-            label1 = new Label();
-            label2 = new Label();
-            label3 = new Label();
-            label4 = new Label();
-            label5 = new Label();
-            label6 = new Label();
-            label7 = new Label();
-            label8 = new Label();
-            txtMaSV = new TextBox();
-            txtHoTen = new TextBox();
-            txtGioiTinh = new TextBox();
-            txtEmail = new TextBox();
-            txtSoDienThoai = new TextBox();
-            txtTenLop = new TextBox();
-            txtMucMienGiam = new TextBox();
-            dtpNgaySinh = new DateTimePicker();
-            btnDoiMatKhau = new Button();
-            pnlDoiMatKhau = new Panel();
-            btnHuyDoiMK = new Button();
-            btnLuuMatKhau = new Button();
-            txtXacNhanMatKhau = new TextBox();
-            txtMatKhauMoi = new TextBox();
-            label11 = new Label();
-            label10 = new Label();
-            label9 = new Label();
-            txtMatKhauCu = new TextBox();
-            pnlDoiMatKhau.SuspendLayout();
-            SuspendLayout();
+            this.lblTieuDe = new System.Windows.Forms.Label();
+            this.tlpChinh = new System.Windows.Forms.TableLayoutPanel();
+            this.pnlHoSo = new System.Windows.Forms.Panel();
+            this.lblSubHoSo = new System.Windows.Forms.Label();
+            this.tlpThongTin = new System.Windows.Forms.TableLayoutPanel();
+            this.pnlCot1 = new System.Windows.Forms.Panel();
+            this.label1 = new System.Windows.Forms.Label();
+            this.txtMaSV = new System.Windows.Forms.TextBox();
+            this.label2 = new System.Windows.Forms.Label();
+            this.txtHoTen = new System.Windows.Forms.TextBox();
+            this.label3 = new System.Windows.Forms.Label();
+            this.dtpNgaySinh = new System.Windows.Forms.DateTimePicker();
+            this.label4 = new System.Windows.Forms.Label();
+            this.txtGioiTinh = new System.Windows.Forms.TextBox();
+            this.pnlCot2 = new System.Windows.Forms.Panel();
+            this.label7 = new System.Windows.Forms.Label();
+            this.txtTenLop = new System.Windows.Forms.TextBox();
+            this.label5 = new System.Windows.Forms.Label();
+            this.txtEmail = new System.Windows.Forms.TextBox();
+            this.label6 = new System.Windows.Forms.Label();
+            this.txtSoDienThoai = new System.Windows.Forms.TextBox();
+            this.label8 = new System.Windows.Forms.Label();
+            this.txtMucMienGiam = new System.Windows.Forms.TextBox();
+            this.btnDoiMatKhau = new System.Windows.Forms.Button();
+            this.pnlDoiMatKhau = new System.Windows.Forms.Panel();
+            this.lblSubMatKhau = new System.Windows.Forms.Label();
+            this.label9 = new System.Windows.Forms.Label();
+            this.txtMatKhauCu = new System.Windows.Forms.TextBox();
+            this.label10 = new System.Windows.Forms.Label();
+            this.txtMatKhauMoi = new System.Windows.Forms.TextBox();
+            this.label11 = new System.Windows.Forms.Label();
+            this.txtXacNhanMatKhau = new System.Windows.Forms.TextBox();
+            this.btnLuuMatKhau = new System.Windows.Forms.Button();
+            this.btnHuyDoiMK = new System.Windows.Forms.Button();
+
+            this.tlpChinh.SuspendLayout();
+            this.pnlHoSo.SuspendLayout();
+            this.tlpThongTin.SuspendLayout();
+            this.pnlCot1.SuspendLayout();
+            this.pnlCot2.SuspendLayout();
+            this.pnlDoiMatKhau.SuspendLayout();
+            this.SuspendLayout();
+            // 
+            // lblTieuDe
+            // 
+            this.lblTieuDe.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.lblTieuDe.Font = new System.Drawing.Font("Times New Roman", 14F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTieuDe.Location = new System.Drawing.Point(0, 14);
+            this.lblTieuDe.Name = "lblTieuDe";
+            this.lblTieuDe.Size = new System.Drawing.Size(1008, 34);
+            this.lblTieuDe.TabIndex = 0;
+            this.lblTieuDe.Text = "THÔNG TIN CÁ NHÂN";
+            this.lblTieuDe.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // tlpChinh (Co giãn lấp đầy toàn bộ chiều ngang và chiều cao Form)
+            // 
+            this.tlpChinh.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom)
+            | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tlpChinh.ColumnCount = 2;
+            this.tlpChinh.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 60F));
+            this.tlpChinh.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 40F));
+            this.tlpChinh.Controls.Add(this.pnlHoSo, 0, 0);
+            this.tlpChinh.Controls.Add(this.pnlDoiMatKhau, 1, 0);
+            this.tlpChinh.Location = new System.Drawing.Point(24, 58);
+            this.tlpChinh.Name = "tlpChinh";
+            this.tlpChinh.RowCount = 1;
+            this.tlpChinh.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpChinh.Size = new System.Drawing.Size(960, 425);
+            this.tlpChinh.TabIndex = 1;
+            // 
+            // pnlHoSo (Khung bên trái 60%)
+            // 
+            this.pnlHoSo.BackColor = System.Drawing.Color.White;
+            this.pnlHoSo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlHoSo.Controls.Add(this.btnDoiMatKhau);
+            this.pnlHoSo.Controls.Add(this.tlpThongTin);
+            this.pnlHoSo.Controls.Add(this.lblSubHoSo);
+            this.pnlHoSo.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlHoSo.Location = new System.Drawing.Point(0, 0);
+            this.pnlHoSo.Margin = new System.Windows.Forms.Padding(0, 0, 12, 0);
+            this.pnlHoSo.Name = "pnlHoSo";
+            this.pnlHoSo.Padding = new System.Windows.Forms.Padding(20, 14, 20, 18);
+            this.pnlHoSo.Size = new System.Drawing.Size(564, 425);
+            this.pnlHoSo.TabIndex = 0;
+            // 
+            // lblSubHoSo
+            // 
+            this.lblSubHoSo.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblSubHoSo.Font = new System.Drawing.Font("Times New Roman", 11F, System.Drawing.FontStyle.Bold);
+            this.lblSubHoSo.Location = new System.Drawing.Point(20, 14);
+            this.lblSubHoSo.Name = "lblSubHoSo";
+            this.lblSubHoSo.Size = new System.Drawing.Size(522, 30);
+            this.lblSubHoSo.TabIndex = 0;
+            this.lblSubHoSo.Text = "HỒ SƠ SINH VIÊN";
+            this.lblSubHoSo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // tlpThongTin (Chia 2 cột thông tin 50% - 50% tự giãn theo chiều ngang)
+            // 
+            this.tlpThongTin.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.tlpThongTin.ColumnCount = 2;
+            this.tlpThongTin.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tlpThongTin.ColumnStyles.Add(new System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 50F));
+            this.tlpThongTin.Controls.Add(this.pnlCot1, 0, 0);
+            this.tlpThongTin.Controls.Add(this.pnlCot2, 1, 0);
+            this.tlpThongTin.Location = new System.Drawing.Point(20, 52);
+            this.tlpThongTin.Name = "tlpThongTin";
+            this.tlpThongTin.RowCount = 1;
+            this.tlpThongTin.RowStyles.Add(new System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100F));
+            this.tlpThongTin.Size = new System.Drawing.Size(522, 300);
+            this.tlpThongTin.TabIndex = 1;
+            // 
+            // pnlCot1
+            // 
+            this.pnlCot1.Controls.Add(this.txtGioiTinh);
+            this.pnlCot1.Controls.Add(this.label4);
+            this.pnlCot1.Controls.Add(this.dtpNgaySinh);
+            this.pnlCot1.Controls.Add(this.label3);
+            this.pnlCot1.Controls.Add(this.txtHoTen);
+            this.pnlCot1.Controls.Add(this.label2);
+            this.pnlCot1.Controls.Add(this.txtMaSV);
+            this.pnlCot1.Controls.Add(this.label1);
+            this.pnlCot1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlCot1.Location = new System.Drawing.Point(0, 0);
+            this.pnlCot1.Margin = new System.Windows.Forms.Padding(0, 0, 12, 0);
+            this.pnlCot1.Name = "pnlCot1";
+            this.pnlCot1.Size = new System.Drawing.Size(249, 300);
+            this.pnlCot1.TabIndex = 0;
             // 
             // label1
             // 
-            label1.AutoSize = true;
-            label1.Location = new Point(27, 17);
-            label1.Name = "label1";
-            label1.Size = new Size(94, 20);
-            label1.TabIndex = 0;
-            label1.Text = "Mã sinh viên:";
-            // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Location = new Point(27, 50);
-            label2.Name = "label2";
-            label2.Size = new Size(76, 20);
-            label2.TabIndex = 1;
-            label2.Text = "Họ và tên:";
-            // 
-            // label3
-            // 
-            label3.AutoSize = true;
-            label3.Location = new Point(27, 85);
-            label3.Name = "label3";
-            label3.Size = new Size(77, 20);
-            label3.TabIndex = 2;
-            label3.Text = "Ngày sinh:";
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Location = new Point(27, 116);
-            label4.Name = "label4";
-            label4.Size = new Size(68, 20);
-            label4.TabIndex = 3;
-            label4.Text = "Giới tính:";
-            // 
-            // label5
-            // 
-            label5.AutoSize = true;
-            label5.Location = new Point(27, 149);
-            label5.Name = "label5";
-            label5.Size = new Size(49, 20);
-            label5.TabIndex = 4;
-            label5.Text = "Email:";
-            // 
-            // label6
-            // 
-            label6.AutoSize = true;
-            label6.Location = new Point(27, 182);
-            label6.Name = "label6";
-            label6.Size = new Size(100, 20);
-            label6.TabIndex = 5;
-            label6.Text = "Số điện thoại:";
-            // 
-            // label7
-            // 
-            label7.AutoSize = true;
-            label7.Location = new Point(27, 215);
-            label7.Name = "label7";
-            label7.Size = new Size(65, 20);
-            label7.TabIndex = 6;
-            label7.Text = "Lớp học:";
-            // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.Location = new Point(27, 248);
-            label8.Name = "label8";
-            label8.Size = new Size(116, 20);
-            label8.TabIndex = 7;
-            label8.Text = "Mức miễn giảm:";
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label1.Location = new System.Drawing.Point(0, 6);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(94, 20);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "Mã sinh viên:";
             // 
             // txtMaSV
             // 
-            txtMaSV.Location = new Point(169, 14);
-            txtMaSV.Name = "txtMaSV";
-            txtMaSV.ReadOnly = true;
-            txtMaSV.Size = new Size(296, 27);
-            txtMaSV.TabIndex = 9;
+            this.txtMaSV.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtMaSV.Location = new System.Drawing.Point(0, 32);
+            this.txtMaSV.Name = "txtMaSV";
+            this.txtMaSV.ReadOnly = true;
+            this.txtMaSV.Size = new System.Drawing.Size(249, 28);
+            this.txtMaSV.TabIndex = 1;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label2.Location = new System.Drawing.Point(0, 76);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(76, 20);
+            this.label2.TabIndex = 2;
+            this.label2.Text = "Họ và tên:";
             // 
             // txtHoTen
             // 
-            txtHoTen.Location = new Point(169, 47);
-            txtHoTen.Name = "txtHoTen";
-            txtHoTen.ReadOnly = true;
-            txtHoTen.Size = new Size(296, 27);
-            txtHoTen.TabIndex = 10;
+            this.txtHoTen.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtHoTen.Location = new System.Drawing.Point(0, 102);
+            this.txtHoTen.Name = "txtHoTen";
+            this.txtHoTen.ReadOnly = true;
+            this.txtHoTen.Size = new System.Drawing.Size(249, 28);
+            this.txtHoTen.TabIndex = 3;
             // 
-            // txtGioiTinh
+            // label3
             // 
-            txtGioiTinh.Location = new Point(169, 113);
-            txtGioiTinh.Name = "txtGioiTinh";
-            txtGioiTinh.ReadOnly = true;
-            txtGioiTinh.Size = new Size(296, 27);
-            txtGioiTinh.TabIndex = 11;
-            // 
-            // txtEmail
-            // 
-            txtEmail.Location = new Point(169, 146);
-            txtEmail.Name = "txtEmail";
-            txtEmail.ReadOnly = true;
-            txtEmail.Size = new Size(296, 27);
-            txtEmail.TabIndex = 12;
-            // 
-            // txtSoDienThoai
-            // 
-            txtSoDienThoai.Location = new Point(169, 179);
-            txtSoDienThoai.Name = "txtSoDienThoai";
-            txtSoDienThoai.ReadOnly = true;
-            txtSoDienThoai.Size = new Size(296, 27);
-            txtSoDienThoai.TabIndex = 13;
-            // 
-            // txtTenLop
-            // 
-            txtTenLop.Location = new Point(169, 212);
-            txtTenLop.Name = "txtTenLop";
-            txtTenLop.ReadOnly = true;
-            txtTenLop.Size = new Size(296, 27);
-            txtTenLop.TabIndex = 14;
-            // 
-            // txtMucMienGiam
-            // 
-            txtMucMienGiam.Location = new Point(169, 245);
-            txtMucMienGiam.Name = "txtMucMienGiam";
-            txtMucMienGiam.ReadOnly = true;
-            txtMucMienGiam.Size = new Size(296, 27);
-            txtMucMienGiam.TabIndex = 15;
+            this.label3.AutoSize = true;
+            this.label3.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label3.Location = new System.Drawing.Point(0, 146);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(77, 20);
+            this.label3.TabIndex = 4;
+            this.label3.Text = "Ngày sinh:";
             // 
             // dtpNgaySinh
             // 
-            dtpNgaySinh.Enabled = false;
-            dtpNgaySinh.Format = DateTimePickerFormat.Short;
-            dtpNgaySinh.Location = new Point(169, 80);
-            dtpNgaySinh.Name = "dtpNgaySinh";
-            dtpNgaySinh.Size = new Size(296, 27);
-            dtpNgaySinh.TabIndex = 16;
+            this.dtpNgaySinh.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.dtpNgaySinh.Enabled = false;
+            this.dtpNgaySinh.Format = System.Windows.Forms.DateTimePickerFormat.Short;
+            this.dtpNgaySinh.Location = new System.Drawing.Point(0, 172);
+            this.dtpNgaySinh.Name = "dtpNgaySinh";
+            this.dtpNgaySinh.Size = new System.Drawing.Size(249, 28);
+            this.dtpNgaySinh.TabIndex = 5;
+            // 
+            // label4
+            // 
+            this.label4.AutoSize = true;
+            this.label4.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label4.Location = new System.Drawing.Point(0, 216);
+            this.label4.Name = "label4";
+            this.label4.Size = new System.Drawing.Size(68, 20);
+            this.label4.TabIndex = 6;
+            this.label4.Text = "Giới tính:";
+            // 
+            // txtGioiTinh
+            // 
+            this.txtGioiTinh.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtGioiTinh.Location = new System.Drawing.Point(0, 242);
+            this.txtGioiTinh.Name = "txtGioiTinh";
+            this.txtGioiTinh.ReadOnly = true;
+            this.txtGioiTinh.Size = new System.Drawing.Size(249, 28);
+            this.txtGioiTinh.TabIndex = 7;
+            // 
+            // pnlCot2
+            // 
+            this.pnlCot2.Controls.Add(this.txtMucMienGiam);
+            this.pnlCot2.Controls.Add(this.label8);
+            this.pnlCot2.Controls.Add(this.txtSoDienThoai);
+            this.pnlCot2.Controls.Add(this.label6);
+            this.pnlCot2.Controls.Add(this.txtEmail);
+            this.pnlCot2.Controls.Add(this.label5);
+            this.pnlCot2.Controls.Add(this.txtTenLop);
+            this.pnlCot2.Controls.Add(this.label7);
+            this.pnlCot2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlCot2.Location = new System.Drawing.Point(273, 0);
+            this.pnlCot2.Margin = new System.Windows.Forms.Padding(12, 0, 0, 0);
+            this.pnlCot2.Name = "pnlCot2";
+            this.pnlCot2.Size = new System.Drawing.Size(249, 300);
+            this.pnlCot2.TabIndex = 1;
+            // 
+            // label7
+            // 
+            this.label7.AutoSize = true;
+            this.label7.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label7.Location = new System.Drawing.Point(0, 6);
+            this.label7.Name = "label7";
+            this.label7.Size = new System.Drawing.Size(65, 20);
+            this.label7.TabIndex = 0;
+            this.label7.Text = "Lớp học:";
+            // 
+            // txtTenLop
+            // 
+            this.txtTenLop.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtTenLop.Location = new System.Drawing.Point(0, 32);
+            this.txtTenLop.Name = "txtTenLop";
+            this.txtTenLop.ReadOnly = true;
+            this.txtTenLop.Size = new System.Drawing.Size(249, 28);
+            this.txtTenLop.TabIndex = 1;
+            // 
+            // label5
+            // 
+            this.label5.AutoSize = true;
+            this.label5.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label5.Location = new System.Drawing.Point(0, 76);
+            this.label5.Name = "label5";
+            this.label5.Size = new System.Drawing.Size(49, 20);
+            this.label5.TabIndex = 2;
+            this.label5.Text = "Email:";
+            // 
+            // txtEmail
+            // 
+            this.txtEmail.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtEmail.Location = new System.Drawing.Point(0, 102);
+            this.txtEmail.Name = "txtEmail";
+            this.txtEmail.ReadOnly = true;
+            this.txtEmail.Size = new System.Drawing.Size(249, 28);
+            this.txtEmail.TabIndex = 3;
+            // 
+            // label6
+            // 
+            this.label6.AutoSize = true;
+            this.label6.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label6.Location = new System.Drawing.Point(0, 146);
+            this.label6.Name = "label6";
+            this.label6.Size = new System.Drawing.Size(100, 20);
+            this.label6.TabIndex = 4;
+            this.label6.Text = "Số điện thoại:";
+            // 
+            // txtSoDienThoai
+            // 
+            this.txtSoDienThoai.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtSoDienThoai.Location = new System.Drawing.Point(0, 172);
+            this.txtSoDienThoai.Name = "txtSoDienThoai";
+            this.txtSoDienThoai.ReadOnly = true;
+            this.txtSoDienThoai.Size = new System.Drawing.Size(249, 28);
+            this.txtSoDienThoai.TabIndex = 5;
+            // 
+            // label8
+            // 
+            this.label8.AutoSize = true;
+            this.label8.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label8.Location = new System.Drawing.Point(0, 216);
+            this.label8.Name = "label8";
+            this.label8.Size = new System.Drawing.Size(116, 20);
+            this.label8.TabIndex = 6;
+            this.label8.Text = "Mức miễn giảm:";
+            // 
+            // txtMucMienGiam
+            // 
+            this.txtMucMienGiam.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtMucMienGiam.Location = new System.Drawing.Point(0, 242);
+            this.txtMucMienGiam.Name = "txtMucMienGiam";
+            this.txtMucMienGiam.ReadOnly = true;
+            this.txtMucMienGiam.Size = new System.Drawing.Size(249, 28);
+            this.txtMucMienGiam.TabIndex = 7;
             // 
             // btnDoiMatKhau
             // 
-            btnDoiMatKhau.Location = new Point(27, 292);
-            btnDoiMatKhau.Name = "btnDoiMatKhau";
-            btnDoiMatKhau.Size = new Size(131, 29);
-            btnDoiMatKhau.TabIndex = 17;
-            btnDoiMatKhau.Text = "Đổi mật khẩu";
-            btnDoiMatKhau.UseVisualStyleBackColor = true;
-            btnDoiMatKhau.Click += btnDoiMatKhau_Click;
+            this.btnDoiMatKhau.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.btnDoiMatKhau.Location = new System.Drawing.Point(190, 360);
+            this.btnDoiMatKhau.Name = "btnDoiMatKhau";
+            this.btnDoiMatKhau.Size = new System.Drawing.Size(180, 38);
+            this.btnDoiMatKhau.TabIndex = 2;
+            this.btnDoiMatKhau.Text = "Đổi mật khẩu";
+            this.btnDoiMatKhau.UseVisualStyleBackColor = true;
+            this.btnDoiMatKhau.Click += new System.EventHandler(this.btnDoiMatKhau_Click);
             // 
-            // pnlDoiMatKhau
+            // pnlDoiMatKhau (Khung bên phải 40% tự giãn đồng đều)
             // 
-            pnlDoiMatKhau.Controls.Add(btnHuyDoiMK);
-            pnlDoiMatKhau.Controls.Add(btnLuuMatKhau);
-            pnlDoiMatKhau.Controls.Add(txtXacNhanMatKhau);
-            pnlDoiMatKhau.Controls.Add(txtMatKhauMoi);
-            pnlDoiMatKhau.Controls.Add(label11);
-            pnlDoiMatKhau.Controls.Add(label10);
-            pnlDoiMatKhau.Controls.Add(label9);
-            pnlDoiMatKhau.Controls.Add(txtMatKhauCu);
-            pnlDoiMatKhau.Location = new Point(169, 292);
-            pnlDoiMatKhau.Name = "pnlDoiMatKhau";
-            pnlDoiMatKhau.Size = new Size(456, 188);
-            pnlDoiMatKhau.TabIndex = 18;
+            this.pnlDoiMatKhau.BackColor = System.Drawing.Color.White;
+            this.pnlDoiMatKhau.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.pnlDoiMatKhau.Controls.Add(this.btnHuyDoiMK);
+            this.pnlDoiMatKhau.Controls.Add(this.btnLuuMatKhau);
+            this.pnlDoiMatKhau.Controls.Add(this.txtXacNhanMatKhau);
+            this.pnlDoiMatKhau.Controls.Add(this.label11);
+            this.pnlDoiMatKhau.Controls.Add(this.txtMatKhauMoi);
+            this.pnlDoiMatKhau.Controls.Add(this.label10);
+            this.pnlDoiMatKhau.Controls.Add(this.txtMatKhauCu);
+            this.pnlDoiMatKhau.Controls.Add(this.label9);
+            this.pnlDoiMatKhau.Controls.Add(this.lblSubMatKhau);
+            this.pnlDoiMatKhau.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlDoiMatKhau.Location = new System.Drawing.Point(588, 0);
+            this.pnlDoiMatKhau.Margin = new System.Windows.Forms.Padding(12, 0, 0, 0);
+            this.pnlDoiMatKhau.Name = "pnlDoiMatKhau";
+            this.pnlDoiMatKhau.Padding = new System.Windows.Forms.Padding(24, 14, 24, 18);
+            this.pnlDoiMatKhau.Size = new System.Drawing.Size(372, 425);
+            this.pnlDoiMatKhau.TabIndex = 1;
             // 
-            // btnHuyDoiMK
+            // lblSubMatKhau
             // 
-            btnHuyDoiMK.Location = new Point(228, 135);
-            btnHuyDoiMK.Name = "btnHuyDoiMK";
-            btnHuyDoiMK.Size = new Size(131, 29);
-            btnHuyDoiMK.TabIndex = 20;
-            btnHuyDoiMK.Text = "Hủy";
-            btnHuyDoiMK.UseVisualStyleBackColor = true;
-            btnHuyDoiMK.Click += btnHuyDoiMK_Click;
-            // 
-            // btnLuuMatKhau
-            // 
-            btnLuuMatKhau.Location = new Point(91, 135);
-            btnLuuMatKhau.Name = "btnLuuMatKhau";
-            btnLuuMatKhau.Size = new Size(131, 29);
-            btnLuuMatKhau.TabIndex = 19;
-            btnLuuMatKhau.Text = "Lưu mật khẩu";
-            btnLuuMatKhau.UseVisualStyleBackColor = true;
-            btnLuuMatKhau.Click += btnLuuMatKhau_Click;
-            // 
-            // txtXacNhanMatKhau
-            // 
-            txtXacNhanMatKhau.Location = new Point(195, 86);
-            txtXacNhanMatKhau.Name = "txtXacNhanMatKhau";
-            txtXacNhanMatKhau.Size = new Size(243, 27);
-            txtXacNhanMatKhau.TabIndex = 5;
-            // 
-            // txtMatKhauMoi
-            // 
-            txtMatKhauMoi.Location = new Point(195, 53);
-            txtMatKhauMoi.Name = "txtMatKhauMoi";
-            txtMatKhauMoi.Size = new Size(243, 27);
-            txtMatKhauMoi.TabIndex = 4;
-            // 
-            // label11
-            // 
-            label11.AutoSize = true;
-            label11.Location = new Point(18, 89);
-            label11.Name = "label11";
-            label11.Size = new Size(167, 20);
-            label11.TabIndex = 3;
-            label11.Text = "Xác nhận mật khẩu mới:";
-            // 
-            // label10
-            // 
-            label10.AutoSize = true;
-            label10.Location = new Point(18, 56);
-            label10.Name = "label10";
-            label10.Size = new Size(103, 20);
-            label10.TabIndex = 2;
-            label10.Text = "Mật khẩu mới:";
+            this.lblSubMatKhau.Dock = System.Windows.Forms.DockStyle.Top;
+            this.lblSubMatKhau.Font = new System.Drawing.Font("Times New Roman", 11F, System.Drawing.FontStyle.Bold);
+            this.lblSubMatKhau.Location = new System.Drawing.Point(24, 14);
+            this.lblSubMatKhau.Name = "lblSubMatKhau";
+            this.lblSubMatKhau.Size = new System.Drawing.Size(322, 30);
+            this.lblSubMatKhau.TabIndex = 0;
+            this.lblSubMatKhau.Text = "ĐỔI MẬT KHẨU TÀI KHOẢN";
+            this.lblSubMatKhau.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // label9
             // 
-            label9.AutoSize = true;
-            label9.Location = new Point(18, 23);
-            label9.Name = "label9";
-            label9.Size = new Size(92, 20);
-            label9.TabIndex = 1;
-            label9.Text = "Mật khẩu cũ:";
+            this.label9.AutoSize = true;
+            this.label9.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label9.Location = new System.Drawing.Point(24, 58);
+            this.label9.Name = "label9";
+            this.label9.Size = new System.Drawing.Size(92, 20);
+            this.label9.TabIndex = 1;
+            this.label9.Text = "Mật khẩu cũ:";
             // 
             // txtMatKhauCu
             // 
-            txtMatKhauCu.Location = new Point(195, 20);
-            txtMatKhauCu.Name = "txtMatKhauCu";
-            txtMatKhauCu.Size = new Size(243, 27);
-            txtMatKhauCu.TabIndex = 0;
+            this.txtMatKhauCu.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtMatKhauCu.Location = new System.Drawing.Point(24, 84);
+            this.txtMatKhauCu.Name = "txtMatKhauCu";
+            this.txtMatKhauCu.Size = new System.Drawing.Size(322, 28);
+            this.txtMatKhauCu.TabIndex = 2;
+            this.txtMatKhauCu.UseSystemPasswordChar = true;
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label10.Location = new System.Drawing.Point(24, 128);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(103, 20);
+            this.label10.TabIndex = 3;
+            this.label10.Text = "Mật khẩu mới:";
+            // 
+            // txtMatKhauMoi
+            // 
+            this.txtMatKhauMoi.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtMatKhauMoi.Location = new System.Drawing.Point(24, 154);
+            this.txtMatKhauMoi.Name = "txtMatKhauMoi";
+            this.txtMatKhauMoi.Size = new System.Drawing.Size(322, 28);
+            this.txtMatKhauMoi.TabIndex = 4;
+            this.txtMatKhauMoi.UseSystemPasswordChar = true;
+            // 
+            // label11
+            // 
+            this.label11.AutoSize = true;
+            this.label11.Font = new System.Drawing.Font("Times New Roman", 9.5F, System.Drawing.FontStyle.Bold);
+            this.label11.Location = new System.Drawing.Point(24, 198);
+            this.label11.Name = "label11";
+            this.label11.Size = new System.Drawing.Size(167, 20);
+            this.label11.TabIndex = 5;
+            this.label11.Text = "Xác nhận mật khẩu mới:";
+            // 
+            // txtXacNhanMatKhau
+            // 
+            this.txtXacNhanMatKhau.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
+            | System.Windows.Forms.AnchorStyles.Right)));
+            this.txtXacNhanMatKhau.Location = new System.Drawing.Point(24, 224);
+            this.txtXacNhanMatKhau.Name = "txtXacNhanMatKhau";
+            this.txtXacNhanMatKhau.Size = new System.Drawing.Size(322, 28);
+            this.txtXacNhanMatKhau.TabIndex = 6;
+            this.txtXacNhanMatKhau.UseSystemPasswordChar = true;
+            // 
+            // btnLuuMatKhau
+            // 
+            this.btnLuuMatKhau.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.btnLuuMatKhau.Location = new System.Drawing.Point(34, 294);
+            this.btnLuuMatKhau.Name = "btnLuuMatKhau";
+            this.btnLuuMatKhau.Size = new System.Drawing.Size(145, 38);
+            this.btnLuuMatKhau.TabIndex = 7;
+            this.btnLuuMatKhau.Text = "Lưu mật khẩu";
+            this.btnLuuMatKhau.UseVisualStyleBackColor = true;
+            this.btnLuuMatKhau.Click += new System.EventHandler(this.btnLuuMatKhau_Click);
+            // 
+            // btnHuyDoiMK
+            // 
+            this.btnHuyDoiMK.Anchor = System.Windows.Forms.AnchorStyles.Top;
+            this.btnHuyDoiMK.Location = new System.Drawing.Point(194, 294);
+            this.btnHuyDoiMK.Name = "btnHuyDoiMK";
+            this.btnHuyDoiMK.Size = new System.Drawing.Size(145, 38);
+            this.btnHuyDoiMK.TabIndex = 8;
+            this.btnHuyDoiMK.Text = "Hủy";
+            this.btnHuyDoiMK.UseVisualStyleBackColor = true;
+            this.btnHuyDoiMK.Click += new System.EventHandler(this.btnHuyDoiMK_Click);
             // 
             // frmHoSoCaNhan
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(648, 494);
-            Controls.Add(pnlDoiMatKhau);
-            Controls.Add(btnDoiMatKhau);
-            Controls.Add(dtpNgaySinh);
-            Controls.Add(txtMucMienGiam);
-            Controls.Add(txtTenLop);
-            Controls.Add(txtSoDienThoai);
-            Controls.Add(txtEmail);
-            Controls.Add(txtGioiTinh);
-            Controls.Add(txtHoTen);
-            Controls.Add(txtMaSV);
-            Controls.Add(label8);
-            Controls.Add(label7);
-            Controls.Add(label6);
-            Controls.Add(label5);
-            Controls.Add(label4);
-            Controls.Add(label3);
-            Controls.Add(label2);
-            Controls.Add(label1);
-            Name = "frmHoSoCaNhan";
-            Text = "Hồ sơ cá nhân Sinh viên";
-            Load += frmHoSoCaNhan_Load;
-            pnlDoiMatKhau.ResumeLayout(false);
-            pnlDoiMatKhau.PerformLayout();
-            ResumeLayout(false);
-            PerformLayout();
+            this.AutoScaleDimensions = new System.Drawing.SizeF(10F, 20F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.ClientSize = new System.Drawing.Size(1008, 505);
+            this.Controls.Add(this.tlpChinh);
+            this.Controls.Add(this.lblTieuDe);
+            this.Font = new System.Drawing.Font("Times New Roman", 9F);
+            this.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(30)))), ((int)(((byte)(41)))), ((int)(((byte)(59)))));
+            this.Name = "frmHoSoCaNhan";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "Thông tin cá nhân";
+            this.Load += new System.EventHandler(this.frmHoSoCaNhan_Load);
+            this.tlpChinh.ResumeLayout(false);
+            this.pnlHoSo.ResumeLayout(false);
+            this.tlpThongTin.ResumeLayout(false);
+            this.pnlCot1.ResumeLayout(false);
+            this.pnlCot1.PerformLayout();
+            this.pnlCot2.ResumeLayout(false);
+            this.pnlCot2.PerformLayout();
+            this.pnlDoiMatKhau.ResumeLayout(false);
+            this.pnlDoiMatKhau.PerformLayout();
+            this.ResumeLayout(false);
         }
 
         #endregion
 
-        private Label label1;
-        private Label label2;
-        private Label label3;
-        private Label label4;
-        private Label label5;
-        private Label label6;
-        private Label label7;
-        private Label label8;
-        private DateTimePicker dateTimePicker1;
-        private TextBox txtMaSV;
-        private TextBox txtHoTen;
-        private TextBox txtGioiTinh;
-        private TextBox txtEmail;
-        private TextBox txtSoDienThoai;
-        private TextBox txtTenLop;
-        private TextBox txtMucMienGiam;
-        private DateTimePicker dtpNgaySinh;
-        private Button btnDoiMatKhau;
-        private Panel pnlDoiMatKhau;
-        private Label label10;
-        private Label label9;
-        private TextBox txtMatKhauCu;
-        private Button btnHuyDoiMK;
-        private Button btnLuuMatKhau;
-        private TextBox txtXacNhanMatKhau;
-        private TextBox txtMatKhauMoi;
-        private Label label11;
+        private System.Windows.Forms.Label lblTieuDe;
+        private System.Windows.Forms.TableLayoutPanel tlpChinh;
+        private System.Windows.Forms.Panel pnlHoSo;
+        private System.Windows.Forms.Label lblSubHoSo;
+        private System.Windows.Forms.TableLayoutPanel tlpThongTin;
+        private System.Windows.Forms.Panel pnlCot1;
+        private System.Windows.Forms.Panel pnlCot2;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.Label label4;
+        private System.Windows.Forms.Label label5;
+        private System.Windows.Forms.Label label6;
+        private System.Windows.Forms.Label label7;
+        private System.Windows.Forms.Label label8;
+        private System.Windows.Forms.TextBox txtMaSV;
+        private System.Windows.Forms.TextBox txtHoTen;
+        private System.Windows.Forms.TextBox txtGioiTinh;
+        private System.Windows.Forms.TextBox txtEmail;
+        private System.Windows.Forms.TextBox txtSoDienThoai;
+        private System.Windows.Forms.TextBox txtTenLop;
+        private System.Windows.Forms.TextBox txtMucMienGiam;
+        private System.Windows.Forms.DateTimePicker dtpNgaySinh;
+        private System.Windows.Forms.Button btnDoiMatKhau;
+        private System.Windows.Forms.Panel pnlDoiMatKhau;
+        private System.Windows.Forms.Label lblSubMatKhau;
+        private System.Windows.Forms.Label label10;
+        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.TextBox txtMatKhauCu;
+        private System.Windows.Forms.Button btnHuyDoiMK;
+        private System.Windows.Forms.Button btnLuuMatKhau;
+        private System.Windows.Forms.TextBox txtXacNhanMatKhau;
+        private System.Windows.Forms.TextBox txtMatKhauMoi;
+        private System.Windows.Forms.Label label11;
     }
 }

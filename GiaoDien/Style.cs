@@ -11,7 +11,6 @@ namespace GiaoDien
         public static readonly Color TextDark = Color.FromArgb(30, 41, 59);           // #1E293B
         public static readonly Color DangerRed = Color.FromArgb(185, 28, 28);         // #B91C1C
 
-        // Cỡ chữ đồng đều 10.5pt
         public static readonly float BaseSize = 10.5F;
 
         public static readonly Font MainFont = new Font("Times New Roman", BaseSize, FontStyle.Regular);
@@ -20,19 +19,29 @@ namespace GiaoDien
 
         public static void Apply(Form form)
         {
+            if (form == null) return;
             form.BackColor = BackgroundLight;
             form.Font = MainFont;
             form.ForeColor = TextDark;
             ApplyControls(form.Controls);
         }
 
-        private static void ApplyControls(Control.ControlCollection controls)
+        public static void ApplyControls(Control.ControlCollection controls)
         {
             foreach (Control ctrl in controls)
             {
                 if (ctrl is Button btn)
                 {
-                    btn.BackColor = PrimaryNavy;
+                    string textLower = (btn.Text ?? "").Trim().ToLower();
+                    string nameLower = (btn.Name ?? "").Trim().ToLower();
+
+                    bool laNutNguyHiem = textLower.Contains("hủy")
+                                      || textLower.Contains("xóa")
+                                      || textLower.Contains("đăng xuất")
+                                      || nameLower.Contains("huy")
+                                      || nameLower.Contains("xoa");
+
+                    btn.BackColor = laNutNguyHiem ? DangerRed : PrimaryNavy;
                     btn.ForeColor = Color.White;
                     btn.FlatStyle = FlatStyle.Flat;
                     btn.FlatAppearance.BorderSize = 0;
@@ -57,7 +66,7 @@ namespace GiaoDien
                         lbl.ForeColor = TextDark;
                     }
                 }
-                else if (ctrl is TextBox || ctrl is ComboBox)
+                else if (ctrl is TextBox || ctrl is ComboBox || ctrl is DateTimePicker)
                 {
                     ctrl.Font = MainFont;
                     ctrl.BackColor = Color.White;
@@ -65,27 +74,7 @@ namespace GiaoDien
                 }
                 else if (ctrl is DataGridView dgv)
                 {
-                    dgv.BackgroundColor = Color.White;
-                    dgv.BorderStyle = BorderStyle.FixedSingle;
-                    dgv.EnableHeadersVisualStyles = false;
-                    dgv.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
-                    dgv.ColumnHeadersDefaultCellStyle.BackColor = PrimaryNavy;
-                    dgv.ColumnHeadersDefaultCellStyle.ForeColor = Color.White;
-                    dgv.ColumnHeadersDefaultCellStyle.Font = BoldFont;
-                    dgv.ColumnHeadersDefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
-                    dgv.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.False;
-                    dgv.ColumnHeadersHeight = 36;
-
-                    dgv.DefaultCellStyle.Font = MainFont;
-                    dgv.DefaultCellStyle.ForeColor = TextDark;
-                    dgv.DefaultCellStyle.SelectionBackColor = Color.FromArgb(219, 234, 254);
-                    dgv.DefaultCellStyle.SelectionForeColor = PrimaryNavy;
-                    dgv.RowTemplate.Height = 30;
-
-                    dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-                    dgv.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
-                    dgv.AllowUserToAddRows = false;
-                    dgv.ReadOnly = true;
+                    ApplyGrid(dgv);
                 }
                 else if (ctrl is TabPage page)
                 {
@@ -93,11 +82,42 @@ namespace GiaoDien
                     page.BackColor = BackgroundLight;
                 }
 
+                // Luôn đệ quy vào mọi container (Panel, TableLayoutPanel, TabControl...)
                 if (ctrl.HasChildren)
                 {
                     ApplyControls(ctrl.Controls);
                 }
             }
+        }
+
+        public static void ApplyGrid(DataGridView dgv)
+        {
+            dgv.BackgroundColor = Color.White;
+            dgv.BorderStyle = BorderStyle.FixedSingle;
+            dgv.EnableHeadersVisualStyles = false;
+            dgv.ColumnHeadersBorderStyle = DataGridViewHeaderBorderStyle.Single;
+            dgv.ColumnHeadersDefaultCellStyle = new DataGridViewCellStyle
+            {
+                BackColor = PrimaryNavy,
+                ForeColor = Color.White,
+                Font = BoldFont,
+                Alignment = DataGridViewContentAlignment.MiddleCenter,
+                WrapMode = DataGridViewTriState.False
+            };
+            dgv.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
+            dgv.ColumnHeadersHeight = 36;
+
+            dgv.DefaultCellStyle.Font = MainFont;
+            dgv.DefaultCellStyle.ForeColor = TextDark;
+            dgv.DefaultCellStyle.BackColor = Color.White;
+            dgv.DefaultCellStyle.SelectionBackColor = Color.FromArgb(219, 234, 254);
+            dgv.DefaultCellStyle.SelectionForeColor = PrimaryNavy;
+            dgv.RowTemplate.Height = 30;
+
+            dgv.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+            dgv.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
+            dgv.AllowUserToAddRows = false;
+            dgv.ReadOnly = true;
         }
     }
 }
