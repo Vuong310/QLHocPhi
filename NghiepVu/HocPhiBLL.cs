@@ -138,16 +138,7 @@ namespace NghiepVu
                 trangThai.Trim());
         }
 
-        // 8. Xóa học phí
-        public int XoaHocPhi(int maHocPhi)
-        {
-            if (maHocPhi <= 0)
-                throw new Exception("Vui lòng chọn học phí cần xóa!");
-
-            return dal.XoaHocPhi(maHocPhi);
-        }
-
-        // 9. Kiểm tra dữ liệu đầu vào
+        // 8. Kiểm tra dữ liệu đầu vào
         private void KiemTraDuLieu(
             string maSV,
             int hocKy,

@@ -23,7 +23,6 @@ namespace GiaoDien
             btnTinhHocPhi.Click += btnTinhHocPhi_Click;
             btnThem.Click += btnThem_Click;
             btnSua.Click += btnSua_Click;
-            btnXoa.Click += btnXoa_Click;
             btnLamMoi.Click += btnLamMoi_Click;
 
             dgvHocPhi.CellClick += dgvHocPhi_CellClick;
