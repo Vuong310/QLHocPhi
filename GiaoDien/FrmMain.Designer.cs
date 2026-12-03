@@ -127,22 +127,6 @@ namespace GiaoDien
             btnLopHoc.UseVisualStyleBackColor = false;
             btnLopHoc.Click += btnLopHoc_Click;
             // 
-            // btnMienGiam
-            // 
-            btnMienGiam.BackColor = Color.FromArgb(26, 54, 93);
-            btnMienGiam.FlatAppearance.BorderSize = 0;
-            btnMienGiam.FlatStyle = FlatStyle.Flat;
-            btnMienGiam.Font = new Font("Times New Roman", 11F, FontStyle.Bold);
-            btnMienGiam.ForeColor = Color.White;
-            btnMienGiam.Location = new Point(855, 21);
-            btnMienGiam.Margin = new Padding(5, 6, 5, 6);
-            btnMienGiam.Name = "btnMienGiam";
-            btnMienGiam.Size = new Size(160, 65);
-            btnMienGiam.TabIndex = 4;
-            btnMienGiam.Text = "Miễn giảm";
-            btnMienGiam.UseVisualStyleBackColor = false;
-            btnMienGiam.Click += btnMienGiam_Click;
-            // 
             // btnHocPhi
             // 
             btnHocPhi.BackColor = Color.FromArgb(26, 54, 93);
@@ -196,7 +180,7 @@ namespace GiaoDien
             btnTraCuuHocPhi.BackColor = Color.FromArgb(26, 54, 93);
             btnTraCuuHocPhi.FlatAppearance.BorderSize = 0;
             btnTraCuuHocPhi.FlatStyle = FlatStyle.Flat;
-            btnTraCuuHocPhi.Font = new Font("Segoe UI", 9.5F, FontStyle.Bold);
+            btnTraCuuHocPhi.Font = new Font("Times New Roman", 11F, FontStyle.Bold);
             btnTraCuuHocPhi.ForeColor = Color.White;
             btnTraCuuHocPhi.Location = new Point(358, 21);
             btnTraCuuHocPhi.Margin = new Padding(5, 6, 5, 6);

@@ -39,7 +39,7 @@ namespace GiaoDien
             _designerFonts.Clear();
             Control[] headerControls =
             {
-                lblLogo, btnTaiKhoan, btnSinhVien, btnLopHoc, btnMienGiam,
+                lblLogo, btnTaiKhoan, btnSinhVien, btnLopHoc,
                 btnHocPhi, btnPhieuThu, btnBaoCao, btnTraCuuHocPhi,
                 lblThongTinUser, btnDangXuat
             };
@@ -117,7 +117,7 @@ namespace GiaoDien
             // Đưa các nút chức năng vào cụm bên trái
             Button[] leftButtons =
             {
-                btnTaiKhoan, btnSinhVien, btnLopHoc, btnMienGiam,
+                btnTaiKhoan, btnSinhVien, btnLopHoc,
                 btnHocPhi, btnPhieuThu, btnBaoCao, btnTraCuuHocPhi
             };
 
@@ -156,7 +156,7 @@ namespace GiaoDien
 
             Button[] navButtons =
             {
-                btnTaiKhoan, btnSinhVien, btnLopHoc, btnMienGiam,
+                btnTaiKhoan, btnSinhVien, btnLopHoc,
                 btnHocPhi, btnPhieuThu, btnBaoCao, btnTraCuuHocPhi
             };
 
@@ -185,7 +185,7 @@ namespace GiaoDien
         {
             Button[] navButtons =
             {
-                btnTaiKhoan, btnSinhVien, btnLopHoc, btnMienGiam,
+                btnTaiKhoan, btnSinhVien, btnLopHoc,
                 btnHocPhi, btnPhieuThu, btnBaoCao, btnTraCuuHocPhi
             };
 
@@ -257,19 +257,29 @@ namespace GiaoDien
 
         private void PhanQuyenTheoVaiTro()
         {
+            // Mặc định ẩn tất cả trước
             btnTaiKhoan.Visible = false;
             btnSinhVien.Visible = false;
             btnLopHoc.Visible = false;
-            btnMienGiam.Visible = false;
             btnHocPhi.Visible = false;
             btnPhieuThu.Visible = false;
             btnBaoCao.Visible = false;
             btnTraCuuHocPhi.Visible = false;
             btnDangXuat.Visible = true;
 
+            // Chuẩn hóa nhãn mặc định
+            btnTaiKhoan.Text = "Tài khoản";
             btnSinhVien.Text = "Sinh viên";
+            btnLopHoc.Text = "Lớp học";
             btnHocPhi.Text = "Học phí";
+            btnPhieuThu.Text = "Thanh toán";
+            btnBaoCao.Text = "Báo cáo";
             btnTraCuuHocPhi.Text = "Tra cứu học phí";
+
+            if (btnTraCuuHocPhi != null && _designerFonts.TryGetValue(btnTraCuuHocPhi, out Font fontGoc))
+            {
+                btnTraCuuHocPhi.Font = fontGoc;
+            }
 
             bool chuaDangNhap = !PhienDangNhap.LaAdmin
                                 && !PhienDangNhap.LaKeToan
@@ -277,36 +287,25 @@ namespace GiaoDien
 
             if (PhienDangNhap.LaAdmin || chuaDangNhap)
             {
+                // Admin: Tài khoản, Sinh viên, Lớp học + Tra cứu học phí
                 btnTaiKhoan.Visible = true;
                 btnSinhVien.Visible = true;
                 btnLopHoc.Visible = true;
-                btnMienGiam.Visible = true;
-                btnHocPhi.Visible = true;
-                btnPhieuThu.Visible = true;
-                btnBaoCao.Visible = true;
-                btnTraCuuHocPhi.Visible = false;
+                btnTraCuuHocPhi.Visible = true;
             }
             else if (PhienDangNhap.LaKeToan)
             {
-                btnTaiKhoan.Visible = false;
-                btnSinhVien.Visible = false;
-                btnLopHoc.Visible = false;
-                btnMienGiam.Visible = true;
+                // Kế toán: Học phí, Thanh toán, Báo cáo
                 btnHocPhi.Visible = true;
                 btnPhieuThu.Visible = true;
                 btnBaoCao.Visible = true;
-                btnTraCuuHocPhi.Visible = false;
             }
             else if (PhienDangNhap.LaSinhVien)
             {
-                btnTaiKhoan.Visible = false;
+                // Sinh viên: Hồ sơ cá nhân, Tra cứu học phí (Times New Roman, 11pt, Bold)
                 btnSinhVien.Text = "Hồ sơ cá nhân";
                 btnSinhVien.Visible = true;
-                btnLopHoc.Visible = false;
-                btnMienGiam.Visible = false;
-                btnHocPhi.Visible = false;
-                btnPhieuThu.Visible = false;
-                btnBaoCao.Visible = false;
+                btnTraCuuHocPhi.Text = "Tra cứu học phí";
                 btnTraCuuHocPhi.Visible = true;
             }
         }
@@ -374,11 +373,10 @@ namespace GiaoDien
             childForm.Show();
         }
 
-        // 1. Nút Tài khoản -> FrmTaiKhoan (Chỉ Admin)
+        // 1. Nút Tài khoản -> FrmTaiKhoan (Admin)
         private void btnTaiKhoan_Click(object sender, EventArgs e)
         {
-            if (!PhienDangNhap.LaAdmin
-                && (PhienDangNhap.LaKeToan || PhienDangNhap.LaSinhVien))
+            if (PhienDangNhap.LaKeToan || PhienDangNhap.LaSinhVien)
             {
                 MessageBox.Show("Chỉ tài khoản Admin mới có quyền quản lý tài khoản!",
                     "Cảnh báo phân quyền", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -388,7 +386,7 @@ namespace GiaoDien
             MoFormCon(new FrmTaiKhoan());
         }
 
-        // 2. Nút Sinh viên / Hồ sơ cá nhân -> frmSinhVien
+        // 2. Nút Sinh viên -> frmSinhVien (Admin) | Hồ sơ cá nhân -> frmHoSoCaNhan (SinhVien)
         private void btnSinhVien_Click(object sender, EventArgs e)
         {
             if (PhienDangNhap.LaKeToan)
@@ -398,15 +396,22 @@ namespace GiaoDien
                 return;
             }
 
-            MoFormCon(new frmSinhVien());
-        }
-
-        // 3. Nút Lớp học -> frmLopHoc
-        private void btnLopHoc_Click(object sender, EventArgs e)
-        {
             if (PhienDangNhap.LaSinhVien)
             {
-                MessageBox.Show("Tài khoản Sinh viên không có quyền truy cập mục này!",
+                MoFormCon(new frmHoSoCaNhan());
+            }
+            else
+            {
+                MoFormCon(new frmSinhVien());
+            }
+        }
+
+        // 3. Nút Lớp học -> frmLopHoc (Admin)
+        private void btnLopHoc_Click(object sender, EventArgs e)
+        {
+            if (PhienDangNhap.LaKeToan || PhienDangNhap.LaSinhVien)
+            {
+                MessageBox.Show("Chỉ tài khoản Admin mới có quyền quản lý lớp học!",
                     "Cảnh báo phân quyền", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
@@ -414,38 +419,25 @@ namespace GiaoDien
             MoFormCon(new frmLopHoc());
         }
 
-        // 4. Nút Miễn giảm
-        private void btnMienGiam_Click(object sender, EventArgs e)
+        // 4. Nút Học phí -> HocPhi (KeToan)
+        private void btnHocPhi_Click(object sender, EventArgs e)
         {
-            if (PhienDangNhap.LaSinhVien)
+            if (!PhienDangNhap.LaKeToan)
             {
-                MessageBox.Show("Tài khoản Sinh viên không có quyền truy cập mục này!",
+                MessageBox.Show("Chức năng Quản lý Học phí dành cho tài khoản Kế toán!",
                     "Cảnh báo phân quyền", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
 
-            MessageBox.Show("Chức năng Quản lý Miễn giảm đang được cập nhật.", "Thông báo");
+            MoFormCon(new HocPhi());
         }
 
-        // 5. Nút Học phí
-        private void btnHocPhi_Click(object sender, EventArgs e)
-        {
-            if (PhienDangNhap.LaSinhVien)
-            {
-                MessageBox.Show("Vui lòng sử dụng chức năng Tra cứu học phí!",
-                    "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                return;
-            }
-
-            MessageBox.Show("Chức năng Quản lý Học phí đang được cập nhật.", "Thông báo");
-        }
-
-        // 6. Nút Thanh toán -> ThanhToan
+        // 5. Nút Thanh toán -> ThanhToan (KeToan)
         private void btnPhieuThu_Click(object sender, EventArgs e)
         {
-            if (PhienDangNhap.LaSinhVien)
+            if (!PhienDangNhap.LaKeToan)
             {
-                MessageBox.Show("Tài khoản Sinh viên không có quyền quản lý thanh toán!",
+                MessageBox.Show("Chức năng Thanh toán dành cho tài khoản Kế toán!",
                     "Cảnh báo phân quyền", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
@@ -453,12 +445,12 @@ namespace GiaoDien
             MoFormCon(new ThanhToan());
         }
 
-        // 7. Nút Báo cáo -> BaoCao
+        // 6. Nút Báo cáo -> BaoCao (KeToan)
         private void btnBaoCao_Click(object sender, EventArgs e)
         {
-            if (PhienDangNhap.LaSinhVien)
+            if (!PhienDangNhap.LaKeToan)
             {
-                MessageBox.Show("Tài khoản Sinh viên không có quyền xem báo cáo thống kê!",
+                MessageBox.Show("Chức năng Báo cáo thống kê dành cho tài khoản Kế toán!",
                     "Cảnh báo phân quyền", MessageBoxButtons.OK, MessageBoxIcon.Warning);
                 return;
             }
@@ -466,14 +458,20 @@ namespace GiaoDien
             MoFormCon(new BaoCao());
         }
 
-        // 8. Nút Tra cứu học phí
+        // 7. Nút Tra cứu học phí (SinhVien & Admin)
         private void btnTraCuuHocPhi_Click(object sender, EventArgs e)
         {
-            MessageBox.Show($"Tra cứu học phí của sinh viên: {PhienDangNhap.MaSinhVien ?? PhienDangNhap.TenDangNhap}",
-                "Thông báo");
+            if (PhienDangNhap.LaKeToan)
+            {
+                MessageBox.Show("Tài khoản Kế toán sử dụng chức năng Học phí để quản lý!",
+                    "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            MoFormCon(new HocPhi());
         }
 
-        // 9. Nút Đăng xuất
+        // 8. Nút Đăng xuất
         private void btnDangXuat_Click(object sender, EventArgs e)
         {
             var dr = MessageBox.Show("Bạn có chắc muốn đăng xuất khỏi hệ thống?",
