@@ -230,24 +230,5 @@ namespace TruyXuatDuLieu
                 }
             }
         }
-
-        // 7. Xóa học phí
-        public int XoaHocPhi(int maHocPhi)
-        {
-            string sql = @"
-                DELETE FROM HOC_PHI
-                WHERE MaHocPhi = @MaHocPhi";
-
-            using (MySqlConnection conn = DatabaseHelper.GetConnection())
-            {
-                using (MySqlCommand cmd = new MySqlCommand(sql, conn))
-                {
-                    cmd.Parameters.AddWithValue("@MaHocPhi", maHocPhi);
-
-                    conn.Open();
-                    return cmd.ExecuteNonQuery();
-                }
-            }
-        }
     }
 }
