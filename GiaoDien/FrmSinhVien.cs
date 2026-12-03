@@ -19,13 +19,9 @@ namespace GiaoDien
         public frmSinhVien()
         {
             InitializeComponent();
-
-            // Tự động nạp dữ liệu ngay khi khởi tạo Form
             LoadComboboxLop();
             LoadComboboxMienGiam();
             LoadData();
-
-            // Áp dụng Style giao diện chung của dự án ngay sau InitializeComponent()
             try
             {
                 Style.Apply(this);
@@ -110,7 +106,9 @@ namespace GiaoDien
                 if (dgvSinhVien.Columns["TyLeMienGiam"] != null)
                 {
                     dgvSinhVien.Columns["TyLeMienGiam"].Visible = true;
-                    dgvSinhVien.Columns["TyLeMienGiam"].HeaderText = "Mức miễn giảm học phí"; // Đổi tên hiển thị
+                    dgvSinhVien.Columns["TyLeMienGiam"].HeaderText = "Mức miễn giảm học phí";
+                    dgvSinhVien.Columns["TyLeMienGiam"].DefaultCellStyle.Format = "0.##'%'";
+                    dgvSinhVien.Columns["TyLeMienGiam"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
                 }
 
                 // 4. Đổi tiêu đề các cột còn lại sang Tiếng Việt có dấu
