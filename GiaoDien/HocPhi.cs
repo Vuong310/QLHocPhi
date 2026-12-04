@@ -291,49 +291,6 @@ namespace GiaoDien
             }
         }
 
-        private void btnXoa_Click(object sender, EventArgs e)
-        {
-            try
-            {
-                if (maHocPhiDangChon == 0)
-                {
-                    MessageBox.Show("Vui lòng chọn khoản học phí cần xóa!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                    return;
-                }
-
-                if (trangThaiDangChon == "Đã đóng" || trangThaiDangChon == "Đóng một phần")
-                {
-                    MessageBox.Show(
-                        "Không thể xóa khoản học phí đã phát sinh giao dịch thu tiền (Đã đóng / Đóng một phần) để bảo toàn chứng từ phiếu thu!",
-                        "Cảnh báo nghiệp vụ",
-                        MessageBoxButtons.OK,
-                        MessageBoxIcon.Warning);
-                    return;
-                }
-
-                DialogResult result = MessageBox.Show(
-                    "Bạn có chắc chắn muốn xóa khoản học phí chưa đóng này không?",
-                    "Xác nhận xóa",
-                    MessageBoxButtons.YesNo,
-                    MessageBoxIcon.Question);
-
-                if (result == DialogResult.Yes)
-                {
-                    int ketQua = bll.XoaHocPhi(maHocPhiDangChon);
-                    if (ketQua > 0)
-                    {
-                        MessageBox.Show("Xóa học phí thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                        LoadDanhSachHocPhi();
-                        LamMoi();
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Không thể xóa học phí (có thể đã phát sinh phiếu thu liên quan): " + ex.Message, "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
-            }
-        }
-
         private void dgvHocPhi_CellClick(object sender, DataGridViewCellEventArgs e)
         {
             if (e.RowIndex < 0) return;
