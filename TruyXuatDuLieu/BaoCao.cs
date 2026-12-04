@@ -8,7 +8,6 @@ namespace TruyXuatDuLieu
     {
         private readonly string connStr = ConfigurationManager.ConnectionStrings["MySqlConn"].ConnectionString;
 
-        // 1. Thống kê danh sách sinh viên chưa đóng / còn nợ học phí
         public DataTable LayDanhSachChuaDong(string namHoc, string hocKy, string maLop)
         {
             DataTable dt = new DataTable();
@@ -45,7 +44,6 @@ namespace TruyXuatDuLieu
             return dt;
         }
 
-        // 2. Thống kê tổng hợp tình hình thu học phí
         public DataTable LayThongKeDoanhThu(string namHoc, string hocKy, string hinhThuc)
         {
             DataTable dt = new DataTable();

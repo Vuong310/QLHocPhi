@@ -43,13 +43,11 @@ namespace GiaoDien
             }
         }
 
-        // 1. Nút Tìm kiếm
         private void btnTimKiem_Click(object sender, EventArgs e)
         {
             LoadDanhSachCongNo(txtTimKiem.Text.Trim());
         }
 
-        // 2. Click chọn 1 dòng công nợ ở bảng trên -> Hiện lịch sử phiếu thu ở bảng dưới
         private void dgvHocPhi_CellClick(object sender, DataGridViewCellEventArgs e)
         {
             if (e.RowIndex < 0) return;
@@ -60,15 +58,12 @@ namespace GiaoDien
                 selectedMaHocPhi = Convert.ToInt32(row["MaHocPhi"]);
                 selectedConNo = Convert.ToDecimal(row["ConNo"]);
 
-                // Gợi ý sẵn số tiền còn nợ vào ô nhập liệu
                 txtSoTienThu.Text = selectedConNo > 0 ? selectedConNo.ToString("N0") : "0";
 
-                // Tải lịch sử các lần đã đóng của khoản học phí này
                 dgvLichSuPhieuThu.DataSource = bll.LayLichSuPhieuThu(selectedMaHocPhi);
             }
         }
 
-        // 3. Nút Lập phiếu thu
         private void btnLapPhieuThu_Click(object sender, EventArgs e)
         {
             if (selectedMaHocPhi <= 0)
@@ -133,7 +128,6 @@ namespace GiaoDien
         {
             if (string.IsNullOrWhiteSpace(txtSoTienThu.Text)) return;
 
-            // Lọc bỏ dấu phẩy hoặc ký tự không phải số
             string raw = System.Text.RegularExpressions.Regex.Replace(txtSoTienThu.Text, @"[^\d]", "");
             if (string.IsNullOrEmpty(raw))
             {
@@ -147,7 +141,6 @@ namespace GiaoDien
                 if (txtSoTienThu.Text != formatted)
                 {
                     txtSoTienThu.Text = formatted;
-                    // Đưa con trỏ gõ về cuối dòng để không bị nhảy ngược chữ
                     txtSoTienThu.SelectionStart = txtSoTienThu.Text.Length;
                 }
             }

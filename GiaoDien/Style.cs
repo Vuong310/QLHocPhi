@@ -6,10 +6,10 @@ namespace GiaoDien
 {
     public static class Style
     {
-        public static readonly Color PrimaryNavy = Color.FromArgb(26, 54, 93);        // #1A365D
-        public static readonly Color BackgroundLight = Color.FromArgb(248, 250, 252); // #F8FAFC
-        public static readonly Color TextDark = Color.FromArgb(30, 41, 59);           // #1E293B
-        public static readonly Color DangerRed = Color.FromArgb(185, 28, 28);         // #B91C1C
+        public static readonly Color PrimaryNavy = Color.FromArgb(26, 54, 93);
+        public static readonly Color BackgroundLight = Color.FromArgb(248, 250, 252);
+        public static readonly Color TextDark = Color.FromArgb(30, 41, 59);
+        public static readonly Color DangerRed = Color.FromArgb(185, 28, 28);
 
         public static readonly float BaseSize = 10.5F;
 
@@ -82,7 +82,6 @@ namespace GiaoDien
                     page.BackColor = BackgroundLight;
                 }
 
-                // Luôn đệ quy vào mọi container (Panel, TableLayoutPanel, TabControl...)
                 if (ctrl.HasChildren)
                 {
                     ApplyControls(ctrl.Controls);

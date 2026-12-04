@@ -5,7 +5,6 @@ namespace TruyXuatDuLieu
 {
     public class TraCuuHocPhi
     {
-        // 1. Lấy thông tin sinh viên dựa vào TenDangNhap của tài khoản đang đăng nhập
         public DataTable LayThongTinSinhVien(string tenDangNhap)
         {
             string query = @"
@@ -17,7 +16,6 @@ namespace TruyXuatDuLieu
             return DatabaseHelper.ExecuteQuery(query, new MySqlParameter("@TenDangNhap", tenDangNhap));
         }
 
-        // 2. Lấy tổng hợp toàn khóa (Tổng phải đóng, Tổng đã đóng, Tổng còn nợ) - KHÔNG phụ thuộc bộ lọc
         public DataTable LayTongHopToanKhoa(string maSinhVien)
         {
             string query = @"
@@ -36,7 +34,6 @@ namespace TruyXuatDuLieu
             return DatabaseHelper.ExecuteQuery(query, new MySqlParameter("@MaSinhVien", maSinhVien));
         }
 
-        // 3. Tra cứu danh sách học phí theo Năm học và Học kỳ (Tính TongTienGoc & TienMienGiam từ SoTinChi * DonGiaTinChi)
         public DataTable LayDanhSachHocPhi(string maSinhVien, string namHoc, string hocKy)
         {
             string query = @"
@@ -74,7 +71,6 @@ namespace TruyXuatDuLieu
             return DatabaseHelper.ExecuteQuery(query, parameters);
         }
 
-        // 4. Lấy lịch sử phiếu thu của khoản học phí đang chọn (hoặc toàn bộ phiếu thu của SV nếu maHocPhi <= 0)
         public DataTable LayLichSuPhieuThu(string maSinhVien, int maHocPhi)
         {
             string query = @"

@@ -10,13 +10,11 @@ namespace NghiepVu
     {
         private HocPhiDAL dal = new HocPhiDAL();
 
-        // 1. Lấy danh sách học phí
         public DataTable LayDanhSachHocPhi()
         {
             return dal.LayDanhSachHocPhi();
         }
 
-        // 2. Tìm kiếm học phí
         public DataTable TimKiemHocPhi(string tuKhoa)
         {
             if (string.IsNullOrWhiteSpace(tuKhoa))
@@ -27,7 +25,6 @@ namespace NghiepVu
             return dal.TimKiemHocPhi(tuKhoa.Trim());
         }
 
-        // 3. Lấy thông tin sinh viên
         public DataTable LayThongTinSinhVien(string maSV)
         {
             if (string.IsNullOrWhiteSpace(maSV))
@@ -36,13 +33,11 @@ namespace NghiepVu
             return dal.LayThongTinSinhVien(maSV.Trim());
         }
 
-        // 4. Lấy danh sách miễn giảm
         public DataTable LayDanhSachMienGiam()
         {
             return dal.LayDanhSachMienGiam();
         }
 
-        // 5. Tính học phí
         public decimal TinhHocPhi(
             int soTinChi,
             decimal donGia,
@@ -71,7 +66,6 @@ namespace NghiepVu
             return thucPhaiDong;
         }
 
-        // 6. Thêm học phí
         public int ThemHocPhi(
             string maSV,
             int hocKy,
@@ -102,7 +96,6 @@ namespace NghiepVu
                 trangThai.Trim());
         }
 
-        // 7. Sửa học phí
         public int SuaHocPhi(
             int maHocPhi,
             string maSV,
@@ -138,7 +131,6 @@ namespace NghiepVu
                 trangThai.Trim());
         }
 
-        // 8. Kiểm tra dữ liệu đầu vào
         private void KiemTraDuLieu(
             string maSV,
             int hocKy,

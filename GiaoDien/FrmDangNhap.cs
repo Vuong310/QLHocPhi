@@ -15,7 +15,6 @@ namespace GiaoDien
             InitializeComponent();
             Style.Apply(this);
 
-            // Tô màu đỏ cho nút Thoát sau khi Style.Apply đặt nền PrimaryNavy
             btnThoat.BackColor = Style.DangerRed;
             btnThoat.ForeColor = Color.White;
 
@@ -40,7 +39,6 @@ namespace GiaoDien
                     frmMain.ShowDialog();
                 }
 
-                // Khi đóng hoặc đăng xuất khỏi FrmMain thì quay lại form đăng nhập
                 PhienDangNhap.DangXuat();
                 txtMatKhau.Clear();
                 txtTenDangNhap.Focus();

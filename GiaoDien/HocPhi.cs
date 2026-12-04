@@ -231,7 +231,6 @@ namespace GiaoDien
             {
                 if (!KiemTraDuLieu()) return;
 
-                // Mặc định khi tạo mới khoản học phí là "Chưa đóng"
                 int ketQua = bll.ThemHocPhi(
                     txtMaSV.Text.Trim(),
                     int.Parse(cboHocKy.Text),
