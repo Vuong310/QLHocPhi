@@ -19,7 +19,6 @@ namespace GiaoDien
             InitializeComponent();
             Style.Apply(this);
 
-            // Tô màu đỏ cho nút Xóa sau khi Style.Apply đặt nền PrimaryNavy
             btnXoa.BackColor = Style.DangerRed;
             btnXoa.ForeColor = Color.White;
         }
@@ -37,7 +36,6 @@ namespace GiaoDien
             cboLocVaiTro.Items.AddRange(new object[] { "Tất cả", "Admin", "KeToan", "SinhVien" });
             cboLocVaiTro.SelectedIndex = 0;
 
-            // Chỉ cho phép tạo mới tài khoản Admin hoặc KeToan
             cboVaiTro.Items.Clear();
             cboVaiTro.Items.AddRange(new object[] { "Admin", "KeToan" });
             cboVaiTro.SelectedIndex = 0;
@@ -189,7 +187,6 @@ namespace GiaoDien
                 return;
             }
 
-            // Nếu là SinhVien thì tuyệt đối không đổi mật khẩu tại màn hình này
             bool doiMatKhau = !_dangChonSinhVien && !string.IsNullOrWhiteSpace(txtMatKhau.Text);
 
             var tk = new DoiTuong.TaiKhoan

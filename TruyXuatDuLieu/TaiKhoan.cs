@@ -10,7 +10,6 @@ namespace TruyXuatDuLieu
     {
         private readonly string connStr = ConfigurationManager.ConnectionStrings["MySqlConn"].ConnectionString;
 
-        // 1. Kiểm tra đăng nhập & lấy thông tin tài khoản (kèm thông tin sinh viên nếu có)
         public DataTable DangNhap(string tenDangNhap, string matKhau)
         {
             DataTable dt = new DataTable();
@@ -38,7 +37,6 @@ namespace TruyXuatDuLieu
             return dt;
         }
 
-        // 2. Lấy danh sách tài khoản theo từ khóa và vai trò
         public DataTable LayDanhSachTaiKhoan(string tuKhoa = "", string vaiTro = "")
         {
             DataTable dt = new DataTable();
@@ -69,7 +67,6 @@ namespace TruyXuatDuLieu
             return dt;
         }
 
-        // 3. Thêm tài khoản mới
         public bool ThemTaiKhoan(DTO_TaiKhoan tk)
         {
             using (MySqlConnection conn = new MySqlConnection(connStr))
@@ -104,7 +101,6 @@ namespace TruyXuatDuLieu
             }
         }
 
-        // 4. Cập nhật tài khoản (có thể đổi hoặc giữ nguyên mật khẩu)
         public bool CapNhatTaiKhoan(DTO_TaiKhoan tk, bool doiMatKhau = false)
         {
             using (MySqlConnection conn = new MySqlConnection(connStr))
@@ -152,7 +148,6 @@ namespace TruyXuatDuLieu
             }
         }
 
-        // 5. Xóa tài khoản theo MaTaiKhoan
         public bool XoaTaiKhoan(int maTaiKhoan)
         {
             using (MySqlConnection conn = new MySqlConnection(connStr))
@@ -181,7 +176,6 @@ namespace TruyXuatDuLieu
             }
         }
 
-        // 6. Đổi mật khẩu tài khoản
         public bool DoiMatKhau(int maTaiKhoan, string matKhauCu, string matKhauMoi)
         {
             using (MySqlConnection conn = new MySqlConnection(connStr))

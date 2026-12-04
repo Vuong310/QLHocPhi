@@ -13,7 +13,6 @@ namespace GiaoDien
         private Button _activeNavButton;
         private readonly Dictionary<Control, Font> _designerFonts = new Dictionary<Control, Font>();
 
-        // Màu sắc theo sơ đồ giao diện
         private static readonly Color HeaderNavy = ColorTranslator.FromHtml("#1A365D");
         private static readonly Color ContentLightGray = ColorTranslator.FromHtml("#F8FAFC");
         private static readonly Color ActiveButtonColor = ColorTranslator.FromHtml("#2B6CB0");
@@ -65,7 +64,7 @@ namespace GiaoDien
         }
 
         /// <summary>
-        /// Chia pnlHeader thành 2 cụm FlowLayoutPanel (Trái & Phải) để không bao giờ bị tràn hoặc cắt nút
+        /// Chia pnlHeader thành 2 cụm FlowLayoutPanel (Trái & Phải)
         /// </summary>
         private void SapXepHeaderTuDong()
         {
@@ -107,14 +106,12 @@ namespace GiaoDien
             pnlHeader.Controls.Add(flpRight);
             pnlHeader.Controls.Add(flpLeft);
 
-            // Chỉnh Logo
             lblLogo.AutoSize = true;
             lblLogo.ForeColor = Color.White;
             lblLogo.Margin = new Padding(0, 7, 14, 0);
             lblLogo.Cursor = Cursors.Hand;
             flpLeft.Controls.Add(lblLogo);
 
-            // Đưa các nút chức năng vào cụm bên trái
             Button[] leftButtons =
             {
                 btnTaiKhoan, btnSinhVien, btnLopHoc,
@@ -132,7 +129,6 @@ namespace GiaoDien
                 flpLeft.Controls.Add(btn);
             }
 
-            // Đưa User và Đăng xuất vào cụm bên phải
             lblThongTinUser.AutoSize = true;
             lblThongTinUser.ForeColor = Color.White;
             lblThongTinUser.Margin = new Padding(0, 8, 12, 0);
@@ -257,7 +253,6 @@ namespace GiaoDien
 
         private void PhanQuyenTheoVaiTro()
         {
-            // Mặc định ẩn tất cả trước
             btnTaiKhoan.Visible = false;
             btnSinhVien.Visible = false;
             btnLopHoc.Visible = false;
@@ -267,7 +262,6 @@ namespace GiaoDien
             btnTraCuuHocPhi.Visible = false;
             btnDangXuat.Visible = true;
 
-            // Chuẩn hóa nhãn mặc định
             btnTaiKhoan.Text = "Tài khoản";
             btnSinhVien.Text = "Sinh viên";
             btnLopHoc.Text = "Lớp học";
@@ -287,7 +281,7 @@ namespace GiaoDien
 
             if (PhienDangNhap.LaAdmin || chuaDangNhap)
             {
-                // Admin: Chỉ hiện Tài khoản, Sinh viên, Lớp học (ẩn Tra cứu học phí)
+                // Admin: Tài khoản, Sinh viên, Lớp học
                 btnTaiKhoan.Visible = true;
                 btnSinhVien.Visible = true;
                 btnLopHoc.Visible = true;
@@ -346,10 +340,6 @@ namespace GiaoDien
             pnlWelcome.Controls.Add(lblMoTa);
             pnlContent.Controls.Add(pnlWelcome);
         }
-
-        /// <summary>
-        /// Nhúng Form con lọt khít vào toàn bộ vùng pnlContent (#F8FAFC)
-        /// </summary>
         private void MoFormCon(Form childForm)
         {
             if (_currentChildForm != null)
@@ -372,7 +362,6 @@ namespace GiaoDien
             childForm.Show();
         }
 
-        // 1. Nút Tài khoản -> FrmTaiKhoan (Admin)
         private void btnTaiKhoan_Click(object sender, EventArgs e)
         {
             if (PhienDangNhap.LaKeToan || PhienDangNhap.LaSinhVien)
@@ -385,7 +374,6 @@ namespace GiaoDien
             MoFormCon(new FrmTaiKhoan());
         }
 
-        // 2. Nút Sinh viên -> frmSinhVien (Admin) | Hồ sơ cá nhân -> frmHoSoCaNhan (SinhVien)
         private void btnSinhVien_Click(object sender, EventArgs e)
         {
             if (PhienDangNhap.LaKeToan)
@@ -405,7 +393,6 @@ namespace GiaoDien
             }
         }
 
-        // 3. Nút Lớp học -> frmLopHoc (Admin)
         private void btnLopHoc_Click(object sender, EventArgs e)
         {
             if (PhienDangNhap.LaKeToan || PhienDangNhap.LaSinhVien)
@@ -418,7 +405,6 @@ namespace GiaoDien
             MoFormCon(new frmLopHoc());
         }
 
-        // 4. Nút Học phí -> HocPhi (KeToan)
         private void btnHocPhi_Click(object sender, EventArgs e)
         {
             if (!PhienDangNhap.LaKeToan)
@@ -431,7 +417,6 @@ namespace GiaoDien
             MoFormCon(new HocPhi());
         }
 
-        // 5. Nút Thanh toán -> ThanhToan (KeToan)
         private void btnPhieuThu_Click(object sender, EventArgs e)
         {
             if (!PhienDangNhap.LaKeToan)
@@ -444,7 +429,6 @@ namespace GiaoDien
             MoFormCon(new ThanhToan());
         }
 
-        // 6. Nút Báo cáo -> BaoCao (KeToan)
         private void btnBaoCao_Click(object sender, EventArgs e)
         {
             if (!PhienDangNhap.LaKeToan)
@@ -457,7 +441,6 @@ namespace GiaoDien
             MoFormCon(new BaoCao());
         }
 
-        // 7. Nút Tra cứu học phí -> TraCuuHocPhi (Chỉ dành cho SinhVien)
         private void btnTraCuuHocPhi_Click(object sender, EventArgs e)
         {
             if (!PhienDangNhap.LaSinhVien)
@@ -470,7 +453,6 @@ namespace GiaoDien
             MoFormCon(new TraCuuHocPhi(PhienDangNhap.TenDangNhap));
         }
 
-        // 8. Nút Đăng xuất
         private void btnDangXuat_Click(object sender, EventArgs e)
         {
             var dr = MessageBox.Show("Bạn có chắc muốn đăng xuất khỏi hệ thống?",

@@ -12,7 +12,6 @@ namespace TruyXuatDuLieu
             errorMsg = "";
             try
             {
-                // Kiểm tra mật khẩu cũ có đúng không
                 string checkSql = "SELECT COUNT(*) FROM TAI_KHOAN WHERE TenDangNhap = @TenDangNhap AND MatKhau = @MatKhauCu";
                 MySqlParameter[] pCheck = new MySqlParameter[]
                 {
@@ -27,7 +26,6 @@ namespace TruyXuatDuLieu
                     return false;
                 }
 
-                // Cập nhật mật khẩu mới
                 string updateSql = "UPDATE TAI_KHOAN SET MatKhau = @MatKhauMoi WHERE TenDangNhap = @TenDangNhap";
                 MySqlParameter[] pUpdate = new MySqlParameter[]
                 {

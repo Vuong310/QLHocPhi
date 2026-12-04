@@ -10,7 +10,6 @@ namespace TruyXuatDuLieu
 {
     public class SinhVienDAL
     {
-        // 1. Lấy toàn bộ danh sách sinh viên
         public DataTable GetListSinhVien()
         {
             string query = @"
@@ -32,7 +31,6 @@ namespace TruyXuatDuLieu
             return DatabaseHelper.ExecuteQuery(query);
         }
 
-        // 2. Lấy thông tin chi tiết 1 sinh viên theo Mã Sinh Viên
         public SinhVien GetSinhVienByMa(string maSV)
         {
             string query = "SELECT * FROM SINH_VIEN WHERE MaSinhVien = @MaSinhVien";
@@ -61,7 +59,6 @@ namespace TruyXuatDuLieu
             return null; 
         }
 
-        // 3. Thêm mới hồ sơ sinh viên
         public bool InsertSinhVien(SinhVien sv)
         {
             string query = @"
@@ -84,7 +81,6 @@ namespace TruyXuatDuLieu
             return DatabaseHelper.ExecuteNonQuery(query, parameters) > 0;
         }
 
-        // 4. Cập nhật thông tin sinh viên
         public bool UpdateSinhVien(SinhVien sv)
         {
             string query = @"
@@ -113,7 +109,6 @@ namespace TruyXuatDuLieu
             return DatabaseHelper.ExecuteNonQuery(query, parameters) > 0;
         }
 
-        // 5. Xóa sinh viên theo Mã Sinh Viên
         public bool DeleteSinhVien(string maSV)
         {
             string query = "DELETE FROM SINH_VIEN WHERE MaSinhVien = @MaSinhVien";
@@ -125,7 +120,6 @@ namespace TruyXuatDuLieu
             return DatabaseHelper.ExecuteNonQuery(query, parameters) > 0;
         }
 
-        // 6. Tìm kiếm sinh viên theo Mã SV, Họ Tên hoặc Mã Lớp
         public DataTable SearchSinhVien(string keyword)
         {
             string query = @"
@@ -155,7 +149,6 @@ namespace TruyXuatDuLieu
             return DatabaseHelper.ExecuteQuery(query, parameters);
         }
 
-        // 7. Phân lớp / Đổi lớp cho sinh viên
         public bool PhanLop(string maSV, string maLopMoi)
         {
             string query = "UPDATE SINH_VIEN SET MaLop = @MaLopMoi WHERE MaSinhVien = @MaSinhVien";
@@ -168,20 +161,17 @@ namespace TruyXuatDuLieu
             return DatabaseHelper.ExecuteNonQuery(query, parameters) > 0;
         }
 
-        // Miễn giảm
         public DataTable GetListMienGiam()
         {
-            string query = "SELECT * FROM MIEN_GIAM"; // Kiểm tra tên bảng trong CSDL MySQL của bạn
+            string query = "SELECT * FROM MIEN_GIAM";
             return DatabaseHelper.ExecuteQuery(query);
         }
 
-        //thêm tài khoản mới cho sinh viên thêm mới 
         public bool InsertSinhVien(SinhVien sv, out string errorMsg)
         {
             errorMsg = "";
             try
             {
-                // Bước 1: Thêm tài khoản mới vào bảng TAI_KHOAN để sinh viên có thể đăng nhập
                 string sqlAccount = @"
             INSERT INTO TAI_KHOAN (TenDangNhap, MatKhau, Quyen) 
             VALUES (@TenDangNhap, @MatKhau, @Quyen)";
@@ -195,7 +185,6 @@ namespace TruyXuatDuLieu
 
                 DatabaseHelper.ExecuteNonQuery(sqlAccount, pAccount);
 
-                // Bước 2: Thêm thông tin Sinh viên vào bảng SINH_VIEN
                 string sqlSV = @"
             INSERT INTO SINH_VIEN (MaSinhVien, HoTen, NgaySinh, GioiTinh, Email, SoDienThoai, MaLop, MaMienGiam, MaTaiKhoan)
             VALUES (@MaSinhVien, @HoTen, @NgaySinh, @GioiTinh, @Email, @SoDienThoai, @MaLop, @MaMienGiam, @MaTaiKhoan)";

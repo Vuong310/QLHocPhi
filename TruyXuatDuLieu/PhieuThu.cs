@@ -10,7 +10,6 @@ namespace TruyXuatDuLieu
     {
         private readonly string connStr = ConfigurationManager.ConnectionStrings["MySqlConn"].ConnectionString;
 
-        // 1. Tìm kiếm danh sách công nợ học phí theo Mã SV hoặc Họ tên
         public DataTable TimKiemHocPhi(string tuKhoa)
         {
             DataTable dt = new DataTable();
@@ -43,7 +42,6 @@ namespace TruyXuatDuLieu
             return dt;
         }
 
-        // 2. Lấy lịch sử các phiếu thu của một khoản học phí
         public DataTable LayLichSuPhieuThu(int maHocPhi)
         {
             DataTable dt = new DataTable();
@@ -68,7 +66,6 @@ namespace TruyXuatDuLieu
             return dt;
         }
 
-        // 3. Lập phiếu thu & Cập nhật TrangThaiDong trong bảng HOC_PHI
         public bool LapPhieuThu(DTO_PhieuThu pt)
         {
             using (MySqlConnection conn = new MySqlConnection(connStr))
@@ -78,7 +75,6 @@ namespace TruyXuatDuLieu
                 {
                     try
                     {
-                        // Bước A: Thêm bản ghi vào bảng PHIEU_THU
                         string sqlInsert = @"
                             INSERT INTO PHIEU_THU (MaHocPhi, SoTienThu, NgayThu, HinhThucThanhToan, NguoiThu, GhiChu)
                             VALUES (@MaHocPhi, @SoTienThu, @NgayThu, @HinhThucThanhToan, @NguoiThu, @GhiChu)";
@@ -94,7 +90,6 @@ namespace TruyXuatDuLieu
                             cmdInsert.ExecuteNonQuery();
                         }
 
-                        // Bước B: Tính lại tổng tiền đã thu và cập nhật TrangThaiDong
                         string sqlUpdate = @"
                             UPDATE HOC_PHI hp
                             SET hp.TrangThaiDong = CASE 

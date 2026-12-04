@@ -11,13 +11,11 @@ namespace NghiepVu
     {
         private SinhVienDAL sinhVienDAL = new SinhVienDAL();
 
-        // 1. Lấy toàn bộ danh sách sinh viên
         public DataTable GetListSinhVien()
         {
             return sinhVienDAL.GetListSinhVien();
         }
 
-        // 2. Lấy chi tiết sinh viên theo mã
         public SinhVien GetSinhVienByMa(string maSV)
         {
             if (string.IsNullOrWhiteSpace(maSV))
@@ -26,12 +24,10 @@ namespace NghiepVu
             return sinhVienDAL.GetSinhVienByMa(maSV.Trim());
         }
 
-        // 3. Thêm mới sinh viên (Có kiểm tra dữ liệu đầu vào và kiểm tra trùng mã)
         public bool InsertSinhVien(SinhVien sv, out string errorMsg)
         {
             errorMsg = "";
 
-            // Kiểm tra rỗng các trường bắt buộc
             if (string.IsNullOrWhiteSpace(sv.MaSinhVien))
             {
                 errorMsg = "Mã sinh viên không được để trống!";
@@ -50,7 +46,6 @@ namespace NghiepVu
                 return false;
             }
 
-            // Kiểm tra trùng Mã sinh viên
             SinhVien svExisted = sinhVienDAL.GetSinhVienByMa(sv.MaSinhVien.Trim());
             if (svExisted != null)
             {
@@ -58,7 +53,6 @@ namespace NghiepVu
                 return false;
             }
 
-            // Chuẩn hóa dữ liệu trước khi thêm
             sv.MaSinhVien = sv.MaSinhVien.Trim();
             sv.HoTen = sv.HoTen.Trim();
             if (!string.IsNullOrEmpty(sv.Email)) sv.Email = sv.Email.Trim();
@@ -73,7 +67,6 @@ namespace NghiepVu
             return result;
         }
 
-        // 4. Cập nhật thông tin sinh viên
         public bool UpdateSinhVien(SinhVien sv, out string errorMsg)
         {
             errorMsg = "";
@@ -96,7 +89,6 @@ namespace NghiepVu
                 return false;
             }
 
-            // Kiểm tra sự tồn tại của sinh viên cần sửa
             SinhVien svExisted = sinhVienDAL.GetSinhVienByMa(sv.MaSinhVien.Trim());
             if (svExisted == null)
             {
@@ -117,7 +109,6 @@ namespace NghiepVu
             return result;
         }
 
-        // 5. Xóa sinh viên
         public bool DeleteSinhVien(string maSV, out string errorMsg)
         {
             errorMsg = "";
@@ -144,7 +135,6 @@ namespace NghiepVu
             return result;
         }
 
-        // 6. Tìm kiếm sinh viên
         public DataTable SearchSinhVien(string keyword)
         {
             if (string.IsNullOrWhiteSpace(keyword))
@@ -155,7 +145,6 @@ namespace NghiepVu
             return sinhVienDAL.SearchSinhVien(keyword.Trim());
         }
 
-        // 7. Phân lớp cho sinh viên
         public bool PhanLop(string maSV, string maLopMoi, out string errorMsg)
         {
             errorMsg = "";

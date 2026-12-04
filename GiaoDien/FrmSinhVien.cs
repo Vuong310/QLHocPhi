@@ -29,7 +29,6 @@ namespace GiaoDien
             catch { }
         }
 
-        // 1. Sự kiện khi mở Form (đã gộp chuẩn 1 hàm duy nhất)
         private void frmSinhVien_Load(object sender, EventArgs e)
         {
             LoadComboboxLop();
@@ -37,7 +36,6 @@ namespace GiaoDien
             LoadData();
         }
 
-        // 2. Tải danh sách Lớp vào ComboBox
         private void LoadComboboxLop()
         {
             try
@@ -54,7 +52,6 @@ namespace GiaoDien
             }
         }
 
-        // 3. Tải danh sách Đối tượng Miễn giảm vào ComboBox cmbMienGiam
         private void LoadComboboxMienGiam()
         {
             try
@@ -62,47 +59,38 @@ namespace GiaoDien
                 SinhVienDAL svDAL = new SinhVienDAL();
                 DataTable dtMienGiam = svDAL.GetListMienGiam();
 
-                // 1. Kiểm tra nếu lấy dữ liệu thành công
                 if (dtMienGiam != null && dtMienGiam.Rows.Count > 0)
                 {
                     cmbMienGiam.DataSource = dtMienGiam;
 
-                    // 2. Tự động kiểm tra và gán đúng tên cột hiển thị trong CSDL
                     if (dtMienGiam.Columns.Contains("TenMienGiam"))
                         cmbMienGiam.DisplayMember = "TenMienGiam";
                     else if (dtMienGiam.Columns.Contains("TenDoiTuong"))
                         cmbMienGiam.DisplayMember = "TenDoiTuong";
 
-                    // 3. Gán tên cột Mã làm giá trị ngầm
                     cmbMienGiam.ValueMember = "MaMienGiam";
 
-                    // 4. Mặc định chưa chọn dòng nào khi mới mở Form
                     cmbMienGiam.SelectedIndex = -1;
                 }
             }
             catch (Exception ex)
             {
-                // 5. Hiện thông báo nếu có lỗi SQL hoặc lỗi kết nối (tránh dùng catch rỗng)
                 MessageBox.Show("Lỗi tải danh sách Miễn giảm: " + ex.Message, "Lỗi SQL", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
-        // 4. Tải danh sách Sinh viên lên DataGridView
         private void LoadData()
         {
             try
             {
-                // 1. Nạp dữ liệu từ BLL
                 dgvSinhVien.DataSource = sinhVienBLL.GetListSinhVien();
 
-                // 2. ẨN CỘT MÃ TÀI KHOẢN VÀ MÃ MIỄN GIẢM
                 if (dgvSinhVien.Columns["MaTaiKhoan"] != null)
                     dgvSinhVien.Columns["MaTaiKhoan"].Visible = false;
 
                 if (dgvSinhVien.Columns["MaMienGiam"] != null)
                     dgvSinhVien.Columns["MaMienGiam"].Visible = false; // Ẩn Mã miễn giảm
 
-                // 3. HIỂN THỊ CỘT TỶ LỆ MIỄN GIẢM VÀ ĐỔI HEADER THÀNH "Mức miễn giảm học phí"
                 if (dgvSinhVien.Columns["TyLeMienGiam"] != null)
                 {
                     dgvSinhVien.Columns["TyLeMienGiam"].Visible = true;
@@ -111,7 +99,6 @@ namespace GiaoDien
                     dgvSinhVien.Columns["TyLeMienGiam"].DefaultCellStyle.Alignment = DataGridViewContentAlignment.MiddleCenter;
                 }
 
-                // 4. Đổi tiêu đề các cột còn lại sang Tiếng Việt có dấu
                 if (dgvSinhVien.Columns["MaSinhVien"] != null)
                     dgvSinhVien.Columns["MaSinhVien"].HeaderText = "Mã sinh viên";
 
@@ -136,7 +123,6 @@ namespace GiaoDien
                 if (dgvSinhVien.Columns["TenLop"] != null)
                     dgvSinhVien.Columns["TenLop"].HeaderText = "Tên lớp";
 
-                // Căn chỉnh các cột tự dãn đều khung bảng
                 dgvSinhVien.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
 
                 ClearInput();
@@ -148,7 +134,6 @@ namespace GiaoDien
             }
         }
 
-        // 5. Xóa trắng các ô nhập liệu
         private void ClearInput()
         {
             txtMaSV.Text = "";
@@ -159,10 +144,9 @@ namespace GiaoDien
             txtSoDienThoai.Text = "";
             cmbLopHoc.SelectedIndex = -1;
             if (cmbMienGiam != null) cmbMienGiam.SelectedIndex = -1;
-            txtMaSV.Enabled = true; // Mở khóa nhập Mã SV
+            txtMaSV.Enabled = true;
         }
 
-        // 6. Click chọn 1 dòng trên bảng để đẩy thông tin lên các ô nhập
         private void dgvSinhVien_CellClick(object sender, DataGridViewCellEventArgs e)
         {
             if (e.RowIndex >= 0)
@@ -189,7 +173,6 @@ namespace GiaoDien
                     cmbLopHoc.SelectedIndex = -1;
                 }
 
-                // Đẩy Mã miễn giảm lên ComboBox cmbMienGiam
                 if (cmbMienGiam != null)
                 {
                     if (row.Cells["MaMienGiam"].Value != null && row.Cells["MaMienGiam"].Value != DBNull.Value)
@@ -202,11 +185,10 @@ namespace GiaoDien
                     }
                 }
 
-                txtMaSV.Enabled = false; // Khóa Mã SV không cho sửa trực tiếp
+                txtMaSV.Enabled = false;
             }
         }
 
-        // 7. Nút THÊM SINH VIÊN
         private void btnThem_Click(object sender, EventArgs e)
         {
             string maMG = cmbMienGiam?.SelectedValue?.ToString();
@@ -234,7 +216,6 @@ namespace GiaoDien
             }
         }
 
-        // 8. Nút SỬA THÔNG TIN
         private void btnSua_Click(object sender, EventArgs e)
         {
             if (string.IsNullOrWhiteSpace(txtMaSV.Text))
@@ -268,7 +249,6 @@ namespace GiaoDien
             }
         }
 
-        // 9. Nút XÓA SINH VIÊN
         private void btnXoa_Click(object sender, EventArgs e)
         {
             string maSV = txtMaSV.Text.Trim();
@@ -292,14 +272,12 @@ namespace GiaoDien
             }
         }
 
-        // 10. Nút TÌM KIẾM
         private void btnTimKiem_Click(object sender, EventArgs e)
         {
             string keyword = txtTimKiem.Text.Trim();
             dgvSinhVien.DataSource = sinhVienBLL.SearchSinhVien(keyword);
         }
 
-        // 11. Nút LÀM MỚI
         private void btnLamMoi_Click(object sender, EventArgs e)
         {
             txtTimKiem.Text = "";

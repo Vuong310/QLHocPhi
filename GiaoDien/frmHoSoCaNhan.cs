@@ -12,7 +12,6 @@ namespace GiaoDien
         private readonly SinhVienDAL sinhVienDAL = new SinhVienDAL();
         private readonly TaiKhoanDAL taiKhoanDAL = new TaiKhoanDAL();
 
-        // Constructor mặc định: tự động lấy Mã SV từ phiên đăng nhập hiện tại
         public frmHoSoCaNhan()
         {
             InitializeComponent();
@@ -20,15 +19,12 @@ namespace GiaoDien
                 ? PhienDangNhap.TenDangNhap
                 : PhienDangNhap.MaSinhVien;
         }
-
-        // Constructor nhận Mã Sinh viên truyền trực tiếp
         public frmHoSoCaNhan(string maSinhVien)
         {
             InitializeComponent();
             this.maSV = maSinhVien;
         }
 
-        // 1. Sự kiện khi mở Form (chạy sau BaseForm.OnLoad nên giữ được màu đỏ cho nút Hủy)
         private void frmHoSoCaNhan_Load(object sender, EventArgs e)
         {
             btnHuyDoiMK.BackColor = Style.DangerRed;
@@ -36,7 +32,6 @@ namespace GiaoDien
             LoadThongTinCaNhan();
         }
 
-        // 2. Nạp dữ liệu sinh viên lên ô hiển thị
         private void LoadThongTinCaNhan()
         {
             try
@@ -71,7 +66,6 @@ namespace GiaoDien
             }
         }
 
-        // 3. Nút "ĐỔI MẬT KHẨU"
         private void btnDoiMatKhau_Click(object sender, EventArgs e)
         {
             ClearMatKhau();
@@ -79,7 +73,6 @@ namespace GiaoDien
             txtMatKhauCu.Focus();
         }
 
-        // 4. Nút "LƯU MẬT KHẨU"
         private void btnLuuMatKhau_Click(object sender, EventArgs e)
         {
             string mkCu = txtMatKhauCu.Text.Trim();
@@ -110,7 +103,6 @@ namespace GiaoDien
             }
         }
 
-        // 5. Nút "HỦY"
         private void btnHuyDoiMK_Click(object sender, EventArgs e)
         {
             ClearMatKhau();

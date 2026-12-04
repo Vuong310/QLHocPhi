@@ -8,7 +8,6 @@ namespace TruyXuatDuLieu
 {
     public class HocPhiDAL
     {
-        // 1. Lấy toàn bộ danh sách học phí
         public DataTable LayDanhSachHocPhi()
         {
             string sql = @"
@@ -40,7 +39,6 @@ namespace TruyXuatDuLieu
             }
         }
 
-        // 2. Tìm kiếm học phí theo mã SV, họ tên hoặc lớp
         public DataTable TimKiemHocPhi(string tuKhoa)
         {
             string sql = @"
@@ -81,7 +79,6 @@ namespace TruyXuatDuLieu
             }
         }
 
-        // 3. Lấy thông tin sinh viên và mức miễn giảm
         public DataTable LayThongTinSinhVien(string maSV)
         {
             string sql = @"
@@ -114,7 +111,6 @@ namespace TruyXuatDuLieu
             }
         }
 
-        // 4. Lấy danh sách đối tượng miễn giảm
         public DataTable LayDanhSachMienGiam()
         {
             string sql = @"
@@ -137,7 +133,6 @@ namespace TruyXuatDuLieu
             }
         }
 
-        // 5. Thêm học phí
         public int ThemHocPhi(
             string maSV,
             int hocKy,
@@ -188,7 +183,6 @@ namespace TruyXuatDuLieu
             }
         }
 
-        // 6. Cập nhật học phí
         public int SuaHocPhi(
             int maHocPhi,
             string maSV,

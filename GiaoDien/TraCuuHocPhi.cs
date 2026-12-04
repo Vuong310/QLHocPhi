@@ -11,7 +11,6 @@ namespace GiaoDien
         private readonly string _tenDangNhap;
         private string _maSinhVien = "";
 
-        // Constructor nhận TenDangNhap từ FrmMain truyền sang
         public TraCuuHocPhi(string tenDangNhap = "")
         {
             InitializeComponent();
@@ -22,12 +21,10 @@ namespace GiaoDien
 
         private void TraCuuHocPhi_Load(object sender, EventArgs e)
         {
-            // Tô màu nhấn cho 3 thẻ tổng hợp
             lblTongHocPhiVal.ForeColor = Style.PrimaryNavy;
-            lblTongDaThuVal.ForeColor = Color.FromArgb(21, 128, 61); // Xanh lá đậm
-            lblConNoVal.ForeColor = Style.DangerRed;                 // Đỏ nổi bật tiền nợ
+            lblTongDaThuVal.ForeColor = Color.FromArgb(21, 128, 61);
+            lblConNoVal.ForeColor = Style.DangerRed;
 
-            // Nạp dữ liệu lọc Năm học & Học kỳ
             cboNamHoc.Items.Clear();
             cboNamHoc.Items.AddRange(new object[] { "-- Năm học --", "2023-2024", "2024-2025", "2025-2026", "2026-2027" });
             cboNamHoc.SelectedIndex = 0;
@@ -36,7 +33,6 @@ namespace GiaoDien
             cboHocKy.Items.AddRange(new object[] { "-- Học kỳ --", "1", "2" });
             cboHocKy.SelectedIndex = 0;
 
-            // Xác định sinh viên đang đăng nhập
             if (string.IsNullOrWhiteSpace(_tenDangNhap))
             {
                 MessageBox.Show("Không tìm thấy thông tin tài khoản sinh viên!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
@@ -57,10 +53,8 @@ namespace GiaoDien
                 string maLop = dtSV.Rows[0]["MaLop"].ToString();
                 lblThongTinSV.Text = $"Sinh viên: {hoTen}   |   Mã SV: {_maSinhVien}   |   Lớp: {maLop}";
 
-                // 1. Nạp 3 thẻ tổng hợp toàn khóa (Cố định, chỉ chạy 1 lần khi mở Form)
                 LoadTongHopToanKhoa();
 
-                // 2. Nạp 2 bảng chi tiết & lịch sử
                 TraCuuDuLieu();
             }
             catch (Exception ex)
@@ -69,7 +63,6 @@ namespace GiaoDien
             }
         }
 
-        // Chỉ tính tổng toàn khóa 1 lần, không thay đổi khi bấm Tra Cứu theo kỳ/năm
         private void LoadTongHopToanKhoa()
         {
             DataTable dtTong = bll.LayTongHopToanKhoa(_maSinhVien);
@@ -97,7 +90,6 @@ namespace GiaoDien
                 DataTable dtHocPhi = bll.LayDanhSachHocPhi(_maSinhVien, namHoc, hocKy);
                 dgvHocPhi.DataSource = dtHocPhi;
 
-                // Mặc định hiển thị toàn bộ lịch sử phiếu thu của sinh viên (hoặc theo dòng đầu tiên)
                 dgvLichSu.DataSource = bll.LayLichSuPhieuThu(_maSinhVien, 0);
                 lblBangLichSu.Text = "LỊCH SỬ PHIẾU THU ĐÃ ĐÓNG (TẤT CẢ CÁC KỲ)";
             }
@@ -112,7 +104,6 @@ namespace GiaoDien
             TraCuuDuLieu();
         }
 
-        // Khi sinh viên bấm chọn 1 kỳ học phí ở bảng trên -> lọc lịch sử phiếu thu của đúng kỳ đó
         private void dgvHocPhi_CellClick(object sender, DataGridViewCellEventArgs e)
         {
             if (e.RowIndex < 0) return;

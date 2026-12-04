@@ -6,7 +6,6 @@ using DTO_TaiKhoan = DoiTuong.TaiKhoan;
 
 namespace NghiepVu
 {
-    // Lưu thông tin tài khoản đang đăng nhập trong suốt phiên làm việc
     public static class PhienDangNhap
     {
         public static int MaTaiKhoan { get; set; }
@@ -34,7 +33,6 @@ namespace NghiepVu
     {
         private readonly DAL_TaiKhoan dal = new DAL_TaiKhoan();
 
-        // 1. Xử lý nghiệp vụ đăng nhập
         public bool DangNhap(string tenDangNhap, string matKhau, out string thongBao)
         {
             thongBao = "";
@@ -62,7 +60,6 @@ namespace NghiepVu
                 return false;
             }
 
-            // Lưu vào phiên đăng nhập
             PhienDangNhap.MaTaiKhoan = Convert.ToInt32(row["MaTaiKhoan"]);
             PhienDangNhap.TenDangNhap = row["TenDangNhap"].ToString() ?? string.Empty;
             PhienDangNhap.VaiTro = row["VaiTro"].ToString() ?? string.Empty;
@@ -73,13 +70,11 @@ namespace NghiepVu
             return true;
         }
 
-        // 2. Lấy danh sách tài khoản (hỗ trợ tìm kiếm + lọc theo vai trò)
         public DataTable LayDanhSachTaiKhoan(string tuKhoa = "", string vaiTro = "")
         {
             return dal.LayDanhSachTaiKhoan((tuKhoa ?? "").Trim(), vaiTro ?? "");
         }
 
-        // 3. Thêm tài khoản mới
         public bool ThemTaiKhoan(DTO_TaiKhoan tk, out string thongBao)
         {
             thongBao = "";
@@ -107,7 +102,6 @@ namespace NghiepVu
                 return false;
             }
 
-            // Kiểm tra trùng tên đăng nhập trên danh sách hiện có
             DataTable dt = dal.LayDanhSachTaiKhoan(tk.TenDangNhap, "");
             foreach (DataRow r in dt.Rows)
             {
@@ -131,7 +125,6 @@ namespace NghiepVu
             }
         }
 
-        // 4. Cập nhật thông tin tài khoản
         public bool CapNhatTaiKhoan(DTO_TaiKhoan tk, bool doiMatKhau, out string thongBao)
         {
             thongBao = "";
@@ -154,7 +147,6 @@ namespace NghiepVu
                 return false;
             }
 
-            // Hỗ trợ cả trường hợp DTO_TaiKhoan.TrangThai là int hoặc bool
             bool biKhoa = Convert.ToInt32(tk.TrangThai) == 0;
             if (tk.MaTaiKhoan == PhienDangNhap.MaTaiKhoan && biKhoa)
             {
@@ -162,7 +154,6 @@ namespace NghiepVu
                 return false;
             }
 
-            // Kiểm tra trùng tên đăng nhập với tài khoản khác
             DataTable dt = dal.LayDanhSachTaiKhoan(tk.TenDangNhap, "");
             foreach (DataRow r in dt.Rows)
             {
@@ -188,7 +179,6 @@ namespace NghiepVu
             }
         }
 
-        // 5. Xóa tài khoản
         public bool XoaTaiKhoan(int maTaiKhoan, out string thongBao)
         {
             thongBao = "";

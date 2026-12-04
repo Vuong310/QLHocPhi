@@ -17,11 +17,9 @@ namespace GiaoDien
 
         private void BaoCao_Load(object sender, EventArgs e)
         {
-            // Chống xuống dòng tiêu đề cột cho cả 2 bảng
             dgvChuaDong.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.False;
             dgvDoanhThu.ColumnHeadersDefaultCellStyle.WrapMode = DataGridViewTriState.False;
 
-            // Nạp danh sách lọc cho Tab 1: Danh sách SV chưa đóng học phí
             cboNamHoc1.Items.Clear();
             cboNamHoc1.Items.AddRange(new object[] { "-- Năm học --", "2023-2024", "2024-2025", "2025-2026", "2026-2027" });
             cboNamHoc1.SelectedIndex = 0;
@@ -34,7 +32,6 @@ namespace GiaoDien
             cboLop1.Items.AddRange(new object[] { "-- Lớp --", "DCCTCT68_09", "DCCTCT67_09A", "DCCTCT67_09B", "DCCTCT67_09C", "DCCTCT66_09B" });
             cboLop1.SelectedIndex = 0;
 
-            // Nạp danh sách lọc cho Tab 2: Thống kê thu học phí
             cboNamHoc2.Items.Clear();
             cboNamHoc2.Items.AddRange(new object[] { "-- Năm học --", "2023-2024", "2024-2025", "2025-2026", "2026-2027" });
             cboNamHoc2.SelectedIndex = 0;
@@ -47,12 +44,10 @@ namespace GiaoDien
             cboHinhThuc2.Items.AddRange(new object[] { "-- Hình thức --", "Tiền mặt", "Chuyển khoản" });
             cboHinhThuc2.SelectedIndex = 0;
 
-            // Tự động tải dữ liệu ngay khi mở Form
             LoadDanhSachChuaDong();
             LoadThongKeThu();
         }
-
-        // TAB 1: Danh sách sinh viên chưa đóng / còn nợ học phí
+        //TAB 1: Thống kê công nợ học phí
         private void LoadDanhSachChuaDong()
         {
             try
@@ -72,7 +67,6 @@ namespace GiaoDien
                 }
                 lblTongNo.Text = $"{tongNo:N0} VNĐ";
 
-                // Đếm số sinh viên còn nợ duy nhất (không trùng nếu 1 SV nợ nhiều kỳ)
                 int soSinhVienNo = dt.DefaultView.ToTable(true, "MaSinhVien").Rows.Count;
                 lblTongSVNo.Text = $"{soSinhVienNo} sinh viên";
             }
